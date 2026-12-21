@@ -1,10 +1,10 @@
 ---
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
-archetype: null
-phase: explore
+archetype: explainer
+phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { plan-file: 1 }
 ---
 
 # Plan: geschichte-ns-diktatur, first version
@@ -20,15 +20,24 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende erklären, wie die Nationalsozialisten 1933 die Demokratie beseitigten, wie Ideologie, Propaganda und Terror die Diktatur trugen, und beurteilen Handlungsspielräume zwischen Mitmachen, Wegsehen und Widerstand (Issue lernapps/apps#521, Epic #546).
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Seiten mit Text, Quellen, Schaubild und Übungen; G-01/G-03 als vue-component.
+- Quellen einordnen, Stufen ordnen (ordering ohne Zahlen), Handlungsspielräume beurteilen (single/multiple-choice mit Begründung), Perspektiven zuordnen (matching).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+Strang `geschichte/nationalsozialismus`, Karte `geschichte` (https://lernapps.net/apps/map/geschichte.json). Kompetenzen (Stufe 9-10, intern):
+- Kap. 1 Machtübernahme: `machtuebernahme-1933` (Schritt 8, braucht `scheitern-von-weimar` → Recap), `ermaechtigungsgesetz` (9), `gleichschaltung` (10).
+- Kap. 2 Weltbild und Propaganda: `ns-ideologie` (1, braucht `imperialismus` → Recap), `propaganda` (2).
+- Kap. 3 Terror, Alltag, Widerstand: `terror-und-verfolgung` (11), `totalitaere-diktatur` (12), `alltag-im-ns-staat` (13), `widerstand` (14).
+Alle `practisedBy` leer (Lücken). Didaktik: Treppe in die Diktatur (G-03 Weimar-Schaubild, Pfeile `weg` mit Datum), Quellen mit Kärtchen, Handlungsspielräume beurteilen.
+Scope: Herrschaft und Gesellschaft; Krieg → Zweiter-Weltkrieg-App, Holocaust → Holocaust-App, Weimar → Weimar-App (Links als Text). Sprachen DE/EN. Regeln: Nachtrag 5 (kein NS-Symbol in eigenen Grafiken, Propaganda nur eingeordnet, keine Gewaltfotos, Täter-Sprache in Anführungszeichen, keine Rollenspiel-Übungen).
+Lernwege: Treppe wird Stufe für Stufe durchgestrichen und die Lernenden ordnen/erklären selbst; Quellen werden mit Kärtchen eingeordnet; Handlungsspielräume werden an belegten Lebensläufen beurteilt. Fehlvorstellungen: „Hitler putschte“, „Gesetz war illegal“, „alle waren Täter/niemand wusste“, „Propaganda = nur Lügen“, „Widerstand = 20. Juli“.
+Scope drin: Machtübernahme bis Gleichschaltung 1933/34, Ideologie, Propaganda, Terror, Alltag, Widerstand. Draußen: Krieg, Holocaust, Verfolgung der Juden im Detail (eigene Apps, Links). Sprachen: de, en.
+Quellen: Wortlaut (Wels-Rede, RGBl-Texte, Flugblatt) über die Bilder-Session; Fachliteratur (Kershaw, Evans, Wehler; Bundeszentrale für politische Bildung, LeMO); alles Ungeprüfte im PR als ungeprüft.
 
 ## Explore
 
@@ -39,48 +48,52 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Choose the archetype as skill `lernapps-app` says. Write it and its reason under "Key decisions".
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Auftrag des Orchestrators: autonom weiterarbeiten, Checkpoints melden statt warten
 
 ### Answers
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+(Antworten des Auftraggebers = Orchestrator, Auftrag #521 und `konzepte/epic/regeln.md` inkl. Nachtrag 5.)
+
+- Goal: Treppe in die Diktatur (Verfassungsschaubild Weimar Stück für Stück durchgestrichen), Rede von Otto Wels im Wortlaut, Propaganda als Quelle entschlüsseln, Handlungsspielräume an echten Lebensläufen beurteilen.
+- Learners: Geschichte, Stufe 9-10 (intern; die Stufe steht nirgends in Titeln oder Texten). Vorwissen: Weimarer Republik (Recap), Imperialismus (Recap).
+- Model and focus: Explainer mit G-01 `ZeitstrahlAnzeige` und G-03 `SchaubildAnzeige`; Schwerpunkt Quellen einordnen und Urteilen, keine Spielelemente.
+- Hurdles: „Hitler putschte sich an die Macht“ (falsch: ernannt, dann Gesetze); „alle waren Täter“ oder „keiner wusste etwas“; Propaganda als Schmuck; Widerstand = nur 20. Juli.
+- Content: Claude aus Quellen; Bilder über die Bilder-Session; Zeugnisse nur im Wortlaut.
+- Amount: 3 Kapitel, 9 Bausteine, ca. 11 Seiten.
+- Languages: Deutsch und Englisch, vollständig.
+- Look and feel: ruhig, sachlich, kein Witz in Rückmeldungen, dark mode wie Standard.
+- Terms: Täter-Sprache in Anführungszeichen und erklärt.
+- Finding the app: NS-Diktatur, Machtübernahme 1933, Ermächtigungsgesetz, Propaganda, Widerstand, Weiße Rose.
 
 ## Plan
 
@@ -91,25 +104,36 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] (skipped: Skizzen entfallen: Seiten bestehen aus vorhandenen Blöcken und Komponenten G-01/G-03) Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] (skipped: gezeigt im Checkpoint-Bericht an den Orchestrator) Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Auftrag des Orchestrators: autonom bis zum PR, Plan gilt
 
 ### Content method
 
+Seiten (Kapitelordner/Seite → Kompetenz): `machtuebernahme/` recap (`scheitern-von-weimar`), `ernennung` (`machtuebernahme-1933`, Muster), `ermaechtigung` (`ermaechtigungsgesetz`), `gleichschaltung` (`gleichschaltung`); `weltbild/` recap (`imperialismus`), `ideologie` (`ns-ideologie`), `propaganda` (`propaganda`); `diktatur/` `terror` (`terror-und-verfolgung`), `totalitaer` (`totalitaere-diktatur`), `alltag` (`alltag-im-ns-staat`), `widerstand` (`widerstand`).
+Nicht geübt, nur Recap/Link: Weimarer Verfassung und Präsidialkabinette (Weimar-App), Imperialismus (Recap), Krieg und Holocaust (Links, keine Seiten).
+Muster: Leitfrage und Urteil je Kapitel; Quellenkärtchen als `table`; Quelle als `quote`/`figure`; Treppe = G-03 mit `weg`-Pfeilen, drei Datendateien aus `weimar/`; G-01 am Kapitelanfang (kein Maßstab-Fix nötig, Fix `zs-name-rechts` ist in der Vorlage). Übungen: Quellen einordnen (single-choice mit Quelle im Material), Stufen ordnen (ordering ohne Zahlen), Handlungsspielräume beurteilen (multiple-choice), Perspektiven zuordnen (matching), Zahlen (number) nur mit Quelle. Je Seite mindestens 4 Übungen verschiedener Art.
+Engagement je Seite: Einstieg = Leitfrage/erste Aufgabe an Quelle oder Schaubild vor der Erklärung; Wechsel Lesen–Quelle–Übung; Belohnung = die Lernenden können die Stufe/Quelle/Handlungsmöglichkeit selbst erklären; Kapitel endet mit Urteil zur Leitfrage; Geschichte: die Treppe durch die Seiten (Kap. 1), eine Quelle pro Seite (Kap. 2), Lebensläufe (Kap. 3).
+Warum Komponenten: G-01/G-03 vom Orchestrator vorgegeben, keine eigene Komponente.
+Ein späterer Agent ergänzt ein Kapitel: Seite in `chapter.yaml` listen, Daten in `src/data`, Nachweise in `src/images`.
+
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -125,13 +149,21 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+      skill `lernapps-explainer` names for this app's content.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
+- [ ] Kopiere G-01 und G-03 samt Weimar-Daten aus vorgaben, baue Seite machtuebernahme/ernennung (Zeitstrahl, Treppe Stufe 1, Quelle, 4+ Übungen)
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel machtuebernahme: recap, ermaechtigung (Wels-Rede), gleichschaltung mit Treppe und Urteil
+- [ ] Kapitel weltbild: recap, ideologie, propaganda (Quellenkärtchen, Plakate als Quelle)
+- [ ] Kapitel diktatur: terror, totalitaer, alltag, widerstand (Lebensläufe, Handlungsspielräume, Gegenwartsbezug)
+- [ ] Glossar, Bilder mit Nachweis, Englisch prüfen, Prüfer Lernende und Fach, Funde einarbeiten
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
@@ -149,7 +181,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
