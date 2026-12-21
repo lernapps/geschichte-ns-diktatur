@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=reihenfolge`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=aronstein-weg`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/machtuebernahme/gleichschaltung/?via=tutor#reihenfolge`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/machtuebernahme/gleichschaltung/?via=tutor#aronstein-weg`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -81,6 +81,16 @@ Picture: Light brown ballot paper in Fraktur lettering headed “Reichstagswahl 
 
 - **Gleichschaltung (coordination)**: The Nazis brought states, parties, associations and clubs under their control so that nothing independent remained.
 
+### A person from the first years
+
+**Philipp Aronstein** (1862–1942) was a secondary school teacher in Berlin and an expert on teaching English. He wrote 14 books. For his 70th birthday in 1932 experts at home and abroad honoured him. He was of Jewish origin and no opponent of the government. From 1933 he was excluded from professional associations and was no longer allowed to publish. From 1934 to 1938 only reading booklets for Jewish schools appeared. His four children were able to emigrate. He and his wife Luise did not manage. On 8 September 1942 they were deported to Theresienstadt. He died there on 23 September 1942.
+
+Account (2026), own summary after the biography in "Stolpersteine Berlin". It is the only source for these details. More on the persecution in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+Picture: Printed title page on yellowed paper with the title “Methodik des neusprachlichen Unterrichts, Erster Band, Die Grundlagen” (Methods of teaching modern languages, first volume, The foundations) by Philipp Aronstein, with the publisher's emblem of Teubner and the note Leipzig, Berlin 1921 at the bottom. Caption: Title page of a book by Philipp Aronstein, 1921. It shows him as an expert, before the persecution. No free portrait was found.
+
+- Exercise `aronstein-weg` (below)
+
 ### Your verdict on the key question
 
 **Key question: How could democracy end in a few months in 1933 without anyone abolishing the constitution?** Answer now with what you have seen on the staircase.
@@ -98,6 +108,14 @@ Picture: Light brown ballot paper in Fraktur lettering headed “Reichstagswahl 
 - Exercise `monate` (below)
 
 - Exercise `urteil-frage` (below)
+
+### Exercise aronstein-weg
+
+- Task: Put the stations in the life of Philipp Aronstein in order.
+- Answer format: put the items in the right order (the app shows them shuffled)
+- Solution: 1. Experts honour him on his birthday, 2. He is excluded from professional associations and may no longer publish, 3. Only reading booklets for Jewish schools appear from him, 4. He is deported to Theresienstadt
+- Explanation: The honour was in 1932. In 1933 the exclusion began, from 1934 to 1938 only reading booklets appeared, in 1942 came the deportation. That shows deprivation of rights in steps.
+- Link: [../?via=tutor#aronstein-weg](../?via=tutor#aronstein-weg)
 
 ### Exercise reihenfolge
 

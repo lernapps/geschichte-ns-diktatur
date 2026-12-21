@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=reihenfolge`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=aronstein-weg`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/machtuebernahme/gleichschaltung/?via=tutor#reihenfolge`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/machtuebernahme/gleichschaltung/?via=tutor#aronstein-weg`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -81,6 +81,16 @@ Bild: Hellbrauner Stimmzettel in Frakturschrift mit der Überschrift „Reichsta
 
 - **Gleichschaltung**: Die Nationalsozialisten brachten Länder, Parteien, Verbände und Vereine unter ihre Kontrolle, damit nichts Eigenständiges mehr blieb.
 
+### Ein Mensch aus den ersten Jahren
+
+**Philipp Aronstein** (1862–1942) war Studienrat in Berlin und Fachmann für den Englischunterricht. Er schrieb 14 Bücher. Zum 70. Geburtstag 1932 ehrten ihn Fachleute im In- und Ausland. Er war jüdischer Herkunft und kein Gegner der Regierung. Ab 1933 schloss man ihn aus Fachvereinigungen aus, und er durfte nicht mehr veröffentlichen. Von 1934 bis 1938 erschienen nur noch Lesehefte für jüdische Schulen. Seine vier Kinder konnten auswandern. Er und seine Frau Luise schafften es nicht. Am 8. September 1942 wurden sie nach Theresienstadt deportiert. Er starb dort am 23. September 1942.
+
+Darstellung (2026), eigene Zusammenfassung nach der Biografie in „Stolpersteine Berlin“. Es ist die einzige Quelle für diese Angaben. Mehr zur Verfolgung in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+Bild: Gedrucktes Titelblatt auf vergilbtem Papier mit dem Titel „Methodik des neusprachlichen Unterrichts, Erster Band, Die Grundlagen“ von Philipp Aronstein, unten das Signet des Verlags Teubner und die Angabe Leipzig, Berlin 1921. Bildunterschrift: Titelblatt eines Buches von Philipp Aronstein, 1921. Es zeigt ihn als Fachmann, vor der Verfolgung. Ein Porträt fand sich nicht frei.
+
+- Aufgabe `aronstein-weg` (unten)
+
 ### Dein Urteil zur Leitfrage
 
 **Leitfrage: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?** Antworte jetzt mit dem, was du auf der Treppe gesehen hast.
@@ -98,6 +108,14 @@ Bild: Hellbrauner Stimmzettel in Frakturschrift mit der Überschrift „Reichsta
 - Aufgabe `monate` (unten)
 
 - Aufgabe `urteil-frage` (unten)
+
+### Aufgabe aronstein-weg
+
+- Aufgabe: Ordne die Stationen im Leben von Philipp Aronstein.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Fachleute ehren ihn zum Geburtstag, 2. Er wird aus Fachvereinigungen ausgeschlossen und darf nicht mehr veröffentlichen, 3. Es erscheinen von ihm nur noch Lesehefte für jüdische Schulen, 4. Er wird nach Theresienstadt deportiert
+- Erklärung: Die Ehrung war 1932. 1933 begann der Ausschluss, von 1934 bis 1938 erschienen nur Lesehefte, 1942 folgte die Deportation. Das zeigt Entrechtung in Stufen.
+- Link: [../?via=tutor#aronstein-weg](../?via=tutor#aronstein-weg)
 
 ### Aufgabe reihenfolge
 
