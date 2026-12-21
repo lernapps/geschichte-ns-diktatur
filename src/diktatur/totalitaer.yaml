@@ -169,11 +169,11 @@ blocks:
               en: It has the features of a totalitarian dictatorship.
             correct: true
             info:
-              de: Alle vier genannten Merkmale gehören dazu.
-              en: All four features named belong to it.
+              de: Diese vier Merkmale gehören dazu.
+              en: These four features belong to it.
           - text:
-              de: Es ist eine Demokratie mit starker Regierung.
-              en: It is a democracy with a strong government.
+              de: Es ist eine Demokratie, in der die Regierung in einer Krise hart durchgreift.
+              en: It is a democracy in which the government acts hard in a crisis.
             correct: false
             info:
               de: Demokratien haben freie Wahlen, Opposition und Gerichte, die Macht kontrollieren.
@@ -186,20 +186,20 @@ blocks:
               de: Eine Krise erklärt die Merkmale nicht. Ohne Wahlen und Gerichte endet die Demokratie.
               en: A crisis does not explain the features. Without elections and courts democracy ends.
           - text:
-              de: Es ist eine Monarchie, weil es einen starken Mann gibt.
-              en: It is a monarchy because there is a strong man.
+              de: Es ist ein Rechtsstaat, in dem Gerichte die Haft später prüfen.
+              en: It is a state under the rule of law in which courts later review the detention.
             correct: false
             info:
-              de: Eine Monarchie ist durch die Erbfolge bestimmt, nicht durch diese Merkmale.
-              en: A monarchy is defined by succession, not by these features.
+              de: Im Rechtsstaat prüft ein Gericht eine Haft. Hier gibt es kein Gericht.
+              en: In a state under the rule of law a court reviews detention. Here there is no court.
         explanation:
           de: "Entscheidend ist das Zusammenspiel: Erst alle Merkmale zusammen machen die Herrschaft totalitär."
           en: "What matters is the interplay: only all the features together make the rule totalitarian."
       - type: true-false
         id: luecken
         text:
-          de: In einer totalitären Diktatur wie dem NS-Staat war jedes Leben bis ins Letzte gelenkt, Entscheidungen gab es nicht mehr.
-          en: In a totalitarian dictatorship such as the Nazi state every life was steered down to the last detail, and there were no decisions any more.
+          de: In einer totalitären Diktatur wie dem NS-Staat erreichte der Staat tatsächlich jeden Winkel des Lebens.
+          en: In a totalitarian dictatorship such as the Nazi state the state actually reached every corner of life.
         answer: false
         explanation:
           de: Der Anspruch war total, die Wirklichkeit hatte Lücken. Menschen konnten mitmachen, wegsehen, helfen oder widerstehen. Darum geht es auf den nächsten Seiten.

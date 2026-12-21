@@ -18,11 +18,11 @@ blocks:
           de: |
             Auf dieser Seite kannst du beschreiben, wie Menschen im Alltag der NS-Diktatur lebten, zwischen Begeisterung, Mitmachen, Angst und Verfolgung. Du weißt schon, dass der Staat alles lenken wollte, aber nicht jedes Leben vollständig lenkte.
 
-            Es gab nicht einen NS-Alltag. Für die einen war es eine Zeit mit Arbeit und Gemeinschaft. Die Arbeitslosigkeit sank von etwa sechs Millionen 1933 auf unter eine Million 1938. Es gab Freizeitangebote wie die Organisation „Kraft durch Freude“. Kinder und Jugendliche kamen in die Hitler-Jugend (HJ) und den Bund Deutscher Mädel (BDM). Für andere war es eine Zeit der Angst, der Ausgrenzung und der Verfolgung, etwa für Jüdinnen und Juden (mehr in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/)) und für politische Gegner.
+            Es gab nicht einen NS-Alltag. Für die einen war es eine Zeit mit Arbeit und Gemeinschaft. Die amtlich gezählte Arbeitslosigkeit sank von etwa sechs Millionen im Januar 1933 auf unter eine Million 1938. Die Zahlen sind beschönigt, denn viele wurden nicht mitgezählt. Es gab Freizeitangebote wie „Kraft durch Freude“ (Freizeit- und Reiseangebote der Arbeitsfront). Kinder und Jugendliche kamen in die Hitler-Jugend (HJ) und den Bund Deutscher Mädel (BDM). Für andere war es eine Zeit der Angst, der Ausgrenzung und der Verfolgung, etwa für Jüdinnen und Juden (mehr in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/)) und für politische Gegner.
           en: |
             On this page you can describe how people lived day to day in the Nazi dictatorship, between enthusiasm, joining in, fear and persecution. You already know that the state wanted to steer everything but did not steer every life completely.
 
-            There was not one Nazi daily life. For some it was a time with work and community. Unemployment fell from about six million in 1933 to under one million in 1938. There were leisure offers such as the organisation "Strength through Joy". Children and young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). For others it was a time of fear, exclusion and persecution, for example for Jews (more in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/)) and for political opponents.
+            There was not one Nazi daily life. For some it was a time with work and community. Officially counted unemployment fell from about six million in January 1933 to under one million in 1938. The figures are flattering, because many were not counted. There were leisure offers such as the organisation "Strength through Joy". Children and young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). For others it was a time of fear, exclusion and persecution, for example for Jews (more in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/)) and for political opponents.
       - type: quote
         text:
           de: Die Stimmung in den Betrieben ist gedrückt. [...] Jetzt geht man schon deshalb schweren Herzens in die Fabrik, weil man immer fürchten muss, ein Wort zuviel zu sagen und sich in die Nesseln zu setzen. Auf dem ganzen Leben lastet ein Druck.
@@ -98,7 +98,7 @@ blocks:
 
             - **Mitmachen:** in eine Organisation eintreten, Begeisterung zeigen, Befehle ausführen.
             - **Wegsehen:** nicht hinsehen und nicht fragen, wenn Nachbarn verschwanden.
-            - **Helfen:** Verfolgte unterstützen, verstecken, warnen.
+            - **Helfen:** Verfolgte unterstützen, verstecken, warnen. Das kann zugleich Widerstand sein.
             - **Widerstehen:** gegen den Staat handeln, zum Beispiel mit Flugblättern.
 
             Die Spielräume waren sehr verschieden. Für Verfolgte waren sie klein. Wer nicht verfolgt wurde, konnte öfter wählen, trug aber auch Verantwortung für seine Wahl. Die Haltungen gingen ineinander über, und viele wechselten sie im Lauf der Zeit.
@@ -107,7 +107,7 @@ blocks:
 
             - **Joining in:** entering an organisation, showing enthusiasm, carrying out orders.
             - **Looking away:** not looking and not asking when neighbours disappeared.
-            - **Helping:** supporting, hiding or warning the persecuted.
+            - **Helping:** supporting, hiding or warning the persecuted. This can be resistance at the same time.
             - **Resisting:** acting against the state, for example with leaflets.
 
             The room for action differed greatly. For the persecuted it was small. Those who were not persecuted could choose more often but also bore responsibility for their choice. The attitudes merged into each other, and many changed them over time.
@@ -122,6 +122,21 @@ blocks:
         text:
           de: Was kannst du aus dem Sopade-Bericht am ehesten schließen?
           en: What can you most reasonably conclude from the Sopade report?
+        material:
+          - type: quote
+            text:
+              de: "Die Stimmung in den Betrieben ist gedrückt. [...] Jetzt geht man schon deshalb schweren Herzens in die Fabrik, weil man immer fürchten muss, ein Wort zuviel zu sagen und sich in die Nesseln zu setzen. Auf dem ganzen Leben lastet ein Druck."
+              en: "The mood in the factories is low. [...] Now people go to the factory with a heavy heart, because they always have to fear saying a word too many and getting into trouble. A pressure weighs on the whole of life."
+            origin:
+              author: "Sopade"
+              work:
+                de: "Deutschland-Bericht, Mitteldeutschland"
+                en: "Germany report, central Germany"
+              year: 1938
+            source:
+              de: "Deutschland-Berichte der Sopade 1934–1940, Bd. 5, 1938, S. 980 f. (germanhistorydocs.org, Dokument 1553), Kurzzitat; englisch: eigene Übersetzung"
+              en: "Deutschland-Berichte der Sopade 1934–1940, vol. 5, 1938, pp. 980 f. (germanhistorydocs.org, document 1553), short quotation; English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Menschen fürchteten, offen zu sprechen, doch der Bericht kommt von Gegnern des Regimes und zeigt nicht alle Stimmungen.
@@ -222,6 +237,21 @@ blocks:
         text:
           de: Nach dem Krieg sagten viele Menschen, sie hätten von allem nichts wissen können. Welche Beobachtung aus dem Sopade-Bericht spricht dagegen, dass man von der Gewalt des Staates nichts merkte?
           en: After the war many people said they could not have known anything. Which observation from the Sopade report speaks against the idea that people did not notice the state's violence?
+        material:
+          - type: quote
+            text:
+              de: "Die Stimmung in den Betrieben ist gedrückt. [...] Jetzt geht man schon deshalb schweren Herzens in die Fabrik, weil man immer fürchten muss, ein Wort zuviel zu sagen und sich in die Nesseln zu setzen. Auf dem ganzen Leben lastet ein Druck."
+              en: "The mood in the factories is low. [...] Now people go to the factory with a heavy heart, because they always have to fear saying a word too many and getting into trouble. A pressure weighs on the whole of life."
+            origin:
+              author: "Sopade"
+              work:
+                de: "Deutschland-Bericht, Mitteldeutschland"
+                en: "Germany report, central Germany"
+              year: 1938
+            source:
+              de: "Deutschland-Berichte der Sopade 1934–1940, Bd. 5, 1938, S. 980 f. (germanhistorydocs.org, Dokument 1553), Kurzzitat; englisch: eigene Übersetzung"
+              en: "Deutschland-Berichte der Sopade 1934–1940, vol. 5, 1938, pp. 980 f. (germanhistorydocs.org, document 1553), short quotation; English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Menschen fürchteten, durch ein falsches Wort Ärger zu bekommen. Sie spürten den Druck.
@@ -259,6 +289,21 @@ blocks:
         text:
           de: Was zeigt § 1 des Gesetzes über die Hitler-Jugend über den Anspruch des Staates?
           en: What does § 1 of the Law on the Hitler Youth show about the state's claim?
+        material:
+          - type: quote
+            text:
+              de: "Die gesamte deutsche Jugend innerhalb des Reichsgebietes ist in der Hitler-Jugend zusammengefaßt."
+              en: "All German youth within the territory of the Reich is brought together in the Hitler Youth."
+            origin:
+              author: "Reichsregierung"
+              work:
+                de: "Gesetz über die Hitler-Jugend, § 1"
+                en: "Law on the Hitler Youth, § 1"
+              year: 1936
+            source:
+              de: "Reichsgesetzblatt 1936 I, S. 993; englisch: eigene Übersetzung"
+              en: "Reichsgesetzblatt 1936 I, p. 993; English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige.

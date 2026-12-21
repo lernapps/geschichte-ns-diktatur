@@ -72,19 +72,23 @@ blocks:
       - type: text
         text:
           de: |
-            **Länder:** Am 31. März 1933 mussten die Landtage nach dem Ergebnis der Reichstagswahl neu besetzt werden. Ab April ersetzten Reichsstatthalter die Landesregierungen. Die Länder verloren ihre eigene Macht.
+            **Länder:** Am 31. März 1933 mussten die Landtage nach dem Ergebnis der Reichstagswahl neu besetzt werden. Ab April ersetzten Reichsstatthalter, vom Reich eingesetzte Aufseher, die Landesregierungen. Die Länder verloren ihre eigene Macht.
 
-            **Gewerkschaften:** Am 1. Mai 1933 feierten die Nationalsozialisten den „Tag der nationalen Arbeit“. Am 2. Mai besetzten SA und SS die Gewerkschaftshäuser. Die Gewerkschaften wurden in die „Deutsche Arbeitsfront“ gezwungen. Streiks waren verboten.
+            **Gewerkschaften:** Am 1. Mai 1933 feierten die Nationalsozialisten den „Tag der nationalen Arbeit“. Am 2. Mai besetzten SA und SS die Gewerkschaftshäuser. Die Gewerkschaften wurden in die „Deutsche Arbeitsfront“ gezwungen, eine Einheitsorganisation unter Führung der NSDAP. Streiks wurden bald verboten.
 
             **Parteien:** Die KPD wurde im Frühjahr unterdrückt, die SPD am 22. Juni verboten. Die anderen Parteien lösten sich im Juni und Juli auf. Am 14. Juli 1933 erklärte ein Gesetz die NSDAP zur einzigen Partei in Deutschland.
 
+            **Beamte und Verfolgte:** Am 1. April 1933 riefen die Nationalsozialisten zum Boykott jüdischer Geschäfte auf. Am 7. April erlaubte ein Gesetz, jüdische und politisch unliebsame Beamte zu entlassen. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
             **Staatsoberhaupt:** Nach Hindenburgs Tod am 2. August 1934 vereinigte Hitler die Ämter von Präsident und Kanzler. Er nannte sich „Führer und Reichskanzler“. Die Soldaten wurden auf ihn persönlich vereidigt.
           en: |
-            **States:** On 31 March 1933 the state parliaments had to be re-formed according to the Reichstag election result. From April, Reich governors replaced the state governments. The states lost their own power.
+            **States:** On 31 March 1933 the state parliaments had to be re-formed according to the Reichstag election result. From April, Reich governors, supervisors appointed by the Reich, replaced the state governments. The states lost their own power.
 
-            **Trade unions:** On 1 May 1933 the Nazis celebrated the "Day of National Labour". On 2 May SA and SS men occupied the union buildings. The unions were forced into the "German Labour Front". Strikes were banned.
+            **Trade unions:** On 1 May 1933 the Nazis celebrated the "Day of National Labour". On 2 May SA and SS men occupied the union buildings. The unions were forced into the "German Labour Front", one organisation led by the Nazi Party. Strikes were soon banned.
 
             **Parties:** The KPD was suppressed in the spring, the SPD was banned on 22 June. The other parties dissolved in June and July. On 14 July 1933 a law declared the Nazi Party the only party in Germany.
+
+            **Civil servants and the persecuted:** On 1 April 1933 the Nazis called for a boycott of Jewish shops. On 7 April a law allowed Jewish and politically unwelcome civil servants to be dismissed. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
 
             **Head of state:** After Hindenburg's death on 2 August 1934 Hitler combined the offices of president and chancellor. He called himself "Führer and Reich chancellor". The soldiers were sworn in to him personally.
       - type: quote
@@ -201,6 +205,21 @@ blocks:
         text:
           de: Was zeigt das Rundschreiben über die Besetzung der Gewerkschaftshäuser am 2. Mai 1933?
           en: What does the circular show about the occupation of the union buildings on 2 May 1933?
+        material:
+          - type: quote
+            text:
+              de: "Dienstag, den 2. Mai 1933, vormittags 10 Uhr, beginnt die Gleichschaltungsaktion gegen die Freien Gewerkschaften. [...] SA bzw. SS ist zur Besetzung der Gewerkschaftshäuser und der Inschutzhaftnahme der in Frage kommenden Persönlichkeiten einzusetzen."
+              en: "On Tuesday, 2 May 1933, at 10 o'clock in the morning, the coordination action against the Free Trade Unions begins. [...] SA or SS is to be used for the occupation of the union buildings and for taking the persons in question into protective custody."
+            origin:
+              author: "Robert Ley"
+              work:
+                de: "Rundschreiben Nr. 6/33 der NSDAP, 21. April 1933"
+                en: "Circular no. 6/33 of the Nazi Party, 21 April 1933"
+              year: 1933
+            source:
+              de: "Der Prozess gegen die Hauptkriegsverbrecher, Beweisstück US-326 (germanhistorydocs.org, Dokument 1501); englisch: eigene Übersetzung"
+              en: "The Trial of the Major War Criminals, exhibit US-326 (germanhistorydocs.org, document 1501); English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Die Aktion war vorher von der NSDAP geplant, mit SA und SS und mit Haft für Funktionäre.
@@ -244,8 +263,8 @@ blocks:
           - left: { de: "Gewerkschaften", en: "Trade unions" }
             right:
               {
-                de: "Sie gehen in einer staatlichen Einheitsorganisation auf.",
-                en: "They are merged into one state organisation.",
+                de: "Sie gehen in einer Einheitsorganisation der NSDAP auf.",
+                en: "They are merged into one organisation of the Nazi Party.",
               }
           - left: { de: "Parteien", en: "Parties" }
             right: { de: "Die NSDAP bleibt allein übrig.", en: "Only the Nazi Party remains." }
@@ -259,6 +278,11 @@ blocks:
         text:
           de: Welche Pfeile des Schaubilds fielen durch die Ereignisse von Juli 1933 und August 1934 weg?
           en: Which arrows of the diagram fell away through the events of July 1933 and August 1934?
+        material:
+          - type: text
+            text:
+              de: "Die Pfeile des Schaubilds: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf."
+              en: "The arrows of the diagram: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag topples the Reich chancellor and cancels emergency decrees."
         options:
           - text: { de: "Die Wahlberechtigten wählen den Reichstag.", en: "The voters elect the Reichstag." }
             correct: true

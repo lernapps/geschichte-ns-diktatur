@@ -84,6 +84,61 @@ blocks:
             - **Posters and marches:** Simple sentences, again and again. Mass events gave a feeling of belonging.
 
             The means were: an **enemy image** ("the others are to blame"), simple slogans, feelings such as fear and pride, repetition. Propaganda does not consist only of lies. It selects, leaves out and mixes true and false.
+      - type: quote
+        text:
+          de: "Ich halte den Rundfunk für das allermodernste und für das allerwichtigste Massenbeeinflussungsinstrument, das es überhaupt gibt."
+          en: "I consider radio the most modern and the most important instrument for influencing the masses that there is."
+        origin:
+          author: "Joseph Goebbels"
+          work:
+            de: "Ansprache an die Rundfunkleiter, Berlin"
+            en: "Address to the heads of the radio companies, Berlin"
+          year: 1933
+        source:
+          de: "Wortlaut nach Heiber (Hrsg.), Goebbels-Reden Bd. 1, 1971, S. 90 (germanhistorydocs.org, Dokument 1579), Rechtschreibung heutiger Schreibung angepasst; englisch: eigene Übersetzung"
+          en: "Wording after Heiber (ed.), Goebbels-Reden vol. 1, 1971, p. 90 (germanhistorydocs.org, document 1579), spelling modernised; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Ansprache von Joseph Goebbels"
+          en: "Source card: address by Joseph Goebbels"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Rede, überliefert als Tonaufnahme in Abschrift.",
+                en: "A speech, handed down as a sound recording in transcript.",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Joseph Goebbels, Propagandaminister.", en: "Joseph Goebbels, propaganda minister." }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "25. März 1933.", en: "25 March 1933." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Leiter der Rundfunkgesellschaften, nicht für die Öffentlichkeit.",
+                en: "For the heads of the radio companies, not for the public.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte den Rundfunk auf die Ziele der Regierung ausrichten.",
+                en: "He wanted to align the radio with the aims of the government.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, eine Quelle von der Seite der Täter.",
+                en: "Remains, a source from the perpetrators' side.",
+              }
+      - type: figure
+        image: images/winterhilfswerk-postkarte-1938.jpg
+        alt:
+          de: Braun gedruckte Zeichnung einer lächelnden Frau mit Kopftuch und Getreidegarben, unten ein Reichsadler.
+          en: Brown printed drawing of a smiling woman with a headscarf and sheaves of grain, with an imperial eagle at the bottom.
+        caption:
+          de: "Propaganda als Quelle: Sonderpostkarte „Winterhilfswerk des deutschen Volkes 1938/39“ der Reichspost. Das Winterhilfswerk sammelte Spenden und zeigte zugleich, wer bei der „Volksgemeinschaft“ mitmachte. Das Bild zeigt Gemeinschaft und Fülle. Zwang und Ausgrenzung lässt es weg."
+          en: "Propaganda as a source: special postcard “Winter Relief of the German People 1938/39” of the Reich Post. The Winter Relief collected donations and at the same time showed who took part in the “people's community”. The picture shows community and plenty. It leaves out compulsion and exclusion."
+        source: "https://berlin.museum-digital.de/object/244474"
+        author: Deutsche Reichspost (Herausgeber); Digitalisat Landesgeschichtliche Vereinigung für die Mark Brandenburg e.V., Archiv
+        licence: CC-BY-4.0
       - type: definition
         term: { de: "Propaganda", en: "Propaganda" }
         explanation:
@@ -117,6 +172,11 @@ blocks:
         text:
           de: Was lässt sich aus dem Volksempfänger als Quelle am sichersten schließen?
           en: What can be most safely concluded from the Volksempfänger as a source?
+        material:
+          - type: text
+            text:
+              de: "Der Volksempfänger VE 301 W (1933) wurde von der Firma IDEAL-Werke auf Veranlassung des Propagandaministeriums gebaut. Er war billig, damit auch ärmere Haushalte Radio hören konnten."
+              en: "The Volksempfänger VE 301 W (1933) was built by the firm IDEAL-Werke at the instigation of the propaganda ministry. It was cheap so that poorer households could also listen to the radio."
         options:
           - text:
               de: Die Regierung wollte ihre Botschaften in möglichst viele Haushalte tragen.
@@ -152,8 +212,23 @@ blocks:
       - type: single-choice
         id: goebbels-absicht
         text:
-          de: Was zeigt Goebbels' Ansprache an die Rundfunkleiter über die Absicht der Regierung?
-          en: What does Goebbels' address to the heads of the radio companies show about the government's aim?
+          de: Was zeigt dieser Satz von Joseph Goebbels über die Absicht der Regierung mit dem Rundfunk?
+          en: What does this sentence by Joseph Goebbels show about the government's aim with radio?
+        material:
+          - type: quote
+            text:
+              de: "Ich halte den Rundfunk für das allermodernste und für das allerwichtigste Massenbeeinflussungsinstrument, das es überhaupt gibt."
+              en: "I consider radio the most modern and the most important instrument for influencing the masses that there is."
+            origin:
+              author: "Joseph Goebbels"
+              work:
+                de: "Ansprache an die Rundfunkleiter, Berlin"
+                en: "Address to the heads of the radio companies, Berlin"
+              year: 1933
+            source:
+              de: "Wortlaut nach Heiber (Hrsg.), Goebbels-Reden Bd. 1, 1971, S. 90 (germanhistorydocs.org, Dokument 1579); englisch: eigene Übersetzung"
+              en: "Wording after Heiber (ed.), Goebbels-Reden vol. 1, 1971, p. 90 (germanhistorydocs.org, document 1579); English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Der Rundfunk sollte die öffentliche Meinung formen und das Volk für die Regierung gewinnen.
@@ -257,8 +332,8 @@ blocks:
               en: Who published this, why, and what does it not show?
             correct: true
             info:
-              de: "Das sind die Fragen der Quellenlupe: Absender, Absicht, Auslassung."
-              en: "These are the questions of the source lens: sender, aim, omission."
+              de: "Das sind die Fragen der Quellenkritik: Absender, Absicht, Auslassung."
+              en: "These are the questions of the source criticism: sender, aim, omission."
           - text:
               de: Wie viele Menschen haben das Video schon gesehen?
               en: How many people have already watched the video?
@@ -286,9 +361,9 @@ blocks:
       - type: true-false
         id: leitfrage-kapitel
         text:
-          de: "Zur Leitfrage dieses Kapitels: Die Nationalsozialisten wollten Menschen vor allem überzeugen, indem sie Gegenstimmen zuließen."
-          en: "On the key question of this chapter: the Nazis wanted to convince people above all by allowing opposing voices."
+          de: "Die NS-Propaganda bestand nur aus erfundenen Behauptungen und nutzte nie wahre Angaben."
+          en: "Nazi propaganda consisted only of invented claims and never used true statements."
         answer: false
         explanation:
-          de: Sie kontrollierten Presse und Rundfunk und ließen Gegenstimmen nicht zu. Überzeugen und Lenken gehörten zusammen.
-          en: They controlled press and radio and did not allow opposing voices. Convincing and steering belonged together.
+          de: Propaganda mischt Wahres und Falsches, wählt aus und lässt weg. Darum reicht es nicht, einzelne Angaben zu prüfen. Du fragst auch nach Absender und Absicht.
+          en: Propaganda mixes true and false, selects and leaves out. That is why checking single statements is not enough. You also ask about sender and aim.

@@ -40,13 +40,13 @@ blocks:
       - type: text
         text:
           de: |
-            Die Polizei konnte nun Menschen ohne Gerichtsbeschluss verhaften. Tausende Kommunisten und andere Gegner kamen in Haft. Bei der Reichstagswahl am 5. März 1933 wurde die NSDAP mit etwa 44 % stärkste Partei, aber sie hatte keine eigene Mehrheit.
+            Die Polizei konnte nun Menschen ohne Gerichtsbeschluss verhaften. Viele Tausend Kommunisten und andere Gegner kamen in Haft. Bei der Reichstagswahl am 5. März 1933 wurde die NSDAP mit etwa 44 % stärkste Partei, aber sie hatte keine eigene Mehrheit.
 
-            Am 23. März 1933 sollte der Reichstag über das Ermächtigungsgesetz abstimmen. Er tagte in der Berliner Kroll-Oper, weil sein Haus ausgebrannt war. Vor dem Saal standen SA- und SS-Männer. Die kommunistischen Abgeordneten fehlten, viele waren verhaftet oder geflohen. Das Gesetz brauchte eine Zweidrittelmehrheit. Es wurde mit 444 zu 94 Stimmen angenommen. Nur die SPD stimmte mit Nein.
+            Am 23. März 1933 sollte der Reichstag über das Ermächtigungsgesetz abstimmen. Er tagte in der Berliner Kroll-Oper, weil sein Haus ausgebrannt war. Vor dem Saal standen SA- und SS-Männer, Kampftruppen der NSDAP. Die Abgeordneten der KPD (Kommunistische Partei) fehlten, viele waren verhaftet oder geflohen. Das Gesetz brauchte eine Zweidrittelmehrheit. Es wurde mit 444 zu 94 Stimmen angenommen und trat am 24. März in Kraft. Nur die SPD stimmte mit Nein.
           en: |
-            The police could now arrest people without a court order. Thousands of communists and other opponents were imprisoned. In the Reichstag election of 5 March 1933 the Nazi Party became the strongest party with about 44 %, but it had no majority of its own.
+            The police could now arrest people without a court order. Many thousands of communists and other opponents were imprisoned. In the Reichstag election of 5 March 1933 the Nazi Party became the strongest party with about 44 %, but it had no majority of its own.
 
-            On 23 March 1933 the Reichstag was to vote on the Enabling Act. It met in the Kroll Opera House in Berlin because its own building had burned down. SA and SS men stood outside the hall. The communist deputies were missing, many were arrested or had fled. The law needed a two-thirds majority. It passed by 444 votes to 94. Only the SPD voted No.
+            On 23 March 1933 the Reichstag was to vote on the Enabling Act. It met in the Kroll Opera House in Berlin because its own building had burned down. SA and SS men, fighting units of the Nazi Party, stood outside the hall. The deputies of the KPD (Communist Party) were missing, many were arrested or had fled. The law needed a two-thirds majority. It passed by 444 votes to 94 and came into force on 24 March. Only the SPD voted No.
       - type: quote
         text:
           de: Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden. [...] Die von der Reichsregierung beschlossenen Reichsgesetze können von der Reichsverfassung abweichen, soweit sie nicht die Einrichtung des Reichstags und des Reichsrats als solche zum Gegenstand haben.
@@ -67,8 +67,8 @@ blocks:
           de: "Orangefarbenes Plakat in Frakturschrift. Die große Schlagzeile lautet „Der Reichstag in Flammen!“, darunter steht „Von Kommunisten in Brand gesteckt!“ und unten „Wählt Hitler Liste 1“."
           en: "Orange poster in Fraktur lettering. The large headline reads “Der Reichstag in Flammen!” (“The Reichstag in flames!”), below it “Von Kommunisten in Brand gesteckt!” (“Set on fire by communists!”) and at the bottom “Wählt Hitler Liste 1” (“Vote Hitler list 1”)."
         caption:
-          de: "Propaganda als Quelle: NSDAP-Wahlplakat zur Reichstagswahl vom 5. März 1933. Es behauptet, Kommunisten hätten den Reichstag angezündet, und ruft dazu auf, KPD und SPD „zu zerstampfen“ und „zu zerschmettern“. Wer den Brand legte, ist unter Fachleuten bis heute umstritten. Sicher ist: Die Regierung nutzte ihn, um Gegner zu beschuldigen und Grundrechte aufzuheben."
-          en: "Propaganda as a source: Nazi Party election poster for the Reichstag election of 5 March 1933. It claims that communists set the Reichstag on fire and calls for the KPD and SPD to be “stamped out” and “smashed”. Who started the fire is still disputed among experts. What is certain: the government used it to blame opponents and to abolish basic rights."
+          de: "Propaganda als Quelle: NSDAP-Wahlplakat zur Reichstagswahl vom 5. März 1933. Es behauptet, Kommunisten hätten den Reichstag angezündet, und fordert: „Zerstampft den Kommunismus! Zerschmettert die Sozialdemokratie!“ Wer den Brand legte, ist unter Fachleuten bis heute umstritten. Sicher ist: Die Regierung nutzte ihn, um Gegner zu beschuldigen und Grundrechte aufzuheben."
+          en: "Propaganda as a source: Nazi Party election poster for the Reichstag election of 5 March 1933. It claims that communists set the Reichstag on fire and demands: “Stamp out communism! Smash social democracy!” Who started the fire is still disputed among experts. What is certain: the government used it to blame opponents and to abolish basic rights."
         source: "https://digital.wlb-stuttgart.de/purl/kxp1899081860"
         author: NSDAP
         licence: PD
@@ -157,8 +157,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Der SPD-Vorsitzende **Otto Wels** sprach am 23. März 1933 als Einziger gegen das Gesetz. Seine Partei war schon verfolgt worden. Er sprach vor den Abgeordneten und vor der Öffentlichkeit. Er wusste, dass die Abstimmung verloren war.
-          en: SPD chairman **Otto Wels** was the only one who spoke against the law on 23 March 1933. His party had already been persecuted. He spoke to the deputies and to the public. He knew the vote was lost.
+          de: Der SPD-Fraktionsvorsitzende **Otto Wels** sprach am 23. März 1933 als Einziger gegen das Gesetz. Seine Partei war schon verfolgt worden. Er sprach vor den Abgeordneten und vor der Öffentlichkeit. Er wusste, dass die Abstimmung verloren war.
+          en: SPD parliamentary leader **Otto Wels** was the only one who spoke against the law on 23 March 1933. His party had already been persecuted. He spoke to the deputies and to the public. He knew the vote was lost.
       - type: quote
         text:
           de: Wir deutschen Sozialdemokraten bekennen uns in dieser geschichtlichen Stunde feierlich zu den Grundsätzen der Menschlichkeit und der Gerechtigkeit, der Freiheit und des Sozialismus. Kein Ermächtigungsgesetz gibt Ihnen die Macht, Ideen, die ewig und unzerstörbar sind, zu vernichten.
@@ -220,8 +220,8 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - {
-                de: "Überrest: das amtliche Protokoll der Sitzung.",
-                en: "Remains: the official minutes of the session.",
+                de: "Überrest: Wortlaut nach einer Edition von 1935, nicht nach dem Protokoll.",
+                en: "Remains: wording after an edition of 1935, not after the minutes.",
               }
   - type: section
     id: uebung
@@ -236,33 +236,33 @@ blocks:
           en: With what aim did Otto Wels speak although the vote was lost?
         options:
           - text:
-              de: Er wollte ein Nein seiner Partei und ihre Grundsätze vor Parlament und Öffentlichkeit festhalten.
-              en: He wanted to put his party's No and its principles on record before parliament and the public.
+              de: Er wollte das Nein seiner Partei und ihre Grundsätze vor aller Welt festhalten.
+              en: He wanted to put his party's No and its principles on record for all to see.
             correct: true
             info:
               de: Die Rede war ein Zeichen der Haltung. Sie konnte die Abstimmung nicht mehr ändern.
               en: The speech was a statement of principle. It could no longer change the vote.
           - text:
-              de: Er wollte die Abstimmung verhindern, indem er die anderen Parteien überzeugte.
-              en: He wanted to stop the vote by persuading the other parties.
+              de: Er wollte die Abgeordneten der anderen Parteien noch umstimmen, bevor sie abstimmten.
+              en: He wanted to win round the deputies of the other parties before they voted.
             correct: false
             info:
-              de: Die Mehrheit stand fest, und SA und SS standen vor dem Saal.
-              en: The majority was settled, and SA and SS men stood outside the hall.
+              de: Er wusste, dass die Mehrheit feststand. Die Rede sagt, dass die SPD nicht zustimmen kann.
+              en: He knew the majority was settled. The speech says that the SPD cannot agree.
           - text:
-              de: Er wollte erklären, dass seine Partei dem Gesetz unter Bedingungen zustimmt.
-              en: He wanted to declare that his party would agree to the law under conditions.
+              de: Er wollte erklären, dass seine Partei sich enthält, um Schlimmeres zu verhindern.
+              en: He wanted to declare that his party would abstain in order to prevent something worse.
             correct: false
             info:
-              de: Die SPD lehnte das Gesetz ganz ab. Sie war die einzige Fraktion mit Nein.
+              de: Die SPD stimmte mit Nein. Sie war die einzige Fraktion, die das tat.
               en: The SPD rejected the law completely. It was the only group to vote No.
           - text:
-              de: Er wollte Hitler zum Rücktritt auffordern, damit Hindenburg neu entscheiden kann.
-              en: He wanted to call on Hitler to resign so that Hindenburg could decide anew.
+              de: Er wollte die Regierung warnen, dass das Volk sie bei Misserfolg abwählt.
+              en: He wanted to warn the government that the people would vote it out if it failed.
             correct: false
             info:
-              de: Davon steht nichts in der Rede. Hitler hatte die Mehrheit hinter sich.
-              en: There is nothing of that in the speech. Hitler had the majority behind him.
+              de: Davon steht nichts in dem Satz. Er spricht von Ideen, die man nicht vernichten kann.
+              en: There is nothing of that in the sentence. It speaks of ideas that cannot be destroyed.
         material:
           - type: quote
             text:
@@ -284,6 +284,21 @@ blocks:
         text:
           de: Wie ordnest du die Behauptung des Wahlplakats über den Reichstagsbrand richtig ein?
           en: How do you correctly classify the claim of the election poster about the Reichstag fire?
+        material:
+          - type: quote
+            text:
+              de: "Der Reichstag in Flammen! Von Kommunisten in Brand gesteckt! [...] Zerstampft den Kommunismus! Zerschmettert die Sozialdemokratie! Wählt Hitler Liste 1"
+              en: "The Reichstag in flames! Set on fire by communists! [...] Stamp out communism! Smash social democracy! Vote Hitler list 1"
+            origin:
+              author: "NSDAP"
+              work:
+                de: "Wahlplakat zur Reichstagswahl"
+                en: "Election poster for the Reichstag election"
+              year: 1933
+            source:
+              de: "Plakat, Württembergische Landesbibliothek Stuttgart (Public Domain Mark); englisch: eigene Übersetzung"
+              en: "Poster, Württembergische Landesbibliothek Stuttgart (Public Domain Mark); English: own translation"
+            licence: gemeinfrei
         options:
           - text:
               de: Es ist Wahlwerbung der NSDAP. Die Behauptung soll Angst machen und gilt nicht als gesicherte Tatsache.
@@ -293,34 +308,34 @@ blocks:
               de: Eine Quelle zeigt, was ihr Herausgeber will. Das Kärtchen nennt die Absicht.
               en: A source shows what its publisher wants. The card names the aim.
           - text:
-              de: Es ist ein amtlicher Bericht der Polizei, der den Brand aufklärt.
-              en: It is an official police report that clears up the fire.
+              de: Es ist ein Fahndungsaufruf der Polizei, die einen Brandstifter sucht.
+              en: It is a wanted notice from the police looking for an arsonist.
             correct: false
             info:
-              de: Herausgeber war die Partei, nicht die Polizei.
-              en: The publisher was the party, not the police.
+              de: Ein Fahndungsaufruf ruft nicht dazu auf, eine Partei zu wählen.
+              en: A wanted notice does not call on people to vote for a party.
           - text:
-              de: Es ist eine Warnung der Kommunisten vor einem Anschlag der Regierung.
-              en: It is a warning from the communists about an attack by the government.
+              de: Es ist eine Darstellung der Regierung, die nach Beweisen den Täter nennt.
+              en: It is a government account that names the culprit on the basis of evidence.
             correct: false
             info:
-              de: Das Plakat richtet sich gegen Kommunisten und Sozialdemokraten.
-              en: The poster is aimed against communists and social democrats.
+              de: Das Plakat nennt keine Beweise und ist Wahlwerbung der Partei.
+              en: The poster names no evidence and is the party's election advertising.
           - text:
-              de: Es ist ein neutraler Zeitungsbericht, der Wählern bei ihrer Entscheidung helfen soll.
-              en: It is a neutral newspaper report meant to help voters decide.
+              de: Es ist eine Information der Wahlbehörde, die über die Wahl aufklärt.
+              en: It is information from the electoral authority explaining the election.
             correct: false
             info:
-              de: Es fordert offen auf, eine Liste zu wählen und Gegner zu bekämpfen.
-              en: It openly calls on people to vote for a list and to fight opponents.
+              de: Es fordert offen auf, Liste 1 zu wählen. Eine Wahlbehörde würde das nicht tun.
+              en: It openly calls on people to vote for list 1. An electoral authority would not do that.
         explanation:
           de: Propaganda ist als Quelle wertvoll, weil sie zeigt, wie die Nationalsozialisten Stimmung machten. Die Behauptung selbst belegt sie nicht.
           en: Propaganda is valuable as a source because it shows how the Nazis stirred up feeling. It does not prove its claim.
       - type: ordering
         id: stufen
         text:
-          de: Ordne die Stufen der Treppe vom Beginn bis zum Ende dieser Seite.
-          en: Put the steps of the staircase in order from the start to the end of this page.
+          de: Ordne diese vier Stufen der Treppe in die Diktatur.
+          en: Put these four steps of the staircase into dictatorship in order.
         items:
           - { de: "Der Reichstag brennt", en: "The Reichstag burns" }
           - { de: "Eine Verordnung setzt Grundrechte außer Kraft", en: "A decree suspends basic rights" }
@@ -374,6 +389,11 @@ blocks:
         text:
           de: "Die Regierung konnte nun allein Gesetze machen. Welche Pfeile des Schaubilds verlieren damit ihre Wirkung?"
           en: "The government could now make laws alone. Which arrows of the diagram lose their effect?"
+        material:
+          - type: text
+            text:
+              de: "Die Pfeile des Schaubilds: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf."
+              en: "The arrows of the diagram: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag topples the Reich chancellor and cancels emergency decrees."
         options:
           - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the chancellor." }
             correct: true

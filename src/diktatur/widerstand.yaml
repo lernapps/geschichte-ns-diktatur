@@ -37,7 +37,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Weiße Rose:** Studierende in München um Sophie und Hans Scholl, Christoph Probst, Alexander Schmorell und Willi Graf schrieben 1942 und 1943 Flugblätter. Sophie Scholl war als Jugendliche selbst im BDM gewesen. Am 18. Februar 1943 verteilten Hans und Sophie Scholl Flugblätter in der Münchner Universität und wurden entdeckt. Der Volksgerichtshof verurteilte sie am 22. Februar 1943 zum Tode, am selben Tag wurden sie hingerichtet. Sophie war 21, Hans 24 Jahre alt.
+            **Die Weiße Rose:** Studierende in München um Sophie und Hans Scholl, Christoph Probst, Alexander Schmorell und Willi Graf schrieben 1942 und 1943 Flugblätter. Sophie Scholl war als Jugendliche selbst im BDM (Bund Deutscher Mädel, der Mädchenverband der Hitler-Jugend) gewesen. Am 18. Februar 1943 verteilten Hans und Sophie Scholl Flugblätter in der Münchner Universität und wurden entdeckt. Der Volksgerichtshof, ein NS-Sondergericht, verurteilte sie am 22. Februar 1943 zum Tode, am selben Tag wurden sie hingerichtet. Sophie war 21, Hans 24 Jahre alt.
 
             **Der 20. Juli 1944:** Offiziere um Claus Schenk Graf von Stauffenberg versuchten, Hitler mit einer Bombe zu töten und die Regierung zu stürzen. Das Attentat scheiterte. Viele Beteiligte wurden hingerichtet.
 
@@ -45,7 +45,7 @@ blocks:
 
             **Bischof von Galen:** Er predigte am 3. August 1941 gegen die Ermordung kranker Menschen.
 
-            Daneben gab es Hilfe für Verfolgte und den Widerstand von Gewerkschaftern und Kommunisten, die Wilhelm Leuschner schon kennt.
+            Daneben gab es Hilfe für Verfolgte und den Widerstand von Gewerkschaftern, Sozialdemokraten und Kommunisten. Einen von ihnen kennst du schon: Wilhelm Leuschner.
           en: |
             **The White Rose:** Students in Munich around Sophie and Hans Scholl, Christoph Probst, Alexander Schmorell and Willi Graf wrote leaflets in 1942 and 1943. Sophie Scholl had herself been in the BDM as a young person. On 18 February 1943 Hans and Sophie Scholl distributed leaflets in the University of Munich and were discovered. The People's Court sentenced them to death on 22 February 1943, and they were executed on the same day. Sophie was 21, Hans 24 years old.
 
@@ -55,7 +55,7 @@ blocks:
 
             **Bishop von Galen:** On 3 August 1941 he preached against the murder of sick people.
 
-            There was also help for the persecuted and the resistance of trade unionists and communists, whom you know from Wilhelm Leuschner.
+            There was also help for the persecuted and the resistance of trade unionists, social democrats and communists. You already know one of them: Wilhelm Leuschner.
       - type: quote
         text:
           de: Nichts ist eines Kulturvolkes unwürdiger, als sich ohne Widerstand von einer verantwortungslosen und dunklen Trieben ergebenen Herrscherclique »regieren« zu lassen.
@@ -347,5 +347,5 @@ blocks:
               de: Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
               en: The article binds the state in relation to the individual person.
         explanation:
-          de: Menschenwürde und Grenzen der Staatsgewalt sind die Lehre aus der Diktatur. Artikel 3 verbietet zudem die Benachteiligung wegen Herkunft, Glauben oder politischer Anschauung.
-          en: Human dignity and limits to state power are the lesson from the dictatorship. Article 3 also forbids discrimination because of origin, faith or political opinion.
+          de: Menschenwürde und Grenzen der Staatsgewalt sind die Lehre aus der Diktatur.
+          en: Human dignity and limits to state power are the lesson from the dictatorship.

@@ -18,9 +18,13 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Wie wollten die Nationalsozialisten Menschen überzeugen und lenken?**
 
+            Dieses Kapitel handelt auch von der Ausgrenzung und Verfolgung von Menschen. Es beschreibt sie sachlich und zeigt keine Bilder von Opfern.
+
             Auf dieser Seite kannst du die Grundgedanken der NS-Ideologie erklären. Eine **Ideologie** ist ein Gedankengebäude, das erklären will, wie die Welt ist und wie sie sein soll. Die Propaganda auf der nächsten Seite baut darauf auf.
           en: |
             **Key question of the chapter: How did the Nazis want to convince and steer people?**
+
+            This chapter also deals with the exclusion and persecution of people. It describes this soberly and shows no pictures of victims.
 
             On this page you can explain the basic ideas of Nazi ideology. An **ideology** is a system of ideas that claims to explain how the world is and how it should be. The propaganda on the next page builds on it.
       - type: vue-component
@@ -283,12 +287,12 @@ blocks:
       - type: true-false
         id: fuehrer
         text:
-          de: Nach dem „Führerprinzip“ entschied Hitler erst nach Beratung mit Parlament und Gerichten.
-          en: According to the “leader principle” Hitler decided only after consulting parliament and courts.
-        answer: false
+          de: Nach dem „Führerprinzip“ durften Beamte die Entscheidungen des „Führers“ nicht in Frage stellen.
+          en: According to the “leader principle” officials were not allowed to question the decisions of the “Führer”.
+        answer: true
         explanation:
-          de: Das Prinzip bedeutete das Gegenteil. Der „Führer“ entschied, und die Kontrolle durch Parlament und Gerichte entfiel.
-          en: The principle meant the opposite. The “Führer” decided, and control by parliament and courts was gone.
+          de: Das Prinzip bedeutete Befehl von oben und Gehorsam von unten. Kontrolle durch Parlament und Gerichte entfiel.
+          en: The principle meant orders from above and obedience from below. Control by parliament and courts was gone.
       - type: single-choice
         id: treppe-verbindung
         text:

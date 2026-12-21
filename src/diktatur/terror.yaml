@@ -109,7 +109,7 @@ blocks:
           de: |
             **Wer?** Die **SA** („Sturmabteilung“) der NSDAP verprügelte und verschleppte 1933 Gegner auf der Straße. Die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) übernahmen die dauerhafte Verfolgung.
 
-            **Wie?** Die Polizei verhaftete Menschen in „Schutzhaft“. Das war Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es ein **Konzentrationslager** in Dachau bei München. Dort kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter hin. Zehntausende wurden 1933 in Haft genommen.
+            **Wie?** Die Polizei verhaftete Menschen in „Schutzhaft“. Das war Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es ein **Konzentrationslager** in Dachau bei München. Dort kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter hin. Bis Ende 1933 waren es nach Schätzungen der Forschung bis zu etwa 100 000 Menschen, je nach Zählung weniger.
 
             **Wozu?** Die Gewalt sollte Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher.
 
@@ -117,7 +117,7 @@ blocks:
           en: |
             **Who?** The **SA** ("Sturmabteilung", storm detachment) of the Nazi Party beat up and abducted opponents on the street in 1933. The **SS** ("Schutzstaffel") and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
 
-            **How?** The police arrested people in "protective custody". That meant imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. At first communists, social democrats and trade unionists were sent there. Tens of thousands were taken into custody in 1933.
+            **How?** The police arrested people in "protective custody". That meant imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. At first communists, social democrats and trade unionists were sent there. By the end of 1933, according to estimates by historians, up to about 100,000 people had been taken into custody, fewer depending on the count.
 
             **Why?** The violence was meant to eliminate opponents and to intimidate everyone else. Those who saw what happened to opponents were more likely to keep quiet.
 
@@ -132,8 +132,8 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Die Darstellung des Lebenslaufs stützt sich auf die Gedenkstätte Deutscher Widerstand und die Bundeszentrale für politische Bildung. Sie ist eine Nacherzählung, kein Zitat von Leuschner selbst.
-              en: The account of the life story rests on the German Resistance Memorial Centre and the Federal Agency for Civic Education. It is a retelling, not a quotation of Leuschner himself.
+              de: "Darstellung (2026): Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher Widerstand (Berlin) und die Bundeszentrale für politische Bildung. Er ist eine Nacherzählung, kein Zitat von Leuschner selbst. Wo du mehr sehen kannst: die Gedenkstätte Deutscher Widerstand in Berlin und die KZ-Gedenkstätte Dachau in Bayern."
+              en: "Account (2026): The life story rests on the German Resistance Memorial Centre (Berlin) and the Federal Agency for Civic Education. It is a retelling, not a quotation of Leuschner himself. Where you can see more: the German Resistance Memorial Centre in Berlin and the Dachau concentration camp memorial in Bavaria."
   - type: section
     id: uebung
     title:
@@ -148,8 +148,8 @@ blocks:
         material:
           - type: quote
             text:
-              de: Es sind daher Beschränkungen der persönlichen Freiheit, des Rechts der freien Meinungsäußerung, einschließlich der Pressefreiheit, des Vereins- und Versammlungsrechts [...] zulässig.
-              en: "Restrictions of personal liberty, of the right to free expression of opinion including freedom of the press, of the rights of association and assembly [...] are therefore permitted."
+              de: Es sind daher Beschränkungen der persönlichen Freiheit, des Rechts der freien Meinungsäußerung, einschließlich der Pressefreiheit, des Vereins- und Versammlungsrechts, Eingriffe in das Brief-, Post-, Telegraphen- und Fernsprechgeheimnis, Anordnungen von Haussuchungen und von Beschlagnahmen sowie Beschränkungen des Eigentums auch außerhalb der sonst hierfür bestimmten gesetzlichen Grenzen zulässig.
+              en: "Restrictions of personal liberty, of the right to free expression of opinion including freedom of the press, of the rights of association and assembly, interference with the privacy of letters, post, telegraph and telephone, orders for house searches and seizures, and restrictions on property are therefore also permitted beyond the legal limits otherwise set for them."
             origin:
               author: Reichspräsident Paul von Hindenburg
               work:

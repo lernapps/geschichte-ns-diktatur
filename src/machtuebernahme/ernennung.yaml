@@ -18,9 +18,13 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?**
 
+            Dieses Kapitel handelt auch von Gewalt gegen politische Gegner. Es beschreibt sie sachlich und zeigt keine Bilder von Opfern.
+
             Auf dieser Seite kannst du erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Du baust auf der Weimarer Verfassung auf.
           en: |
             **Key question of the chapter: How could democracy end in a few months in 1933 without anyone abolishing the constitution?**
+
+            This chapter also deals with violence against political opponents. It describes this soberly and shows no pictures of victims.
 
             On this page you can explain how Adolf Hitler became Reich chancellor on 30 January 1933. You build on the Weimar constitution.
       - type: vue-component
@@ -108,8 +112,8 @@ blocks:
             en: Article 53
           year: 1919
         source:
-          de: "Reichs-Gesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
-          en: "Reichs-Gesetzblatt 1919, p. 1383 ff.; English: own translation"
+          de: "Reichsgesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1919, p. 1383 ff.; English: own translation"
         licence: gemeinfrei
       - type: table
         caption:
@@ -198,8 +202,8 @@ blocks:
               work: { de: "Artikel 53", en: "Article 53" }
               year: 1919
             source:
-              de: "Reichs-Gesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
-              en: "Reichs-Gesetzblatt 1919, p. 1383 ff.; English: own translation"
+              de: "Reichsgesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
+              en: "Reichsgesetzblatt 1919, p. 1383 ff.; English: own translation"
             licence: gemeinfrei
         options:
           - text:
