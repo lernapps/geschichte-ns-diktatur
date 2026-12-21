@@ -61,6 +61,44 @@ blocks:
           de: "Reichsgesetzblatt 1933 I, S. 141; englisch: eigene Übersetzung"
           en: "Reichsgesetzblatt 1933 I, p. 141; English: own translation"
         licence: gemeinfrei
+      - type: figure
+        image: images/reichstag-in-flammen-wahlplakat-1933.jpg
+        alt:
+          de: "Orangefarbenes Plakat in Frakturschrift. Die große Schlagzeile lautet „Der Reichstag in Flammen!“, darunter steht „Von Kommunisten in Brand gesteckt!“ und unten „Wählt Hitler Liste 1“."
+          en: "Orange poster in Fraktur lettering. The large headline reads “Der Reichstag in Flammen!” (“The Reichstag in flames!”), below it “Von Kommunisten in Brand gesteckt!” (“Set on fire by communists!”) and at the bottom “Wählt Hitler Liste 1” (“Vote Hitler list 1”)."
+        caption:
+          de: "Propaganda als Quelle: NSDAP-Wahlplakat zur Reichstagswahl vom 5. März 1933. Es behauptet, Kommunisten hätten den Reichstag angezündet, und ruft dazu auf, KPD und SPD „zu zerstampfen“ und „zu zerschmettern“. Wer den Brand legte, ist unter Fachleuten bis heute umstritten. Sicher ist: Die Regierung nutzte ihn, um Gegner zu beschuldigen und Grundrechte aufzuheben."
+          en: "Propaganda as a source: Nazi Party election poster for the Reichstag election of 5 March 1933. It claims that communists set the Reichstag on fire and calls for the KPD and SPD to be “stamped out” and “smashed”. Who started the fire is still disputed among experts. What is certain: the government used it to blame opponents and to abolish basic rights."
+        source: "https://digital.wlb-stuttgart.de/purl/kxp1899081860"
+        author: NSDAP
+        licence: PD
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Wahlplakat der NSDAP"
+          en: "Source card: Nazi Party election poster"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Wahlplakat.", en: "An election poster." }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Die NSDAP als Herausgeberin.", en: "The Nazi Party as publisher." }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "Februar und Anfang März 1933, vor der Wahl am 5. März.",
+                en: "February and early March 1933, before the election of 5 March.",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Wählerinnen und Wähler im ganzen Reich.", en: "For voters across the Reich." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es soll Angst vor Kommunisten machen und Stimmen für die NSDAP bringen.",
+                en: "It is meant to stir fear of communists and win votes for the Nazi Party.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, ein Gegenstand der Zeit. Was er behauptet, ist Propaganda und kein Beleg.",
+                en: "Remains, an object of the time. What it claims is propaganda, not evidence.",
+              }
   - type: section
     id: treppe
     title:
@@ -132,8 +170,31 @@ blocks:
             en: Speech in the Reichstag against the Enabling Act
           year: 1933
         source:
-          de: "Verhandlungen des Reichstags, Stenographische Berichte, 23. März 1933; englisch: eigene Übersetzung"
-          en: "Verhandlungen des Reichstags, stenographic reports, 23 March 1933; English: own translation"
+          de: "Wortlaut nach Dokumente der deutschen Politik, Bd. 1, 1935, S. 36–38 (germanhistorydocs.org, Dokument 1497), Rechtschreibung heutiger Schreibung angepasst; englisch: eigene Übersetzung"
+          en: "Wording after Dokumente der deutschen Politik, vol. 1, 1935, pp. 36–38 (germanhistorydocs.org, document 1497), spelling modernised; English: own translation"
+        licence: gemeinfrei
+      - type: figure
+        image: images/otto-wels-portraet.jpg
+        alt:
+          de: Schwarzweiß-Porträt eines Mannes mit dunklem Haar und Schnurrbart in Anzug und Krawatte, der ernst in die Kamera blickt.
+          en: Black-and-white portrait of a man with dark hair and a moustache in a suit and tie, looking seriously at the camera.
+        caption:
+          de: "Otto Wels (1873–1939), Vorsitzender der SPD. Pressefoto aus der Zeit zwischen etwa 1915 und 1920, vor seiner Rede 1933 entstanden."
+          en: "Otto Wels (1873–1939), chairman of the SPD. Press photo from between about 1915 and 1920, taken long before his speech in 1933."
+        source: "https://www.loc.gov/pictures/item/2014710959/"
+        author: Berliner Illustrations-Gesellschaft (Bain News Service)
+        licence: PD
+      - type: quote
+        text:
+          de: Freiheit und Leben kann man uns nehmen, die Ehre nicht.
+          en: "Freedom and life can be taken from us, but not honour."
+        origin:
+          author: Otto Wels
+          work: { de: "Rede im Reichstag", en: "Speech in the Reichstag" }
+          year: 1933
+        source:
+          de: "Wortlaut nach Paul Meier-Benneckenstein (Hrsg.), Dokumente der deutschen Politik, Bd. 1, 1935, S. 36–38 (online: germanhistorydocs.org, Dokument 1497; nicht gegen das Reichstagsprotokoll abgeglichen); englisch: eigene Übersetzung"
+          en: "Wording after Paul Meier-Benneckenstein (ed.), Dokumente der deutschen Politik, vol. 1, 1935, pp. 36–38 (online: germanhistorydocs.org, document 1497; not compared with the Reichstag minutes); English: own translation"
         licence: gemeinfrei
       - type: table
         caption:
@@ -212,12 +273,49 @@ blocks:
               work: { de: "Rede im Reichstag", en: "Speech in the Reichstag" }
               year: 1933
             source:
-              de: "Verhandlungen des Reichstags, Stenographische Berichte, 23. März 1933; englisch: eigene Übersetzung"
-              en: "Verhandlungen des Reichstags, stenographic reports, 23 March 1933; English: own translation"
+              de: "Wortlaut nach Dokumente der deutschen Politik, Bd. 1, 1935, S. 36–38 (germanhistorydocs.org, Dokument 1497), Rechtschreibung heutiger Schreibung angepasst; englisch: eigene Übersetzung"
+              en: "Wording after Dokumente der deutschen Politik, vol. 1, 1935, pp. 36–38 (germanhistorydocs.org, document 1497), spelling modernised; English: own translation"
             licence: gemeinfrei
         explanation:
           de: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Hier ist es Haltung, nicht Hoffnung auf Erfolg.
           en: A source shows what its author wanted to say. Here it is a stand, not a hope of success.
+      - type: single-choice
+        id: plakat-absicht
+        text:
+          de: Wie ordnest du die Behauptung des Wahlplakats über den Reichstagsbrand richtig ein?
+          en: How do you correctly classify the claim of the election poster about the Reichstag fire?
+        options:
+          - text:
+              de: Es ist Wahlwerbung der NSDAP. Die Behauptung soll Angst machen und gilt nicht als gesicherte Tatsache.
+              en: It is Nazi Party election advertising. The claim is meant to stir fear and is not established fact.
+            correct: true
+            info:
+              de: Eine Quelle zeigt, was ihr Herausgeber will. Das Kärtchen nennt die Absicht.
+              en: A source shows what its publisher wants. The card names the aim.
+          - text:
+              de: Es ist ein amtlicher Bericht der Polizei, der den Brand aufklärt.
+              en: It is an official police report that clears up the fire.
+            correct: false
+            info:
+              de: Herausgeber war die Partei, nicht die Polizei.
+              en: The publisher was the party, not the police.
+          - text:
+              de: Es ist eine Warnung der Kommunisten vor einem Anschlag der Regierung.
+              en: It is a warning from the communists about an attack by the government.
+            correct: false
+            info:
+              de: Das Plakat richtet sich gegen Kommunisten und Sozialdemokraten.
+              en: The poster is aimed against communists and social democrats.
+          - text:
+              de: Es ist ein neutraler Zeitungsbericht, der Wählern bei ihrer Entscheidung helfen soll.
+              en: It is a neutral newspaper report meant to help voters decide.
+            correct: false
+            info:
+              de: Es fordert offen auf, eine Liste zu wählen und Gegner zu bekämpfen.
+              en: It openly calls on people to vote for a list and to fight opponents.
+        explanation:
+          de: Propaganda ist als Quelle wertvoll, weil sie zeigt, wie die Nationalsozialisten Stimmung machten. Die Behauptung selbst belegt sie nicht.
+          en: Propaganda is valuable as a source because it shows how the Nazis stirred up feeling. It does not prove its claim.
       - type: ordering
         id: stufen
         text:
