@@ -1,0 +1,328 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Weltbild der Nationalsozialisten
+  en: The worldview of the Nazis
+description:
+  de: "Die Grundgedanken der NS-Ideologie: „Rassenlehre“, „Volksgemeinschaft“, „Führerprinzip“, „Lebensraum“."
+  en: "The basic ideas of Nazi ideology: “racial doctrine”, “people's community”, “leader principle”, “living space”."
+competencies: [ns-ideologie]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Was glaubten sie?
+      en: What did they believe?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Wie wollten die Nationalsozialisten Menschen überzeugen und lenken?**
+
+            Auf dieser Seite kannst du die Grundgedanken der NS-Ideologie erklären. Eine **Ideologie** ist ein Gedankengebäude, das erklären will, wie die Welt ist und wie sie sein soll. Die Propaganda auf der nächsten Seite baut darauf auf.
+          en: |
+            **Key question of the chapter: How did the Nazis want to convince and steer people?**
+
+            On this page you can explain the basic ideas of Nazi ideology. An **ideology** is a system of ideas that claims to explain how the world is and how it should be. The propaganda on the next page builds on it.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1933
+            bis: 1945
+            name:
+              de: "NS-Diktatur"
+              en: "Nazi dictatorship"
+          frueher:
+            - name:
+                de: "Imperialismus"
+                en: "Imperialism"
+              jahr: 1884
+            - name:
+                de: "Weimarer Verfassung"
+                en: "Weimar constitution"
+              jahr: 1919
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: die NS-Diktatur von 1933 bis 1945, nach dem Imperialismus und der Weimarer Verfassung."
+              en: "Timeline: the Nazi dictatorship from 1933 to 1945, after imperialism and the Weimar constitution."
+        nojs:
+          de: "Zeitstrahl: die NS-Diktatur von 1933 bis 1945, nach dem Imperialismus und der Weimarer Verfassung."
+          en: "Timeline: the Nazi dictatorship from 1933 to 1945, after imperialism and the Weimar constitution."
+  - type: section
+    id: ideen
+    title:
+      de: Vier Grundgedanken
+      en: Four basic ideas
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die NS-Ideologie war kein geordnetes Lehrbuch. Vier Gedanken trugen sie. Die Wörter stammen von den Nationalsozialisten. Deshalb stehen sie in Anführungszeichen.
+
+            **„Rassenlehre“:** Sie behauptete, Menschen gehörten verschiedenen „Rassen“ an, und diese seien unterschiedlich viel wert. Das ist wissenschaftlich falsch. Alle Menschen gehören zu einer Art. Die Lehre diente dazu, Gruppen auszugrenzen, vor allem Jüdinnen und Juden. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+            **„Volksgemeinschaft“:** Sie versprach eine Gemeinschaft aller „Volksgenossen“ ohne Streit und Klassen. Wer nicht dazugehören sollte, wurde ausgegrenzt und verfolgt, zum Beispiel Jüdinnen und Juden, Sinti und Roma, politische Gegner und Menschen mit Behinderung.
+
+            **„Führerprinzip“:** Ein „Führer“ entscheidet, alle anderen gehorchen. Es gab keine Wahl, keine Kritik und keine Gewaltenteilung mehr.
+
+            **„Lebensraum“:** Deutschland sollte Land im Osten erobern. Das führte in den Krieg. Mehr dazu in der App zum [Zweiten Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+          en: |
+            Nazi ideology was not an orderly textbook. Four ideas carried it. The words come from the Nazis. That is why they are in quotation marks.
+
+            **"Racial doctrine" (Rassenlehre):** It claimed that people belong to different "races" and that these are worth different amounts. This is scientifically false. All people belong to one species. The doctrine served to exclude groups, above all Jewish people. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+            **"People's community" (Volksgemeinschaft):** It promised a community of all "fellow members of the people" without quarrels and classes. Those who were not meant to belong were excluded and persecuted, for example Jews, Sinti and Roma, political opponents and people with disabilities.
+
+            **"Leader principle" (Führerprinzip):** A "Führer" decides, everyone else obeys. There was no more election, no criticism and no separation of powers.
+
+            **"Living space" (Lebensraum):** Germany was to conquer land in the east. That led to war. More in the app on the [Second World War](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+      - type: definition
+        term: { de: "Ideologie", en: "Ideology" }
+        explanation:
+          de: Ein Gedankengebäude, das erklären will, wie die Welt ist und wie sie sein soll.
+          en: A system of ideas that claims to explain how the world is and how it should be.
+      - type: quote
+        text:
+          de: Staatsbürger kann nur sein, wer Volksgenosse ist. Volksgenosse kann nur sein, wer deutschen Blutes ist, ohne Rücksichtnahme auf Konfession. Kein Jude kann daher Volksgenosse sein.
+          en: "A citizen can only be someone who is a fellow member of the people. A fellow member of the people can only be someone of German blood, regardless of denomination. No Jew can therefore be a fellow member of the people."
+        origin:
+          author: NSDAP
+          work:
+            de: Parteiprogramm, Punkt 4
+            en: Party programme, point 4
+          year: 1920
+        source:
+          de: "Programm der NSDAP vom 24. Februar 1920; englisch: eigene Übersetzung"
+          en: "Programme of the Nazi Party of 24 February 1920; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4"
+          en: "Source card: Nazi Party programme, point 4"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Punkt aus dem Programm einer Partei.", en: "A point from the programme of a party." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Die Führung der noch kleinen NSDAP in München.",
+                en: "The leadership of the still small Nazi Party in Munich.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - {
+                de: "24. Februar 1920, lange vor der Machtübernahme.",
+                en: "24 February 1920, long before the takeover of power.",
+              }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Anhänger und Versammlungsgäste.", en: "For supporters and people at meetings." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Partei wollte ihre Ziele bekannt machen und Anhänger gewinnen.",
+                en: "The party wanted to make its aims known and win supporters.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, ein Programm der Zeit. Es zeigt, was die Partei wollte, nicht, wie sie später handelte.",
+                en: "Remains, a programme of the time. It shows what the party wanted, not how it later acted.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: begriffe
+        text:
+          de: Ordne jedem Begriff der Nationalsozialisten zu, was er bedeutete.
+          en: Match each Nazi term to what it meant.
+        pairs:
+          - left: { de: "„Rassenlehre“", en: "“Racial doctrine”" }
+            right:
+              {
+                de: "Menschen seien angeblich unterschiedlich viel wert.",
+                en: "People were supposedly worth different amounts.",
+              }
+          - left: { de: "„Volksgemeinschaft“", en: "“People's community”" }
+            right: { de: "Eine Gemeinschaft, die andere ausschloss.", en: "A community that excluded others." }
+          - left: { de: "„Führerprinzip“", en: "“Leader principle”" }
+            right:
+              {
+                de: "Befehle kommen von oben, Kritik ist nicht erlaubt.",
+                en: "Orders come from above and criticism is not allowed.",
+              }
+          - left: { de: "„Lebensraum“", en: "“Living space”" }
+            right: { de: "Anspruch auf Land im Osten.", en: "A claim to land in the east." }
+        explanation:
+          de: Jeder Begriff gehört zu einem Ziel. Zusammen ergaben sie das Weltbild, auf dem Terror und Krieg aufbauten.
+          en: Each term belongs to an aim. Together they formed the worldview on which terror and war were built.
+      - type: single-choice
+        id: programm-punkt
+        text:
+          de: Was zeigt Punkt 4 des Parteiprogramms über die „Volksgemeinschaft“?
+          en: What does point 4 of the party programme show about the “people's community”?
+        material:
+          - type: quote
+            text:
+              de: Staatsbürger kann nur sein, wer Volksgenosse ist. Volksgenosse kann nur sein, wer deutschen Blutes ist, ohne Rücksichtnahme auf Konfession. Kein Jude kann daher Volksgenosse sein.
+              en: "A citizen can only be someone who is a fellow member of the people. A fellow member of the people can only be someone of German blood, regardless of denomination. No Jew can therefore be a fellow member of the people."
+            origin:
+              author: NSDAP
+              work: { de: "Parteiprogramm, Punkt 4", en: "Party programme, point 4" }
+              year: 1920
+            source:
+              de: "Programm der NSDAP vom 24. Februar 1920; englisch: eigene Übersetzung"
+              en: "Programme of the Nazi Party of 24 February 1920; English: own translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Wer dazugehört, sollte von angeblicher Abstammung abhängen, und Juden wurden ausdrücklich ausgeschlossen.
+              en: Belonging was to depend on supposed ancestry, and Jews were explicitly excluded.
+            correct: true
+            info:
+              de: Schon 1920 stand der Ausschluss im Programm. Später wurde er Politik des Staates.
+              en: The exclusion was in the programme as early as 1920. Later it became state policy.
+          - text:
+              de: Wer dazugehört, sollte vom Wohnort und vom Pass abhängen, die Religion war gleichgültig.
+              en: Belonging was to depend on place of residence and passport, and religion did not matter.
+            correct: false
+            info:
+              de: Der Text nennt „Blut“ als Bedingung, nicht Wohnort oder Pass. Die Religion wird nur genannt, um Juden auszuschließen.
+              en: The text names “blood” as the condition, not residence or passport. Religion is mentioned only to exclude Jews.
+          - text:
+              de: Wer dazugehört, sollte sich durch Leistung für den Staat verdienen können.
+              en: Belonging was to be something one could earn through service to the state.
+            correct: false
+            info:
+              de: Von Leistung ist nicht die Rede. Es geht um Abstammung.
+              en: Service is not mentioned. It is about ancestry.
+          - text:
+              de: Wer dazugehört, sollte in freien Wahlen bestimmt werden.
+              en: Belonging was to be decided in free elections.
+            correct: false
+            info:
+              de: Der Text legt die Bedingung fest und lässt niemanden entscheiden.
+              en: The text sets the condition and lets no one decide.
+        explanation:
+          de: Das Programm zeigt, was die Partei 1920 wollte. Ob sie es später tat, zeigen erst andere Quellen.
+          en: The programme shows what the party wanted in 1920. Whether it later did so, only other sources show.
+      - type: multiple-choice
+        id: rassenlehre
+        text:
+          de: Welche Aussagen über die „Rassenlehre“ stimmen?
+          en: Which statements about “racial doctrine” are true?
+        options:
+          - text:
+              de: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.
+              en: It is scientifically untenable, because all people belong to one species.
+            correct: true
+            info:
+              de: Biologisch gibt es keine „Menschenrassen“ mit unterschiedlichem Wert.
+              en: Biologically there are no human “races” of different value.
+          - text:
+              de: Sie diente als Begründung, um Gruppen auszugrenzen und zu verfolgen.
+              en: It served as a justification to exclude and persecute groups.
+            correct: true
+            info:
+              de: Auf ihr bauten die Gesetze gegen Jüdinnen und Juden und später die Morde auf.
+              en: The laws against Jews and later the murders were built on it.
+          - text:
+              de: Sie wurde erst 1933 von den Nationalsozialisten erfunden.
+              en: It was invented by the Nazis only in 1933.
+            correct: false
+            info:
+              de: Ähnliche Gedanken gab es seit dem 19. Jahrhundert, auch im Imperialismus. Neu war, dass ein Staat sie zur Politik machte.
+              en: Similar ideas existed since the 19th century, also in imperialism. What was new is that a state made them policy.
+          - text:
+              de: Sie stützte sich auf genaue Messungen der Wissenschaft.
+              en: It rested on precise measurements by science.
+            correct: false
+            info:
+              de: Sie benutzte wissenschaftlich klingende Wörter, hielt einer Prüfung aber nicht stand.
+              en: It used scientific-sounding words but did not stand up to examination.
+        explanation:
+          de: "Der Gedanke war alt, die Folgen waren neu: Ein Staat machte ihn zur Grundlage seiner Gesetze."
+          en: "The idea was old, the consequences were new: a state made it the basis of its laws."
+      - type: true-false
+        id: fuehrer
+        text:
+          de: Nach dem „Führerprinzip“ entschied Hitler erst nach Beratung mit Parlament und Gerichten.
+          en: According to the “leader principle” Hitler decided only after consulting parliament and courts.
+        answer: false
+        explanation:
+          de: Das Prinzip bedeutete das Gegenteil. Der „Führer“ entschied, und die Kontrolle durch Parlament und Gerichte entfiel.
+          en: The principle meant the opposite. The “Führer” decided, and control by parliament and courts was gone.
+      - type: single-choice
+        id: treppe-verbindung
+        text:
+          de: Warum passte das „Führerprinzip“ zu dem, was auf der Treppe in die Diktatur geschah?
+          en: Why did the “leader principle” fit what happened on the staircase into dictatorship?
+        options:
+          - text:
+              de: Wahlen, Reichstag und Parteien fielen weg, sodass nur noch Befehle von oben galten.
+              en: Elections, Reichstag and parties fell away, so that only orders from above applied.
+            correct: true
+            info:
+              de: Die durchgestrichenen Pfeile sind genau die Kontrollen, die das Prinzip nicht duldete.
+              en: The crossed-out arrows are exactly the controls that the principle did not tolerate.
+          - text:
+              de: Der Reichspräsident bekam mehr Rechte und kontrollierte Hitler.
+              en: The Reich President gained more rights and controlled Hitler.
+            correct: false
+            info:
+              de: Das Amt des Präsidenten wurde 1934 mit dem des Kanzlers vereinigt.
+              en: The president's office was combined with the chancellor's in 1934.
+          - text:
+              de: Der Reichstag bekam das Recht, Hitler abzusetzen.
+              en: The Reichstag gained the right to remove Hitler.
+            correct: false
+            info:
+              de: Der Reichstag verlor Rechte und wurde zum Zuschauer.
+              en: The Reichstag lost rights and became a bystander.
+          - text:
+              de: Die Länder bekamen mehr Selbstständigkeit.
+              en: The states gained more independence.
+            correct: false
+            info:
+              de: Die Länder wurden gleichgeschaltet.
+              en: The states were coordinated (gleichgeschaltet).
+        explanation:
+          de: "Die Ideologie rechtfertigte, was die Gesetze schufen: eine Macht ohne Kontrolle."
+          en: "The ideology justified what the laws created: power without control."

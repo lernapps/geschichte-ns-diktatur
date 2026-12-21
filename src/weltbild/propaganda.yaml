@@ -1,0 +1,257 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Propaganda entschlüsseln
+  en: Decoding propaganda
+description:
+  de: Wie die NS-Propaganda Menschen beeinflussen wollte, und wie du eine Propagandaquelle prüfst.
+  en: How Nazi propaganda wanted to influence people, and how you examine a propaganda source.
+competencies: [propaganda]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer will mich wozu bringen?
+      en: Who wants me to do what?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite kannst du an Beispielen zeigen, wie die NS-Propaganda die Menschen beeinflussen wollte. **Propaganda** ist gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und lässt Gegenstimmen weg. Du hast schon ein Wahlplakat als Propaganda gelesen. Hier kommt ein Gegenstand dazu.
+
+            Im März 1933 entstand das „Reichsministerium für Volksaufklärung und Propaganda“ unter Joseph Goebbels. Es kontrollierte Presse, Rundfunk, Film und Kultur.
+          en: |
+            On this page you can show with examples how Nazi propaganda wanted to influence people. **Propaganda** is targeted promotion of an opinion. It works with feelings and leaves out opposing voices. You have already read an election poster as propaganda. Here an object joins it.
+
+            In March 1933 the "Reich Ministry for Public Enlightenment and Propaganda" was set up under Joseph Goebbels. It controlled press, radio, film and culture.
+      - type: figure
+        image: images/volksempfaenger-ve301w.jpg
+        alt:
+          de: Dunkelbraunes Radiogerät aus Bakelit mit rundem Lautsprecher in der Mitte und drei Drehknöpfen vor rosa Hintergrund.
+          en: Dark brown radio made of Bakelite with a round loudspeaker in the middle and three knobs against a pink background.
+        caption:
+          de: "Quelle als Gegenstand: Der Volksempfänger VE 301 W, 1933. Er war billig, damit möglichst viele Haushalte Radio hören konnten."
+          en: "A source as an object: the “Volksempfänger” (people's receiver) VE 301 W, 1933. It was cheap so that as many households as possible could listen to the radio."
+        source: "https://rlp.museum-digital.de/object/75766"
+        author: Rainer Blazejewicz (Foto)
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Volksempfänger VE 301 W"
+          en: "Source card: Volksempfänger VE 301 W"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Radiogerät aus Bakelit.", en: "A radio set made of Bakelite." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Hergestellt von der Firma IDEAL-Werke, auf Veranlassung des Propagandaministeriums.",
+                en: "Made by the firm IDEAL-Werke, at the instigation of the propaganda ministry.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1933.", en: "1933." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für alle Haushalte, auch für ärmere.", en: "For all households, also poorer ones." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Reden und Programme der Regierung sollten jeden Haushalt erreichen.",
+                en: "Speeches and programmes of the government were to reach every household.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - { de: "Überrest, ein Gegenstand der Zeit.", en: "Remains, an object of the time." }
+  - type: section
+    id: mittel
+    title:
+      de: Mittel und Wirkung
+      en: Means and effect
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Wie arbeitete die Propaganda?** Sie nutzte alle Wege, die Menschen erreichten:
+
+            - **Rundfunk:** Reden kamen in die Wohnung. Ausländische Sender abzuhören war später verboten.
+            - **Presse:** Zeitungen durften nur noch melden, was erlaubt war.
+            - **Kino:** Die Wochenschau zeigte ausgewählte Bilder vor dem Film.
+            - **Plakate und Aufmärsche:** Einfache Sätze, immer wieder. Massenveranstaltungen gaben das Gefühl, dazuzugehören.
+
+            Die Mittel waren: ein **Feindbild** („die anderen sind schuld“), einfache Schlagworte, Gefühle wie Angst und Stolz, Wiederholung. Propaganda besteht nicht nur aus Lügen. Sie wählt aus, lässt weg und mischt Wahres und Falsches.
+          en: |
+            **How did propaganda work?** It used every route that reached people:
+
+            - **Radio:** Speeches came into the home. Listening to foreign stations was later banned.
+            - **Press:** Newspapers could only report what was allowed.
+            - **Cinema:** The newsreel showed selected pictures before the film.
+            - **Posters and marches:** Simple sentences, again and again. Mass events gave a feeling of belonging.
+
+            The means were: an **enemy image** ("the others are to blame"), simple slogans, feelings such as fear and pride, repetition. Propaganda does not consist only of lies. It selects, leaves out and mixes true and false.
+      - type: definition
+        term: { de: "Propaganda", en: "Propaganda" }
+        explanation:
+          de: Gezielte Werbung für eine Meinung, die mit Gefühlen arbeitet und andere Sichten weglässt.
+          en: Targeted promotion of an opinion that works with feelings and leaves out other views.
+      - type: note
+        title: { de: "Merke", en: "Remember" }
+        blocks:
+          - type: text
+            text:
+              de: Eine Propagandaquelle sagt wenig darüber, wie die Welt war. Sie sagt viel darüber, was ihr Absender wollte. Frage immer zuerst nach Absender, Empfänger und Absicht.
+              en: A propaganda source says little about how the world was. It says a lot about what its sender wanted. Always ask first about sender, recipient and aim.
+  - type: section
+    id: heute
+    title:
+      de: Heute
+      en: Today
+    blocks:
+      - type: text
+        text:
+          de: "Die Fragen von dieser Seite helfen dir auch heute: bei Werbung, in sozialen Netzwerken, bei Gerüchten. Frage: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht?"
+          en: "The questions from this page also help you today: with advertising, on social networks, with rumours. Ask: who published this? Why? What does it not show?"
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: volksempfaenger
+        text:
+          de: Was lässt sich aus dem Volksempfänger als Quelle am sichersten schließen?
+          en: What can be most safely concluded from the Volksempfänger as a source?
+        options:
+          - text:
+              de: Die Regierung wollte ihre Botschaften in möglichst viele Haushalte tragen.
+              en: The government wanted to carry its messages into as many households as possible.
+            correct: true
+            info:
+              de: Der niedrige Preis zielt auf möglichst viele Hörer, das zeigt die Absicht.
+              en: The low price aims at as many listeners as possible, which shows the intention.
+          - text:
+              de: Alle, die ein Gerät besaßen, glaubten, was im Radio gesagt wurde.
+              en: Everyone who owned a set believed what was said on the radio.
+            correct: false
+            info:
+              de: Ein Gerät zeigt Besitz, nicht Glauben. Viele hörten skeptisch zu.
+              en: A set shows ownership, not belief. Many listened sceptically.
+          - text:
+              de: Das Gerät zeigt, dass es kaum Propaganda gab, weil es nur Musik spielte.
+              en: The set shows that there was hardly any propaganda, because it only played music.
+            correct: false
+            info:
+              de: Über das Radio liefen auch Reden und Nachrichten der Regierung.
+              en: Speeches and news of the government also came over the radio.
+          - text:
+              de: Der Volksempfänger wurde von den Gegnern der Regierung gebaut.
+              en: The Volksempfänger was built by opponents of the government.
+            correct: false
+            info:
+              de: Er entstand auf Veranlassung des Propagandaministeriums.
+              en: It was made at the instigation of the propaganda ministry.
+        explanation:
+          de: Ein Gegenstand zeigt Absicht und Möglichkeit. Ob Menschen überzeugt waren, zeigen andere Quellen.
+          en: An object shows intention and possibility. Whether people were convinced, other sources show.
+      - type: matching
+        id: mittel-wirkung
+        text:
+          de: Ordne jedem Mittel der Propaganda zu, wie es wirken sollte.
+          en: Match each means of propaganda to how it was meant to work.
+        pairs:
+          - left: { de: "Rundfunk", en: "Radio" }
+            right: { de: "Reden erreichen jeden Haushalt.", en: "Speeches reach every household." }
+          - left: { de: "Zeitung", en: "Newspaper" }
+            right: { de: "Nur erlaubte Meldungen erscheinen.", en: "Only permitted reports appear." }
+          - left: { de: "Wochenschau", en: "Newsreel" }
+            right:
+              {
+                de: "Ausgewählte Bilder beeinflussen die Stimmung im Kino.",
+                en: "Selected pictures influence the mood in the cinema.",
+              }
+          - left: { de: "Massenveranstaltung", en: "Mass event" }
+            right: { de: "Das Gefühl, dazuzugehören, wird gestärkt.", en: "The feeling of belonging is strengthened." }
+        distractors:
+          - { de: "Gegenstimmen kommen ausführlich zu Wort.", en: "Opposing voices are heard at length." }
+        explanation:
+          de: Jedes Mittel hatte denselben Zweck, nämlich Zustimmung zu erzeugen und Widerspruch zu verhindern.
+          en: Every means had the same purpose, to produce agreement and prevent contradiction.
+      - type: multiple-choice
+        id: erkennen
+        text:
+          de: Woran erkennst du in einer Quelle Propaganda? Wähle alle passenden Merkmale.
+          en: How do you recognise propaganda in a source? Choose all matching features.
+        options:
+          - text:
+              de: Ein Feindbild, an dem alles Schlechte festgemacht wird.
+              en: An enemy image on which everything bad is blamed.
+            correct: true
+            info:
+              de: Das lenkt Wut auf eine Gruppe.
+              en: This directs anger at a group.
+          - text:
+              de: Einfache Schlagworte, die sich oft wiederholen.
+              en: Simple slogans that repeat often.
+            correct: true
+            info:
+              de: Wiederholung macht Sätze vertraut und lässt sie wahr wirken.
+              en: Repetition makes sentences familiar and makes them seem true.
+          - text:
+              de: Gefühle wie Angst oder Stolz statt Belegen.
+              en: Feelings such as fear or pride instead of evidence.
+            correct: true
+            info:
+              de: Gefühle wirken schneller als Argumente.
+              en: Feelings work faster than arguments.
+          - text:
+              de: Alle Behauptungen sind vollständig erfunden.
+              en: All claims are completely invented.
+            correct: false
+            info:
+              de: Propaganda mischt Wahres und Falsches und lässt weg.
+              en: Propaganda mixes true and false and leaves things out.
+        explanation:
+          de: Ob etwas wahr ist, prüfst du mit anderen Quellen. Die Merkmale zeigen nur, dass jemand dich lenken will.
+          en: Whether something is true you check with other sources. The features only show that someone wants to steer you.
+      - type: single-choice
+        id: heute-frage
+        text:
+          de: "Ein Video in einem Netzwerk zeigt nur Streit und ruft: „Die anderen sind schuld!“ Was fragst du zuerst?"
+          en: "A video on a network shows only quarrels and calls out: “The others are to blame!” What do you ask first?"
+        options:
+          - text:
+              de: Wer hat das veröffentlicht, wozu, und was zeigt es nicht?
+              en: Who published this, why, and what does it not show?
+            correct: true
+            info:
+              de: "Das sind die Fragen der Quellenlupe: Absender, Absicht, Auslassung."
+              en: "These are the questions of the source lens: sender, aim, omission."
+          - text:
+              de: Wie viele Menschen haben das Video schon gesehen?
+              en: How many people have already watched the video?
+            correct: false
+            info:
+              de: Viele Aufrufe sagen nichts darüber, ob es stimmt.
+              en: Many views say nothing about whether it is true.
+          - text:
+              de: Gefällt mir die Meinung, die darin gezeigt wird?
+              en: Do I like the opinion shown in it?
+            correct: false
+            info:
+              de: Ob dir etwas gefällt, prüft nicht, ob es stimmt.
+              en: Whether you like something does not check whether it is true.
+          - text:
+              de: Ist das Video lustig gemacht und leicht zu verstehen?
+              en: Is the video made in a funny way and easy to understand?
+            correct: false
+            info:
+              de: Einfachheit gehört zu den Mitteln der Propaganda.
+              en: Simplicity is one of the means of propaganda.
+        explanation:
+          de: Die Fragen nach Absender und Absicht gelten für ein Plakat von 1933 und für ein Video von heute.
+          en: The questions about sender and aim apply to a poster of 1933 and to a video of today.
+      - type: true-false
+        id: leitfrage-kapitel
+        text:
+          de: "Zur Leitfrage dieses Kapitels: Die Nationalsozialisten wollten Menschen vor allem überzeugen, indem sie Gegenstimmen zuließen."
+          en: "On the key question of this chapter: the Nazis wanted to convince people above all by allowing opposing voices."
+        answer: false
+        explanation:
+          de: Sie kontrollierten Presse und Rundfunk und ließen Gegenstimmen nicht zu. Überzeugen und Lenken gehörten zusammen.
+          en: They controlled press and radio and did not allow opposing voices. Convincing and steering belonged together.

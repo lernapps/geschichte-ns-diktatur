@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weltbild und Propaganda
+  en: Worldview and propaganda
+summary:
+  de: Woran die Nationalsozialisten glaubten, und wie sie versuchten, Menschen mit Propaganda zu lenken.
+  en: What the Nazis believed, and how they tried to steer people with propaganda.
+pages: [recap, ideologie, propaganda]

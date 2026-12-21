@@ -162,7 +162,7 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Auftrag des Orchestrators: weiterbauen
 - [x] Kapitel machtuebernahme: recap, ermaechtigung (Wels-Rede), gleichschaltung mit Treppe und Urteil
-- [ ] Kapitel weltbild: recap, ideologie, propaganda (Quellenkärtchen, Plakate als Quelle)
+- [x] Kapitel weltbild: recap, ideologie, propaganda (Quellenkärtchen, Plakate als Quelle)
 - [ ] Kapitel diktatur: terror, totalitaer, alltag, widerstand (Lebensläufe, Handlungsspielräume, Gegenwartsbezug)
 - [ ] Glossar, Bilder mit Nachweis, Englisch prüfen, Prüfer Lernende und Fach, Funde einarbeiten
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
