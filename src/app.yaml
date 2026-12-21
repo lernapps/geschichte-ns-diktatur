@@ -1,10 +1,17 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/nationalsozialismus
+title:
+  de: Die NS-Diktatur
+  en: The Nazi dictatorship
+intro:
+  de: |
+    Im Januar 1933 war Deutschland eine Demokratie. Wenige Monate später war es eine Diktatur. Hier prüfst du, wie das möglich war: an Gesetzen, Reden, Plakaten und Lebensläufen. Du liest Quellen und fragst jedes Mal: Wer schreibt, an wen und wozu?
+
+    Das Thema ist ernst. Es geht um die Zerstörung der Demokratie und um Gewalt gegen Menschen. Opfer erscheinen mit ihren Namen. Die Sprache der Täter steht in Anführungszeichen und wird erklärt. Krieg und Völkermord haben eigene Apps, die du am Ende dieser Seiten findest.
+  en: |
+    In January 1933 Germany was a democracy. A few months later it was a dictatorship. Here you check how that was possible, using laws, speeches, posters and life stories. You read sources and ask every time: who is writing, to whom and why?
+
+    The subject is serious. It is about the destruction of democracy and about violence against people. Victims appear by name. The language of the perpetrators is put in quotation marks and explained. The war and the genocide have apps of their own, which you find at the end of these pages.
+languages: [de, en]
+chapters: [machtuebernahme]

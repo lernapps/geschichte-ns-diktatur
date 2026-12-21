@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Was du aus der Weimarer Republik brauchst, bevor die Demokratie 1933 endet.
+  en: What you need from the Weimar Republic before democracy ends in 1933.
+recap: geschichte/scheitern-von-weimar
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann mehrere Ursachen für das Scheitern der Weimarer Republik nennen und gewichten.** Wenn nicht, schau in die App zur [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/). Hier kurz, was du für 1933 brauchst:
+
+        - Die Verfassung von 1919 verteilte die Macht. Das Volk wählte den **Reichstag** und den **Reichspräsidenten**. Der Präsident ernannte den Reichskanzler und konnte ihn entlassen. Der Reichstag konnte den Kanzler stürzen.
+        - Artikel 48 erlaubte dem Präsidenten **Notverordnungen**. Der Reichstag konnte sie aufheben.
+        - Ab 1930 regierten Kanzler ohne Mehrheit im Reichstag mit solchen Notverordnungen. Das nennt man **Präsidialkabinette**.
+        - Dazu kamen die Weltwirtschaftskrise mit etwa sechs Millionen Arbeitslosen und viele Menschen, die die Demokratie ablehnten.
+      en: |
+        Can you do this already? **I can name several causes of the collapse of the Weimar Republic and weigh them.** If not, look at the app on the [Weimar Republic](https://lernapps.net/geschichte-weimarer-republik/). Here is what you need for 1933 in short:
+
+        - The constitution of 1919 divided power. The people elected the **Reichstag** and the **Reich President**. The president appointed the chancellor and could dismiss him. The Reichstag could topple the chancellor.
+        - Article 48 allowed the president to issue **emergency decrees**. The Reichstag could cancel them.
+        - From 1930 chancellors governed without a majority in the Reichstag with such decrees. These governments are called **presidential cabinets**.
+        - On top came the Great Depression with about six million unemployed and many people who rejected democracy.
+  - type: vue-component
+    component: SchaubildAnzeige
+    props:
+      kaesten:
+        data: verfassung-weimar-kaesten
+      pfeile:
+        data: verfassung-weimar-pfeile
+      verben:
+        data: verfassung-weimar-verben
+      texte:
+        amt: { de: "Amt", en: "Office" }
+        herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
+        liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
+        satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
+        titel: { de: "Schaubild: Verfassung von Weimar 1919", en: "Diagram: the Weimar constitution of 1919" }
+        versammlung: { de: "Versammlung", en: "Assembly" }
+        volk: { de: "Volk", en: "People" }
+        weg: { de: "bis", en: "until" }
+        wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+    nojs:
+      de: "Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben."
+      en: "Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the chancellor and cancel emergency decrees."
+  - type: self-test
+    question:
+      de: Wer konnte nach der Verfassung von 1919 einen Reichskanzler entlassen?
+      en: Who could dismiss a chancellor under the constitution of 1919?
+    options:
+      - text:
+          de: "Der Reichspräsident, und der Reichstag konnte ihn stürzen."
+          en: "The Reich President, and the Reichstag could topple him."
+        correct: true
+        info:
+          de: "Beide hatten ein Mittel gegen den Kanzler. Das schützte vor zu viel Macht an einer Stelle."
+          en: "Both had a means against the chancellor. That protected against too much power in one place."
+      - text:
+          de: "Nur das Volk in einer Volksabstimmung."
+          en: "Only the people in a referendum."
+        correct: false
+        info:
+          de: "Das Volk wählte, entließ aber keinen Kanzler direkt."
+          en: "The people elected but did not dismiss a chancellor directly."
+    right:
+      de: "Genau, das merkst du dir für die Treppe: Diese Pfeile fallen weg."
+      en: "Exactly, remember this for the staircase: these arrows will go."
+    wrong:
+      de: "Schau dir die Pfeile im Schaubild an: Wer hat welches Mittel?"
+      en: "Look at the arrows in the diagram: who has which means?"
