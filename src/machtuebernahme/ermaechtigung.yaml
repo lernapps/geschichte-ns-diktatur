@@ -1,0 +1,348 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Ermächtigungsgesetz
+  en: The Enabling Act
+description:
+  de: Wie der Reichstag der Regierung im März 1933 die Gesetzgebung überließ, und wer dagegen sprach.
+  en: How the Reichstag handed lawmaking to the government in March 1933, and who spoke against it.
+competencies: [ermaechtigungsgesetz]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Stufe zwei und drei
+      en: Steps two and three
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite kannst du erklären, wie die Nationalsozialisten 1933 mit dem **Ermächtigungsgesetz** die Demokratie und den Rechtsstaat abschafften. Davor stand die Ernennung Hitlers. Jetzt streichst du die ersten Pfeile der Verfassung durch.
+
+            Am 27. Februar 1933 brannte das Reichstagsgebäude. Schon am nächsten Tag erließ Reichspräsident Hindenburg auf Wunsch der Regierung die Verordnung zum Schutz von Volk und Staat. Sie setzte wichtige Grundrechte „bis auf weiteres“ außer Kraft:
+          en: |
+            On this page you can explain how in 1933 the Nazis abolished democracy and the rule of law with the **Enabling Act**. Before it came Hitler's appointment. Now you cross out the first arrows of the constitution.
+
+            On 27 February 1933 the Reichstag building burned. The very next day Reich President Hindenburg, at the government's request, issued the Decree for the Protection of People and State. It suspended important basic rights "until further notice":
+      - type: quote
+        text:
+          de: Es sind daher Beschränkungen der persönlichen Freiheit, des Rechts der freien Meinungsäußerung, einschließlich der Pressefreiheit, des Vereins- und Versammlungsrechts, Eingriffe in das Brief-, Post-, Telegraphen- und Fernsprechgeheimnis, Anordnungen von Haussuchungen und von Beschlagnahmen sowie Beschränkungen des Eigentums auch außerhalb der sonst hierfür bestimmten gesetzlichen Grenzen zulässig.
+          en: "Restrictions of personal liberty, of the right to free expression of opinion including freedom of the press, of the rights of association and assembly, interference with the privacy of letters, post, telegraph and telephone, orders for house searches and seizures, and restrictions on property are therefore also permitted beyond the legal limits otherwise set for them."
+        origin:
+          author: Reichspräsident Paul von Hindenburg
+          work:
+            de: Verordnung zum Schutz von Volk und Staat, § 1
+            en: Decree for the Protection of People and State, § 1
+          year: 1933
+        source:
+          de: "Reichsgesetzblatt 1933 I, S. 83; englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1933 I, p. 83; English: own translation"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Die Polizei konnte nun Menschen ohne Gerichtsbeschluss verhaften. Tausende Kommunisten und andere Gegner kamen in Haft. Bei der Reichstagswahl am 5. März 1933 wurde die NSDAP mit etwa 44 % stärkste Partei, aber sie hatte keine eigene Mehrheit.
+
+            Am 23. März 1933 sollte der Reichstag über das Ermächtigungsgesetz abstimmen. Er tagte in der Berliner Kroll-Oper, weil sein Haus ausgebrannt war. Vor dem Saal standen SA- und SS-Männer. Die kommunistischen Abgeordneten fehlten, viele waren verhaftet oder geflohen. Das Gesetz brauchte eine Zweidrittelmehrheit. Es wurde mit 444 zu 94 Stimmen angenommen. Nur die SPD stimmte mit Nein.
+          en: |
+            The police could now arrest people without a court order. Thousands of communists and other opponents were imprisoned. In the Reichstag election of 5 March 1933 the Nazi Party became the strongest party with about 44 %, but it had no majority of its own.
+
+            On 23 March 1933 the Reichstag was to vote on the Enabling Act. It met in the Kroll Opera House in Berlin because its own building had burned down. SA and SS men stood outside the hall. The communist deputies were missing, many were arrested or had fled. The law needed a two-thirds majority. It passed by 444 votes to 94. Only the SPD voted No.
+      - type: quote
+        text:
+          de: Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden. [...] Die von der Reichsregierung beschlossenen Reichsgesetze können von der Reichsverfassung abweichen, soweit sie nicht die Einrichtung des Reichstags und des Reichsrats als solche zum Gegenstand haben.
+          en: "Reich laws can also be passed by the Reich government, besides the procedure laid down in the Reich constitution. [...] Reich laws passed by the Reich government may deviate from the Reich constitution, as long as they do not concern the institution of the Reichstag and the Reichsrat as such."
+        origin:
+          author: Reichstag und Reichsrat
+          work:
+            de: Gesetz zur Behebung der Not von Volk und Reich (Ermächtigungsgesetz), Artikel 1 und 2
+            en: Law to Remedy the Distress of People and Reich (Enabling Act), Articles 1 and 2
+          year: 1933
+        source:
+          de: "Reichsgesetzblatt 1933 I, S. 141; englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1933 I, p. 141; English: own translation"
+        licence: gemeinfrei
+  - type: section
+    id: treppe
+    title:
+      de: "Die Treppe: zwei Pfeile fallen weg"
+      en: "The staircase: two arrows fall away"
+    blocks:
+      - type: text
+        text:
+          de: Auf dem Papier galt die Verfassung weiter. In Wirklichkeit konnte die Regierung nun allein Gesetze machen. Das Schaubild streicht durch, was der Reichstag danach nicht mehr kontrollierte.
+          en: On paper the constitution still applied. In reality the government could now make laws alone. The diagram crosses out what the Reichstag no longer controlled afterwards.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            data: verfassung-weimar-kaesten
+          pfeile:
+            data: treppe-2
+          verben:
+            data: verfassung-weimar-verben
+          texte:
+            amt:
+              de: Amt
+              en: Office
+            herrscher:
+              de: Staatsoberhaupt
+              en: Head of state
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            titel:
+              de: "Treppe in die Diktatur: nach dem 24. März 1933"
+              en: "Staircase into dictatorship: after 24 March 1933"
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            volk:
+              de: Volk
+              en: People
+            weg:
+              de: bis
+              en: until
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+        nojs:
+          de: "Schaubild der Weimarer Verfassung. Durchgestrichen seit dem 24. März 1933: Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf. Alle anderen Pfeile bestehen noch."
+          en: "Diagram of the Weimar constitution. Crossed out since 24 March 1933: the Reichstag topples the chancellor and cancels emergency decrees. All other arrows still exist."
+  - type: section
+    id: wels
+    title:
+      de: Eine Gegenstimme
+      en: A voice against
+    blocks:
+      - type: text
+        text:
+          de: Der SPD-Vorsitzende **Otto Wels** sprach am 23. März 1933 als Einziger gegen das Gesetz. Seine Partei war schon verfolgt worden. Er sprach vor den Abgeordneten und vor der Öffentlichkeit. Er wusste, dass die Abstimmung verloren war.
+          en: SPD chairman **Otto Wels** was the only one who spoke against the law on 23 March 1933. His party had already been persecuted. He spoke to the deputies and to the public. He knew the vote was lost.
+      - type: quote
+        text:
+          de: Wir deutschen Sozialdemokraten bekennen uns in dieser geschichtlichen Stunde feierlich zu den Grundsätzen der Menschlichkeit und der Gerechtigkeit, der Freiheit und des Sozialismus. Kein Ermächtigungsgesetz gibt Ihnen die Macht, Ideen, die ewig und unzerstörbar sind, zu vernichten.
+          en: "In this historic hour we German Social Democrats solemnly pledge ourselves to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal and indestructible."
+        origin:
+          author: Otto Wels
+          work:
+            de: Rede im Reichstag gegen das Ermächtigungsgesetz
+            en: Speech in the Reichstag against the Enabling Act
+          year: 1933
+        source:
+          de: "Verhandlungen des Reichstags, Stenographische Berichte, 23. März 1933; englisch: eigene Übersetzung"
+          en: "Verhandlungen des Reichstags, stenographic reports, 23 March 1933; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Rede von Otto Wels"
+          en: "Source card: speech by Otto Wels"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Rede im Parlament, gedruckt im Protokoll.",
+                en: "A speech in parliament, printed in the minutes.",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Otto Wels, Vorsitzender der SPD.", en: "Otto Wels, chairman of the SPD." }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "23. März 1933, vor der Abstimmung.", en: "23 March 1933, before the vote." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für die Abgeordneten und die Öffentlichkeit.", en: "For the deputies and the public." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte Nein sagen und die Grundsätze der SPD festhalten.",
+                en: "He wanted to say No and put on record the principles of the SPD.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest: das amtliche Protokoll der Sitzung.",
+                en: "Remains: the official minutes of the session.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: wels-absicht
+        text:
+          de: Mit welcher Absicht sprach Otto Wels, obwohl die Abstimmung verloren war?
+          en: With what aim did Otto Wels speak although the vote was lost?
+        options:
+          - text:
+              de: Er wollte ein Nein seiner Partei und ihre Grundsätze vor Parlament und Öffentlichkeit festhalten.
+              en: He wanted to put his party's No and its principles on record before parliament and the public.
+            correct: true
+            info:
+              de: Die Rede war ein Zeichen der Haltung. Sie konnte die Abstimmung nicht mehr ändern.
+              en: The speech was a statement of principle. It could no longer change the vote.
+          - text:
+              de: Er wollte die Abstimmung verhindern, indem er die anderen Parteien überzeugte.
+              en: He wanted to stop the vote by persuading the other parties.
+            correct: false
+            info:
+              de: Die Mehrheit stand fest, und SA und SS standen vor dem Saal.
+              en: The majority was settled, and SA and SS men stood outside the hall.
+          - text:
+              de: Er wollte erklären, dass seine Partei dem Gesetz unter Bedingungen zustimmt.
+              en: He wanted to declare that his party would agree to the law under conditions.
+            correct: false
+            info:
+              de: Die SPD lehnte das Gesetz ganz ab. Sie war die einzige Fraktion mit Nein.
+              en: The SPD rejected the law completely. It was the only group to vote No.
+          - text:
+              de: Er wollte Hitler zum Rücktritt auffordern, damit Hindenburg neu entscheiden kann.
+              en: He wanted to call on Hitler to resign so that Hindenburg could decide anew.
+            correct: false
+            info:
+              de: Davon steht nichts in der Rede. Hitler hatte die Mehrheit hinter sich.
+              en: There is nothing of that in the speech. Hitler had the majority behind him.
+        material:
+          - type: quote
+            text:
+              de: Kein Ermächtigungsgesetz gibt Ihnen die Macht, Ideen, die ewig und unzerstörbar sind, zu vernichten.
+              en: No Enabling Act gives you the power to destroy ideas that are eternal and indestructible.
+            origin:
+              author: Otto Wels
+              work: { de: "Rede im Reichstag", en: "Speech in the Reichstag" }
+              year: 1933
+            source:
+              de: "Verhandlungen des Reichstags, Stenographische Berichte, 23. März 1933; englisch: eigene Übersetzung"
+              en: "Verhandlungen des Reichstags, stenographic reports, 23 March 1933; English: own translation"
+            licence: gemeinfrei
+        explanation:
+          de: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Hier ist es Haltung, nicht Hoffnung auf Erfolg.
+          en: A source shows what its author wanted to say. Here it is a stand, not a hope of success.
+      - type: ordering
+        id: stufen
+        text:
+          de: Ordne die Stufen der Treppe vom Beginn bis zum Ende dieser Seite.
+          en: Put the steps of the staircase in order from the start to the end of this page.
+        items:
+          - { de: "Der Reichstag brennt", en: "The Reichstag burns" }
+          - { de: "Eine Verordnung setzt Grundrechte außer Kraft", en: "A decree suspends basic rights" }
+          - {
+              de: "Die Reichstagswahl macht die NSDAP zur stärksten Partei",
+              en: "The Reichstag election makes the Nazi Party the strongest party",
+            }
+          - { de: "Der Reichstag beschließt das Ermächtigungsgesetz", en: "The Reichstag passes the Enabling Act" }
+        explanation:
+          de: "Vom Brand am 27. Februar über die Verordnung am 28. Februar und die Wahl am 5. März bis zum Gesetz am 23. März vergingen keine vier Wochen."
+          en: "From the fire on 27 February through the decree on 28 February and the election on 5 March to the law on 23 March, less than four weeks passed."
+      - type: multiple-choice
+        id: gesetz-aussagen
+        text:
+          de: Welche Aussagen über das Ermächtigungsgesetz stimmen?
+          en: Which statements about the Enabling Act are true?
+        options:
+          - text:
+              de: Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen.
+              en: It was passed with the necessary two-thirds majority in the Reichstag.
+            correct: true
+            info:
+              de: Die Form war eingehalten. Die Umstände (Verhaftungen, SA vor dem Saal) waren es nicht.
+              en: The form was observed. The circumstances (arrests, SA men outside the hall) were not.
+          - text:
+              de: Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung.
+              en: Afterwards the government could pass laws without the Reichstag, even against the constitution.
+            correct: true
+            info:
+              de: Das ist der Kern von Artikel 1 und 2.
+              en: That is the core of Articles 1 and 2.
+          - text:
+              de: Es hob die Weimarer Verfassung offiziell auf.
+              en: It officially repealed the Weimar constitution.
+            correct: false
+            info:
+              de: Die Verfassung blieb dem Namen nach in Kraft. Sie galt aber nicht mehr.
+              en: The constitution stayed in force by name. But it no longer applied.
+          - text:
+              de: Alle Parteien im Reichstag stimmten zu.
+              en: All parties in the Reichstag voted Yes.
+            correct: false
+            info:
+              de: Die SPD stimmte mit Nein. Die KPD fehlte.
+              en: The SPD voted No. The KPD was missing.
+        explanation:
+          de: Das Gesetz war formal ein Gesetz. Es erlaubte der Regierung, die Verfassung zu umgehen.
+          en: The law was formally a law. It allowed the government to bypass the constitution.
+      - type: multiple-choice
+        id: pfeile-weg
+        text:
+          de: "Die Regierung konnte nun allein Gesetze machen. Welche Pfeile des Schaubilds verlieren damit ihre Wirkung?"
+          en: "The government could now make laws alone. Which arrows of the diagram lose their effect?"
+        options:
+          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the chancellor." }
+            correct: true
+            info:
+              {
+                de: "Ein Kanzler mit eigenen Gesetzen ist vom Reichstag kaum noch abhängig.",
+                en: "A chancellor with laws of his own hardly depends on the Reichstag any more.",
+              }
+          - text: { de: "Der Reichstag hebt Notverordnungen auf.", en: "The Reichstag cancels emergency decrees." }
+            correct: true
+            info:
+              {
+                de: "Die Regierung brauchte keine Notverordnung mehr, sie machte Gesetze.",
+                en: "The government no longer needed an emergency decree, it made laws.",
+              }
+          - text: { de: "Die Wahlberechtigten wählen den Reichstag.", en: "The voters elect the Reichstag." }
+            correct: false
+            info:
+              {
+                de: "Dieser Pfeil fiel erst im Juli 1933 weg, als nur noch eine Partei bestand.",
+                en: "This arrow fell away only in July 1933, when only one party remained.",
+              }
+          - text:
+              {
+                de: "Der Reichspräsident ernennt den Reichskanzler.",
+                en: "The Reich President appoints the chancellor.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dieses Amt bestand bis zu Hindenburgs Tod im August 1934.",
+                en: "This office lasted until Hindenburg's death in August 1934.",
+              }
+        explanation:
+          de: Zuerst fiel die Kontrolle der Regierung weg, dann die Wahl, dann das Amt des Präsidenten.
+          en: First the control of the government went, then the election, then the president's office.
+      - type: true-false
+        id: kroll
+        text:
+          de: Der Reichstag stimmte im März 1933 in seinem eigenen Gebäude über das Gesetz ab.
+          en: In March 1933 the Reichstag voted on the law in its own building.
+        answer: false
+        explanation:
+          de: Das Gebäude war ausgebrannt. Die Sitzung fand in der Kroll-Oper statt.
+          en: The building had burned out. The session took place in the Kroll Opera House.
+      - type: matching
+        id: texte-zuordnen
+        text:
+          de: Ordne jeden Text seiner Wirkung zu.
+          en: Match each text to its effect.
+        pairs:
+          - left: { de: "Verordnung vom 28. Februar 1933", en: "Decree of 28 February 1933" }
+            right:
+              {
+                de: "Grundrechte werden außer Kraft gesetzt, Verhaftungen ohne Gericht sind möglich.",
+                en: "Basic rights are suspended and arrests without a court are possible.",
+              }
+          - left: { de: "Ermächtigungsgesetz vom 24. März 1933", en: "Enabling Act of 24 March 1933" }
+            right:
+              {
+                de: "Die Regierung beschließt Gesetze, auch gegen die Verfassung.",
+                en: "The government passes laws, even against the constitution.",
+              }
+          - left: { de: "Rede von Otto Wels vom 23. März 1933", en: "Speech by Otto Wels of 23 March 1933" }
+            right: { de: "Ein öffentliches Nein aus der Opposition.", en: "A public No from the opposition." }
+        distractors:
+          - { de: "Der Reichstag wählt Hitler zum Kanzler.", en: "The Reichstag elects Hitler chancellor." }
+        explanation:
+          de: Verordnung und Gesetz sind Rechtstexte der Macht, die Rede ist die Stimme gegen sie.
+          en: Decree and law are legal texts of power, the speech is the voice against it.

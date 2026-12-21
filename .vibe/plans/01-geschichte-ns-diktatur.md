@@ -25,6 +25,7 @@ Lernende erklären, wie die Nationalsozialisten 1933 die Demokratie beseitigten,
 ## Key decisions
 
 - Archetyp `explainer`: Seiten mit Text, Quellen, Schaubild und Übungen; G-01/G-03 als vue-component.
+- `scope`: nicht nötig (keine open-task, kein Fremdmaterial).
 - Quellen einordnen, Stufen ordnen (ordering ohne Zahlen), Handlungsspielräume beurteilen (single/multiple-choice mit Begründung), Perspektiven zuordnen (matching).
 
 ## Notes
@@ -151,15 +152,16 @@ page, which a link. -->
 - [x] Load skill `lernapps-<archetype>`.
 - [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kopiere G-01 und G-03 samt Weimar-Daten aus vorgaben, baue Seite machtuebernahme/ernennung (Zeitstrahl, Treppe Stufe 1, Quelle, 4+ Übungen)
+- [x] Kopiere G-01 und G-03 samt Weimar-Daten aus vorgaben, baue Seite machtuebernahme/ernennung (Zeitstrahl, Treppe Stufe 1, Quelle, 4+ Übungen)
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel machtuebernahme: recap, ermaechtigung (Wels-Rede), gleichschaltung mit Treppe und Urteil
+      Creator: Auftrag des Orchestrators: weiterbauen
+- [x] Kapitel machtuebernahme: recap, ermaechtigung (Wels-Rede), gleichschaltung mit Treppe und Urteil
 - [ ] Kapitel weltbild: recap, ideologie, propaganda (Quellenkärtchen, Plakate als Quelle)
 - [ ] Kapitel diktatur: terror, totalitaer, alltag, widerstand (Lebensläufe, Handlungsspielräume, Gegenwartsbezug)
 - [ ] Glossar, Bilder mit Nachweis, Englisch prüfen, Prüfer Lernende und Fach, Funde einarbeiten

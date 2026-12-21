@@ -1,0 +1,246 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Gleichschaltung
+  en: Gleichschaltung
+description:
+  de: Wie Länder, Parteien, Gewerkschaften und Vereine 1933 und 1934 unter die Kontrolle der Nationalsozialisten kamen.
+  en: How states, parties, trade unions and clubs came under Nazi control in 1933 and 1934.
+competencies: [gleichschaltung]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Alles in einem Takt
+      en: Everything in one beat
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite kannst du an Beispielen erklären, wie die Nationalsozialisten Länder, Parteien, Gewerkschaften und Vereine „gleichschalteten“. Das Wort kommt aus der Technik: Alles soll im selben Takt laufen. Die Nationalsozialisten benutzten es selbst. Gemeint ist, dass keine eigenständige Stelle mehr übrig bleiben sollte.
+
+            Nach dem Ermächtigungsgesetz ging es schnell. Das Schaubild zeigt den Stand am Ende der Treppe.
+          en: |
+            On this page you can explain with examples how the Nazis "coordinated" (gleichschalten) states, parties, trade unions and clubs. The word comes from engineering: everything should run in the same beat. The Nazis used it themselves. It means that no independent body should be left.
+
+            After the Enabling Act things moved fast. The diagram shows the state at the end of the staircase.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            data: verfassung-weimar-kaesten
+          pfeile:
+            data: treppe-3
+          verben:
+            data: verfassung-weimar-verben
+          texte:
+            amt:
+              de: Amt
+              en: Office
+            herrscher:
+              de: Staatsoberhaupt
+              en: Head of state
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            titel:
+              de: "Treppe in die Diktatur: nach dem 2. August 1934"
+              en: "Staircase into dictatorship: after 2 August 1934"
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            volk:
+              de: Volk
+              en: People
+            weg:
+              de: bis
+              en: until
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+        nojs:
+          de: "Schaubild der Weimarer Verfassung, jetzt vollständig durchgestrichen. Seit dem 24. März 1933 stürzt der Reichstag den Kanzler nicht mehr und hebt keine Notverordnungen mehr auf. Seit dem 14. Juli 1933 wählen die Wahlberechtigten keinen freien Reichstag mehr. Seit dem 2. August 1934 gibt es die Pfeile des Reichspräsidenten nicht mehr."
+          en: "Diagram of the Weimar constitution, now crossed out completely. Since 24 March 1933 the Reichstag no longer topples the chancellor or cancels emergency decrees. Since 14 July 1933 the voters no longer elect a free Reichstag. Since 2 August 1934 the arrows of the Reich President no longer exist."
+  - type: section
+    id: beispiele
+    title:
+      de: Vier Beispiele
+      en: Four examples
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Länder:** Am 31. März 1933 mussten die Landtage nach dem Ergebnis der Reichstagswahl neu besetzt werden. Ab April ersetzten Reichsstatthalter die Landesregierungen. Die Länder verloren ihre eigene Macht.
+
+            **Gewerkschaften:** Am 1. Mai 1933 feierten die Nationalsozialisten den „Tag der nationalen Arbeit“. Am 2. Mai besetzten SA und SS die Gewerkschaftshäuser. Die Gewerkschaften wurden in die „Deutsche Arbeitsfront“ gezwungen. Streiks waren verboten.
+
+            **Parteien:** Die KPD wurde im Frühjahr unterdrückt, die SPD am 22. Juni verboten. Die anderen Parteien lösten sich im Juni und Juli auf. Am 14. Juli 1933 erklärte ein Gesetz die NSDAP zur einzigen Partei in Deutschland.
+
+            **Staatsoberhaupt:** Nach Hindenburgs Tod am 2. August 1934 vereinigte Hitler die Ämter von Präsident und Kanzler. Er nannte sich „Führer und Reichskanzler“. Die Soldaten wurden auf ihn persönlich vereidigt.
+          en: |
+            **States:** On 31 March 1933 the state parliaments had to be re-formed according to the Reichstag election result. From April, Reich governors replaced the state governments. The states lost their own power.
+
+            **Trade unions:** On 1 May 1933 the Nazis celebrated the "Day of National Labour". On 2 May SA and SS men occupied the union buildings. The unions were forced into the "German Labour Front". Strikes were banned.
+
+            **Parties:** The KPD was suppressed in the spring, the SPD was banned on 22 June. The other parties dissolved in June and July. On 14 July 1933 a law declared the Nazi Party the only party in Germany.
+
+            **Head of state:** After Hindenburg's death on 2 August 1934 Hitler combined the offices of president and chancellor. He called himself "Führer and Reich chancellor". The soldiers were sworn in to him personally.
+      - type: definition
+        term: { de: "Gleichschaltung", en: "Gleichschaltung (coordination)" }
+        explanation:
+          de: Die Nationalsozialisten brachten Länder, Parteien, Verbände und Vereine unter ihre Kontrolle, damit nichts Eigenständiges mehr blieb.
+          en: The Nazis brought states, parties, associations and clubs under their control so that nothing independent remained.
+  - type: section
+    id: urteil
+    title:
+      de: Dein Urteil zur Leitfrage
+      en: Your verdict on the key question
+    blocks:
+      - type: text
+        text:
+          de: "**Leitfrage: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?** Antworte jetzt mit dem, was du auf der Treppe gesehen hast."
+          en: "**Key question: How could democracy end in a few months in 1933 without anyone abolishing the constitution?** Answer now with what you have seen on the staircase."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bringe diese Schritte in die richtige Reihenfolge.
+          en: Put these steps in the right order.
+        items:
+          - { de: "Reichsstatthalter ersetzen Landesregierungen", en: "Reich governors replace state governments" }
+          - { de: "Gewerkschaftshäuser werden besetzt", en: "Union buildings are occupied" }
+          - {
+              de: "Ein Gesetz erlaubt nur noch die NSDAP als Partei",
+              en: "A law allows only the Nazi Party as a party",
+            }
+          - {
+              de: "Hitler vereinigt die Ämter von Präsident und Kanzler",
+              en: "Hitler combines the offices of president and chancellor",
+            }
+        explanation:
+          de: "Die Schritte folgen dem Plan: erst die Länder (April 1933), dann die Gewerkschaften (2. Mai), die Parteien (14. Juli) und schließlich das Staatsoberhaupt (2. August 1934)."
+          en: "The steps follow a plan: first the states (April 1933), then the unions (2 May), the parties (14 July) and finally the head of state (2 August 1934)."
+      - type: matching
+        id: bereiche
+        text:
+          de: Ordne jedem Bereich zu, wie er gleichgeschaltet wurde.
+          en: Match each area to how it was coordinated.
+        pairs:
+          - left: { de: "Länder", en: "States" }
+            right: { de: "Reichsstatthalter übernehmen die Leitung.", en: "Reich governors take over the leadership." }
+          - left: { de: "Gewerkschaften", en: "Trade unions" }
+            right:
+              {
+                de: "Sie gehen in einer staatlichen Einheitsorganisation auf.",
+                en: "They are merged into one state organisation.",
+              }
+          - left: { de: "Parteien", en: "Parties" }
+            right: { de: "Die NSDAP bleibt allein übrig.", en: "Only the Nazi Party remains." }
+        distractors:
+          - { de: "Sie werden durch freie Wahlen neu besetzt.", en: "They are re-formed by free elections." }
+        explanation:
+          de: Jedes Mal wurde die Eigenständigkeit durch eine Stelle ersetzt, die die NSDAP kontrollierte.
+          en: Each time independence was replaced by a body that the Nazi Party controlled.
+      - type: multiple-choice
+        id: pfeile-3
+        text:
+          de: Welche Pfeile des Schaubilds fielen durch die Ereignisse von Juli 1933 und August 1934 weg?
+          en: Which arrows of the diagram fell away through the events of July 1933 and August 1934?
+        options:
+          - text: { de: "Die Wahlberechtigten wählen den Reichstag.", en: "The voters elect the Reichstag." }
+            correct: true
+            info:
+              {
+                de: "Wahlen gab es nur noch mit einer Einheitsliste.",
+                en: "Elections took place only with a single list.",
+              }
+          - text:
+              {
+                de: "Der Reichspräsident ernennt den Reichskanzler.",
+                en: "The Reich President appoints the chancellor.",
+              }
+            correct: true
+            info:
+              {
+                de: "Hitler vereinigte beide Ämter. Es gab niemanden mehr zu ernennen.",
+                en: "Hitler combined both offices. There was no one left to appoint.",
+              }
+          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the chancellor." }
+            correct: false
+            info:
+              {
+                de: "Dieser Pfeil war schon am 24. März 1933 weggefallen.",
+                en: "This arrow had already gone on 24 March 1933.",
+              }
+          - text: { de: "Das Volk stimmt über Hitlers Rücktritt ab.", en: "The people vote on Hitler's resignation." }
+            correct: false
+            info:
+              {
+                de: "So einen Pfeil gab es in der Verfassung nicht.",
+                en: "There was no such arrow in the constitution.",
+              }
+        explanation:
+          de: Am Ende war kein Pfeil des Schaubilds mehr übrig.
+          en: In the end no arrow of the diagram was left.
+      - type: number
+        id: monate
+        text:
+          de: Wie viele volle Monate lagen zwischen der Ernennung Hitlers am 30. Januar 1933 und dem Gesetz vom 14. Juli 1933, das nur die NSDAP als Partei erlaubte?
+          en: How many full months lay between Hitler's appointment on 30 January 1933 and the law of 14 July 1933 that allowed only the Nazi Party as a party?
+        answer: 5
+        tolerance: 0
+        unit: { de: "Monate", en: "months" }
+        mistakes:
+          - answer: 6
+            message:
+              {
+                de: "Vom 30. Januar bis zum 14. Juli sind es noch keine sechs vollen Monate.",
+                en: "From 30 January to 14 July it is not yet six full months.",
+              }
+        explanation:
+          de: Vom 30. Januar bis zum 30. Juni sind es fünf volle Monate, dann kommen noch zwei Wochen. Die Demokratie war in einem halben Jahr beseitigt.
+          en: From 30 January to 30 June are five full months, then two more weeks. Democracy was removed within half a year.
+      - type: single-choice
+        id: urteil-frage
+        text:
+          de: Welche Antwort auf die Leitfrage stützt sich am besten auf das, was du gesehen hast?
+          en: Which answer to the key question is best supported by what you have seen?
+        options:
+          - text:
+              de: Schritt für Schritt, mit Gesetzen, Druck und Gewalt, sodass vieles legal aussah.
+              en: Step by step, with laws, pressure and violence, so that much of it looked legal.
+            correct: true
+            info:
+              de: So zeigt es die Treppe. Ernennung, Verordnung und Gesetz hatten eine rechtliche Form.
+              en: That is what the staircase shows. Appointment, decree and law had a legal form.
+          - text:
+              de: Durch einen Putsch in einer Nacht, bei dem die Verfassung gebrochen wurde.
+              en: By a coup in one night in which the constitution was broken.
+            correct: false
+            info:
+              de: Der Putschversuch von 1923 war gescheitert. 1933 ging es anders.
+              en: The coup attempt of 1923 had failed. In 1933 it went differently.
+          - text:
+              de: Durch den Willen der Mehrheit, die die Abschaffung der Demokratie in freien Wahlen verlangte.
+              en: By the will of the majority, who demanded the abolition of democracy in free elections.
+            correct: false
+            info:
+              de: Die NSDAP hatte nie eine Mehrheit der Wähler, auch im März 1933 nicht.
+              en: The Nazi Party never had a majority of the voters, not even in March 1933.
+          - text:
+              de: Durch das Ausland, das Hitler eingesetzt hatte.
+              en: By foreign countries that had installed Hitler.
+            correct: false
+            info:
+              de: Die Entscheidungen fielen in Deutschland.
+              en: The decisions were made in Germany.
+        explanation:
+          de: Dein Urteil ist begründet, wenn du die Stufen der Treppe nennen kannst.
+          en: Your verdict is well founded if you can name the steps of the staircase.
