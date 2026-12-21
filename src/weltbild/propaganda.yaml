@@ -149,6 +149,43 @@ blocks:
         explanation:
           de: Ein Gegenstand zeigt Absicht und Möglichkeit. Ob Menschen überzeugt waren, zeigen andere Quellen.
           en: An object shows intention and possibility. Whether people were convinced, other sources show.
+      - type: single-choice
+        id: goebbels-absicht
+        text:
+          de: Was zeigt Goebbels' Ansprache an die Rundfunkleiter über die Absicht der Regierung?
+          en: What does Goebbels' address to the heads of the radio companies show about the government's aim?
+        options:
+          - text:
+              de: Der Rundfunk sollte die öffentliche Meinung formen und das Volk für die Regierung gewinnen.
+              en: Radio was to shape public opinion and win the people for the government.
+            correct: true
+            info:
+              de: Goebbels nennt den Rundfunk selbst ein Instrument, Menschen zu beeinflussen.
+              en: Goebbels himself calls radio an instrument for influencing people.
+          - text:
+              de: Der Rundfunk sollte unabhängig informieren, damit sich jeder eine eigene Meinung bilden kann.
+              en: Radio was to inform independently so that everyone could form their own opinion.
+            correct: false
+            info:
+              de: Davon spricht er nicht, er spricht von „Massenbeeinflussung“.
+              en: He does not speak of that, he speaks of influencing the masses.
+          - text:
+              de: Der Rundfunk sollte vor allem unterhalten, Politik spielte keine Rolle.
+              en: Radio was above all to entertain, and politics played no part.
+            correct: false
+            info:
+              de: Er nennt die „öffentliche Meinung“ als Ziel.
+              en: He names “public opinion” as the aim.
+          - text:
+              de: Der Rundfunk sollte die Zeitungen ergänzen, ohne sie zu beeinflussen.
+              en: Radio was to supplement the newspapers without influencing them.
+            correct: false
+            info:
+              de: Er sagt, der Rundfunk werde die Zeitung verdrängen.
+              en: He says that radio will displace the newspaper.
+        explanation:
+          de: Die Quelle ist wertvoll, weil Goebbels offen sagt, was er vorhat. Sie sagt aber nur, was er wollte, nicht, wie es wirkte.
+          en: The source is valuable because Goebbels openly says what he plans. But it says only what he wanted, not how it worked.
       - type: matching
         id: mittel-wirkung
         text:

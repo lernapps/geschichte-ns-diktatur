@@ -87,6 +87,75 @@ blocks:
             **Parties:** The KPD was suppressed in the spring, the SPD was banned on 22 June. The other parties dissolved in June and July. On 14 July 1933 a law declared the Nazi Party the only party in Germany.
 
             **Head of state:** After Hindenburg's death on 2 August 1934 Hitler combined the offices of president and chancellor. He called himself "Führer and Reich chancellor". The soldiers were sworn in to him personally.
+      - type: quote
+        text:
+          de: "Die Übernahme der Freien Gewerkschaften muß in der Form vor sich gehen, daß dem Arbeiter und Angestellten das Gefühl gegeben wird, daß diese Aktion sich nicht gegen ihn, sondern gegen ein überaltertes und mit den Interessen der deutschen Nation nicht übereinstimmendes System richtet."
+          en: "The takeover of the Free Trade Unions must proceed in such a way that workers and employees are given the feeling that this action is not directed against them but against an outdated system that does not agree with the interests of the German nation."
+        origin:
+          author: "Robert Ley"
+          work:
+            de: "Rundschreiben Nr. 6/33 der NSDAP"
+            en: "Circular no. 6/33 of the Nazi Party"
+          year: 1933
+        source:
+          de: "Wortlaut nach Der Prozess gegen die Hauptkriegsverbrecher, Beweisstück US-326 (germanhistorydocs.org, Dokument 1501), Rechtschreibung der Vorlage; englisch: eigene Übersetzung"
+          en: "Wording after The Trial of the Major War Criminals, exhibit US-326 (germanhistorydocs.org, document 1501), spelling of the source; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Rundschreiben von Robert Ley"
+          en: "Source card: circular of Robert Ley"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein internes Rundschreiben der NSDAP.", en: "An internal circular of the Nazi Party." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Robert Ley, Stabsleiter der Parteiorganisation.",
+                en: "Robert Ley, chief of staff of the party organisation.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "21. April 1933, elf Tage vor der Aktion.", en: "21 April 1933, eleven days before the action." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Parteistellen, die die Aktion durchführen sollten.",
+                en: "For the party offices that were to carry out the action.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es plant die Besetzung der Gewerkschaftshäuser und die „Schutzhaft“ der Funktionäre und soll die Mitglieder beruhigen.",
+                en: "It plans the occupation of the union buildings and the “protective custody” of officials and is meant to reassure the members.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, später als Beweisstück in Nürnberg 1945 verwendet.",
+                en: "Remains, later used as an exhibit at Nuremberg in 1945.",
+              }
+      - type: quote
+        text:
+          de: "In Deutschland besteht als einzige politische Partei die Nationalsozialistische Deutsche Arbeiterpartei."
+          en: "The Nazi Party is the only political party in Germany."
+        origin:
+          author: "Reichsregierung"
+          work:
+            de: "Gesetz gegen die Neubildung von Parteien, § 1"
+            en: "Law against the Formation of New Parties, § 1"
+          year: 1933
+        source:
+          de: "Reichsgesetzblatt 1933 I, S. 479 (Wortlaut nach Wikisource); englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1933 I, p. 479 (wording after Wikisource); English: own translation"
+        licence: gemeinfrei
+      - type: figure
+        image: images/stimmzettel-reichstagswahl-1933-potsdam.jpg
+        alt:
+          de: "Hellbrauner Stimmzettel in Frakturschrift mit der Überschrift „Reichstagswahl 1933, Wahlkreis Potsdam I“. Zehn Parteilisten stehen untereinander, jede mit einem Kreis. Im Kreis der Liste 1 steht ein Kreuz."
+          en: "Light brown ballot paper in Fraktur lettering headed “Reichstagswahl 1933, Wahlkreis Potsdam I” (Reichstag election 1933, constituency Potsdam I). Ten party lists stand one below the other, each with a circle. The circle of list 1 has a cross."
+        caption:
+          de: "Stimmzettel zur Reichstagswahl vom 5. März 1933 in Potsdam: Zehn Listen standen zur Auswahl. Es war die letzte Reichstagswahl mit mehreren Parteien. Nach dem Gesetz vom 14. Juli 1933 gab es nur noch eine Liste."
+          en: "Ballot paper for the Reichstag election of 5 March 1933 in Potsdam: ten lists were on offer. It was the last Reichstag election with several parties. After the law of 14 July 1933 there was only one list."
+        source: "https://berlin.museum-digital.de/object/119399"
+        author: Landesgeschichtliche Vereinigung für die Mark Brandenburg e.V., Archiv
+        licence: CC-BY-4.0
       - type: definition
         term: { de: "Gleichschaltung", en: "Gleichschaltung (coordination)" }
         explanation:
@@ -127,6 +196,43 @@ blocks:
         explanation:
           de: "Die Schritte folgen dem Plan: erst die Länder (April 1933), dann die Gewerkschaften (2. Mai), die Parteien (14. Juli) und schließlich das Staatsoberhaupt (2. August 1934)."
           en: "The steps follow a plan: first the states (April 1933), then the unions (2 May), the parties (14 July) and finally the head of state (2 August 1934)."
+      - type: single-choice
+        id: ley-schluss
+        text:
+          de: Was zeigt das Rundschreiben über die Besetzung der Gewerkschaftshäuser am 2. Mai 1933?
+          en: What does the circular show about the occupation of the union buildings on 2 May 1933?
+        options:
+          - text:
+              de: Die Aktion war vorher von der NSDAP geplant, mit SA und SS und mit Haft für Funktionäre.
+              en: The action was planned beforehand by the Nazi Party, with SA and SS and with imprisonment of officials.
+            correct: true
+            info:
+              de: Das Datum des Schreibens liegt elf Tage vor der Aktion.
+              en: The date of the circular lies eleven days before the action.
+          - text:
+              de: Die Aktion war eine spontane Wut von Mitgliedern auf ihre Gewerkschaft.
+              en: The action was a spontaneous outburst of members' anger at their union.
+            correct: false
+            info:
+              de: Das Schreiben legt Uhrzeit und Mittel fest. Das ist keine Spontanität.
+              en: The circular fixes the time and the means. That is not spontaneity.
+          - text:
+              de: Die Gewerkschaften beschlossen die Aktion selbst, um ihre Mitglieder zu schützen.
+              en: The unions decided on the action themselves to protect their members.
+            correct: false
+            info:
+              de: Der Verfasser ist ein Parteifunktionär der NSDAP.
+              en: The author is a Nazi Party official.
+          - text:
+              de: Die Aktion war eine Antwort auf einen Streik der Arbeiter.
+              en: The action was a reply to a strike by the workers.
+            correct: false
+            info:
+              de: Von einem Streik steht nichts darin.
+              en: Nothing about a strike is in it.
+        explanation:
+          de: Die Quelle zeigt Planung und die Absicht, die Mitglieder zu beruhigen. Wie die Aktion verlief, zeigen andere Quellen.
+          en: The source shows planning and the aim to reassure the members. How the action went, other sources show.
       - type: matching
         id: bereiche
         text:

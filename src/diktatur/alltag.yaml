@@ -67,6 +67,24 @@ blocks:
                 de: "Überrest, ein Bericht der Zeit. Er ist keine Umfrage unter allen Deutschen.",
                 en: "Remains, a report of the time. It is not a survey of all Germans.",
               }
+      - type: text
+        text:
+          de: "Ein Gesetz von 1936 machte die Hitler-Jugend zur Staatsjugend:"
+          en: "A law of 1936 made the Hitler Youth the state youth organisation:"
+      - type: quote
+        text:
+          de: "Die gesamte deutsche Jugend innerhalb des Reichsgebietes ist in der Hitler-Jugend zusammengefaßt."
+          en: "All German youth within the territory of the Reich is brought together in the Hitler Youth."
+        origin:
+          author: "Reichsregierung"
+          work:
+            de: "Gesetz über die Hitler-Jugend, § 1"
+            en: "Law on the Hitler Youth, § 1"
+          year: 1936
+        source:
+          de: "Reichsgesetzblatt 1936 I, S. 993 (Wortlaut nach germanhistorydocs.org), Rechtschreibung heutiger Schreibung angepasst; englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1936 I, p. 993 (wording after germanhistorydocs.org), spelling modernised; English: own translation"
+        licence: gemeinfrei
   - type: section
     id: haltungen
     title:
@@ -236,6 +254,43 @@ blocks:
         explanation:
           de: Wie viel Einzelne wussten, war verschieden. Viele wussten genug, um zu merken, dass Widerspruch gefährlich war.
           en: How much individuals knew differed. Many knew enough to notice that contradiction was dangerous.
+      - type: single-choice
+        id: hj-gesetz
+        text:
+          de: Was zeigt § 1 des Gesetzes über die Hitler-Jugend über den Anspruch des Staates?
+          en: What does § 1 of the Law on the Hitler Youth show about the state's claim?
+        options:
+          - text:
+              de: Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige.
+              en: The state claimed the whole youth, not only volunteers.
+            correct: true
+            info:
+              de: Das Wort „gesamte“ zeigt den totalen Anspruch. Wie er durchgesetzt wurde, zeigen andere Quellen.
+              en: The word “whole” shows the total claim. How it was enforced, other sources show.
+          - text:
+              de: Der Staat überließ die Entscheidung allein den Eltern.
+              en: The state left the decision to the parents alone.
+            correct: false
+            info:
+              de: Von Eltern ist im Paragrafen keine Rede.
+              en: Parents are not mentioned in the paragraph.
+          - text:
+              de: Der Staat wollte nur Jungen erfassen.
+              en: The state wanted to capture only boys.
+            correct: false
+            info:
+              de: Er sagt „gesamte deutsche Jugend“. Für Mädchen gab es den BDM.
+              en: It says “whole German youth”. For girls there was the BDM.
+          - text:
+              de: Der Staat wollte, dass Jugendliche selbst über ihre Gruppe bestimmen.
+              en: The state wanted young people to decide on their own group.
+            correct: false
+            info:
+              de: Der Text sagt, dass alle in der HJ zusammengefasst werden.
+              en: The text says that all are brought together in the HJ.
+        explanation:
+          de: Der Anspruch war total. Wie viele Jugendliche sich begeistern ließen und wie viele auswichen, ist eine andere Frage.
+          en: The claim was total. How many young people were enthused and how many evaded it is another question.
       - type: true-false
         id: einheit
         text:
