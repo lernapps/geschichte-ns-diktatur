@@ -273,8 +273,8 @@ blocks:
               en: "He is released and helps build up the resistance",
             }
           - {
-              de: "Er wird nach dem Attentat vom 20. Juli verhaftet und hingerichtet",
-              en: "He is arrested after the assassination attempt of 20 July and executed",
+              de: "Er wird nach dem gescheiterten Attentat auf Hitler verhaftet und hingerichtet",
+              en: "He is arrested after the failed assassination attempt on Hitler and executed",
             }
         explanation:
           de: "Zuerst die politische Verantwortung vor 1933, dann die Haft 1933 und 1934, danach der Widerstand bis 1944 und die Hinrichtung am 29. September 1944."

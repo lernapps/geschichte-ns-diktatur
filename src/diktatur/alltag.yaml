@@ -139,29 +139,29 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Menschen fürchteten, offen zu sprechen, doch der Bericht kommt von Gegnern des Regimes und zeigt nicht alle Stimmungen.
-              en: People feared speaking openly, but the report comes from opponents of the regime and does not show every mood.
+              de: Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des Regimes.
+              en: People feared open words, but the report comes from opponents of the regime.
             correct: true
             info:
               de: Das Kärtchen nennt den Absender und seine Absicht. Beides gehört zur Einordnung.
               en: The card names the sender and the aim. Both belong to the classification.
           - text:
-              de: Alle Deutschen waren 1938 mit dem Regime unzufrieden.
-              en: All Germans were dissatisfied with the regime in 1938.
+              de: Fast alle Menschen in Deutschland waren 1938 mit dem Regime unzufrieden.
+              en: Almost all people in Germany were dissatisfied with the regime in 1938.
             correct: false
             info:
               de: Der Bericht betont Unzufriedenheit. Viele Menschen waren zugleich zufrieden oder begeistert.
               en: The report stresses dissatisfaction. Many people were at the same time content or enthusiastic.
           - text:
-              de: Der Bericht ist wertlos, weil er von Gegnern kommt.
-              en: The report is worthless because it comes from opponents.
+              de: Der Bericht sagt nichts Verlässliches, weil Gegner ihn geschrieben haben.
+              en: The report says nothing reliable, because opponents wrote it.
             correct: false
             info:
               de: Auch eine parteiliche Quelle zeigt etwas, hier die Angst vor dem freien Wort.
               en: Even a partisan source shows something, here the fear of free speech.
           - text:
-              de: Alle Menschen standen hinter dem Regime, denn niemand beschwerte sich.
-              en: Everyone stood behind the regime, because no one complained.
+              de: Die Menschen standen hinter dem Regime, denn offen beschwerte sich niemand.
+              en: People stood behind the regime, because no one complained openly.
             correct: false
             info:
               de: Der Bericht sagt gerade, dass Beschweren gefährlich war.

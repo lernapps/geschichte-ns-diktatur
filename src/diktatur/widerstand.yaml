@@ -319,29 +319,29 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Dem NS-Staat, der Menschen entrechtete und verfolgte, ohne dass die Staatsgewalt Grenzen hatte.
-              en: The Nazi state, which deprived people of their rights and persecuted them while state power had no limits.
+              de: Dem NS-Staat, in dem die Staatsgewalt keine Grenzen hatte.
+              en: The Nazi state, in which state power had no limits.
             correct: true
             info:
               de: Der Artikel bindet jede staatliche Gewalt an die Menschenwürde.
               en: The article binds all state power to human dignity.
           - text:
-              de: Der Weltwirtschaftskrise von 1929.
-              en: The Great Depression of 1929.
+              de: Der Wirtschaftskrise vor der Machtübernahme.
+              en: The economic crisis before the takeover.
             correct: false
             info:
               de: Der Artikel regelt keine Wirtschaft, sondern die Pflicht des Staates.
               en: The article does not regulate the economy but the duty of the state.
           - text:
-              de: Dem Kaiserreich vor 1914.
-              en: The empire before 1914.
+              de: Dem Kaiserreich vor dem Ersten Weltkrieg.
+              en: The empire before the First World War.
             correct: false
             info:
               de: Der Bezug ist die Zeit der NS-Diktatur, die dem Grundgesetz unmittelbar vorausging.
               en: The reference is the period of the Nazi dictatorship, which came directly before the Basic Law.
           - text:
-              de: Dem Streit der Parteien im Reichstag.
-              en: The quarrels of the parties in the Reichstag.
+              de: Dem ständigen Streit der Parteien in Weimar.
+              en: The constant quarrels of the parties in Weimar.
             correct: false
             info:
               de: Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
