@@ -1,0 +1,281 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Terror gegen politische Gegner
+  en: Terror against political opponents
+description:
+  de: Wie der NS-Staat politische Gegner mit SA, Gestapo und Konzentrationslagern verfolgte, am Beispiel von Wilhelm Leuschner.
+  en: How the Nazi state persecuted political opponents with the SA, the Gestapo and concentration camps, using Wilhelm Leuschner as an example.
+competencies: [terror-und-verfolgung]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer sich widersetzte
+      en: Those who resisted
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage des Kapitels: Was wussten die Menschen im NS-Staat, und was konnten sie tun?**
+
+            Dieses Kapitel handelt von Gewalt und Mord an Menschen. Die Seiten beschreiben sie sachlich und zeigen keine Bilder von Toten oder Misshandelten.
+
+            Auf dieser Seite kannst du erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte. Du kennst schon die Verordnung vom 28. Februar 1933, die Grundrechte außer Kraft setzte.
+          en: |
+            **Key question of the chapter: What did people in the Nazi state know, and what could they do?**
+
+            This chapter is about violence and murder against people. The pages describe it soberly and show no pictures of the dead or the abused.
+
+            On this page you can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps. You already know the decree of 28 February 1933 that suspended basic rights.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1933
+            bis: 1945
+            name:
+              de: "Terror und Alltag"
+              en: "Terror and daily life"
+          frueher:
+            - name:
+                de: "Machtübernahme"
+                en: "Takeover"
+              jahr: 1933
+          ereignisse:
+            - name:
+                de: "Dachau"
+                en: "Dachau"
+              jahr: 1933
+            - name:
+                de: "Weiße Rose"
+                en: "White Rose"
+              jahr: 1943
+            - name:
+                de: "20. Juli"
+                en: "20 July"
+              jahr: 1944
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: Terror, Alltag und Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
+              en: "Timeline: terror, daily life and resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
+        nojs:
+          de: "Zeitstrahl: Terror, Alltag und Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
+          en: "Timeline: terror, daily life and resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
+  - type: section
+    id: terror
+    title:
+      de: Terror als Mittel der Herrschaft
+      en: Terror as a means of rule
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Wer?** Die **SA** („Sturmabteilung“) der NSDAP verprügelte und verschleppte 1933 Gegner auf der Straße. Die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) übernahmen die dauerhafte Verfolgung.
+
+            **Wie?** Die Polizei verhaftete Menschen in „Schutzhaft“. Das war Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es ein **Konzentrationslager** in Dachau bei München. Dort kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter hin. Zehntausende wurden 1933 in Haft genommen.
+
+            **Wozu?** Die Gewalt sollte Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher.
+
+            **Ein Lebenslauf: Wilhelm Leuschner.** Er wurde 1890 geboren, war Holzbildhauer, Gewerkschafter und Innenminister in Hessen. 1933 verhaftete man ihn. Er war in den Lagern Börgermoor und Lichtenburg. 1934 kam er frei. Danach half er, den Widerstand aufzubauen. Nach dem Attentat vom 20. Juli 1944 wurde er verhaftet und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
+          en: |
+            **Who?** The **SA** ("Sturmabteilung", storm detachment) of the Nazi Party beat up and abducted opponents on the street in 1933. The **SS** ("Schutzstaffel") and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
+
+            **How?** The police arrested people in "protective custody". That meant imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. At first communists, social democrats and trade unionists were sent there. Tens of thousands were taken into custody in 1933.
+
+            **Why?** The violence was meant to eliminate opponents and to intimidate everyone else. Those who saw what happened to opponents were more likely to keep quiet.
+
+            **A life story: Wilhelm Leuschner.** He was born in 1890, was a wood carver, a trade unionist and interior minister in Hesse. In 1933 he was arrested. He was held in the camps Börgermoor and Lichtenburg. In 1934 he was released. Afterwards he helped build up the resistance. After the assassination attempt of 20 July 1944 he was arrested and executed on 29 September 1944 in Berlin-Plötzensee.
+      - type: definition
+        term: { de: "Konzentrationslager", en: "Concentration camp" }
+        explanation:
+          de: Ein Lager, in das der NS-Staat Menschen ohne Gerichtsurteil sperrte. In der Anfangszeit waren es vor allem politische Gegner. Später wurden daraus auch Orte des Massenmords.
+          en: A camp into which the Nazi state locked people without a court verdict. In the early period they were mainly political opponents. Later they also became places of mass murder.
+      - type: note
+        title: { de: "Wie du das einordnest", en: "How to classify this" }
+        blocks:
+          - type: text
+            text:
+              de: Die Darstellung des Lebenslaufs stützt sich auf die Gedenkstätte Deutscher Widerstand und die Bundeszentrale für politische Bildung. Sie ist eine Nacherzählung, kein Zitat von Leuschner selbst.
+              en: The account of the life story rests on the German Resistance Memorial Centre and the Federal Agency for Civic Education. It is a retelling, not a quotation of Leuschner himself.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: schutzhaft
+        text:
+          de: Wie machte die Verordnung vom 28. Februar 1933 „Schutzhaft“ möglich?
+          en: How did the decree of 28 February 1933 make “protective custody” possible?
+        material:
+          - type: quote
+            text:
+              de: Es sind daher Beschränkungen der persönlichen Freiheit, des Rechts der freien Meinungsäußerung, einschließlich der Pressefreiheit, des Vereins- und Versammlungsrechts [...] zulässig.
+              en: "Restrictions of personal liberty, of the right to free expression of opinion including freedom of the press, of the rights of association and assembly [...] are therefore permitted."
+            origin:
+              author: Reichspräsident Paul von Hindenburg
+              work:
+                de: Verordnung zum Schutz von Volk und Staat, § 1
+                en: Decree for the Protection of People and State, § 1
+              year: 1933
+            source:
+              de: "Reichsgesetzblatt 1933 I, S. 83; englisch: eigene Übersetzung"
+              en: "Reichsgesetzblatt 1933 I, p. 83; English: own translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Sie erlaubte, die persönliche Freiheit auch ohne die sonst nötigen gesetzlichen Grenzen einzuschränken.
+              en: It allowed personal liberty to be restricted even without the legal limits otherwise required.
+            correct: true
+            info:
+              de: Damit konnte die Polizei Menschen festnehmen, ohne dass ein Gericht entschied.
+              en: With that the police could arrest people without a court deciding.
+          - text:
+              de: Sie verlangte, dass jede Verhaftung ein Richter vorher genehmigen musste.
+              en: It required that a judge approve every arrest beforehand.
+            correct: false
+            info:
+              de: Das stand nicht darin. Gerade diese Schranke fiel weg.
+              en: That was not in it. This very safeguard fell away.
+          - text:
+              de: Sie erlaubte nur Haft für Menschen, die vorher verurteilt worden waren.
+              en: It allowed imprisonment only for people who had been convicted beforehand.
+            correct: false
+            info:
+              de: Die Haft traf vor allem Menschen, die nie verurteilt waren.
+              en: The imprisonment hit above all people who had never been convicted.
+          - text:
+              de: Sie beschränkte die Rechte der Polizei und stärkte die Gerichte.
+              en: It limited the rights of the police and strengthened the courts.
+            correct: false
+            info:
+              de: Das Gegenteil war der Fall.
+              en: The opposite was the case.
+        explanation:
+          de: Die Verordnung nahm den Menschen den rechtlichen Schutz. Dafür stand das Wort „Schutzhaft“.
+          en: The decree took away people's legal protection. That is what the word “protective custody” stood for.
+      - type: matching
+        id: akteure
+        text:
+          de: Ordne jede Stelle ihrer Rolle im Terror zu.
+          en: Match each body to its role in the terror.
+        pairs:
+          - left: { de: "SA", en: "SA" }
+            right: { de: "Gewalt auf der Straße im Jahr 1933.", en: "Violence on the street in 1933." }
+          - left: { de: "Gestapo", en: "Gestapo" }
+            right:
+              {
+                de: "Geheime Staatspolizei, überwachte und verhaftete Gegner.",
+                en: "Secret state police that watched and arrested opponents.",
+              }
+          - left: { de: "Konzentrationslager", en: "Concentration camp" }
+            right:
+              {
+                de: "Haft ohne Gericht für politische Gegner.",
+                en: "Imprisonment without a court for political opponents.",
+              }
+        distractors:
+          - {
+              de: "Ein Gericht, das jede Verhaftung vorher prüfte.",
+              en: "A court that checked every arrest beforehand.",
+            }
+        explanation:
+          de: Die Stellen arbeiteten zusammen. Die Polizei verhaftete, die Lager hielten fest, die SA und SS übten Gewalt aus.
+          en: The bodies worked together. The police arrested, the camps held, the SA and SS used violence.
+      - type: multiple-choice
+        id: ziele
+        text:
+          de: Wozu diente der Terror gegen politische Gegner? Wähle alle zutreffenden Ziele.
+          en: What was the terror against political opponents for? Choose all matching aims.
+        options:
+          - text:
+              de: Gegner auszuschalten, bevor sie sich organisieren konnten.
+              en: To eliminate opponents before they could organise.
+            correct: true
+            info:
+              de: Kommunisten, Sozialdemokraten und Gewerkschafter wurden zuerst verhaftet.
+              en: Communists, social democrats and trade unionists were arrested first.
+          - text:
+              de: Alle anderen einzuschüchtern, damit sie schwiegen.
+              en: To intimidate everyone else so that they kept quiet.
+            correct: true
+            info:
+              de: Die Angst vor Haft wirkte auch auf Menschen, die gar nicht verhaftet wurden.
+              en: The fear of arrest also worked on people who were never arrested.
+          - text:
+              de: Die Bevölkerung vor einer Gefahr durch Kriminelle zu schützen.
+              en: To protect the population from a danger from criminals.
+            correct: false
+            info:
+              de: „Schutz“ war nur das Wort. Verfolgt wurden Menschen wegen ihrer politischen Überzeugung.
+              en: “Protection” was only the word. People were persecuted for their political convictions.
+          - text:
+              de: Nach einem Gerichtsurteil Strafen zu vollziehen.
+              en: To carry out sentences after a court verdict.
+            correct: false
+            info:
+              de: Die Haft erfolgte gerade ohne Urteil.
+              en: The imprisonment took place precisely without a verdict.
+        explanation:
+          de: "Terror wirkt doppelt: auf die Betroffenen und auf alle, die zusehen."
+          en: "Terror works twice: on those affected and on everyone who watches."
+      - type: ordering
+        id: leuschner-weg
+        text:
+          de: Ordne die Stationen im Leben von Wilhelm Leuschner.
+          en: Put the stations in the life of Wilhelm Leuschner in order.
+        items:
+          - {
+              de: "Er ist Gewerkschafter und Innenminister in Hessen",
+              en: "He is a trade unionist and interior minister in Hesse",
+            }
+          - { de: "Er wird verhaftet und in Lager gesperrt", en: "He is arrested and locked in camps" }
+          - {
+              de: "Er kommt frei und hilft, den Widerstand aufzubauen",
+              en: "He is released and helps build up the resistance",
+            }
+          - {
+              de: "Er wird nach dem Attentat vom 20. Juli verhaftet und hingerichtet",
+              en: "He is arrested after the assassination attempt of 20 July and executed",
+            }
+        explanation:
+          de: "Zuerst die politische Verantwortung vor 1933, dann die Haft 1933 und 1934, danach der Widerstand bis 1944 und die Hinrichtung am 29. September 1944."
+          en: "First the political responsibility before 1933, then the imprisonment in 1933 and 1934, afterwards the resistance until 1944 and the execution on 29 September 1944."

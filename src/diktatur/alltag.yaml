@@ -1,0 +1,247 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alltag im NS-Staat
+  en: Daily life in the Nazi state
+description:
+  de: Wie Menschen im Alltag der NS-Diktatur lebten, zwischen Begeisterung, Mitmachen, Wegsehen, Angst und Verfolgung.
+  en: How people lived day to day in the Nazi dictatorship, between enthusiasm, joining in, looking away, fear and persecution.
+competencies: [alltag-im-ns-staat]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Alltag mit vielen Gesichtern
+      en: A daily life with many faces
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite kannst du beschreiben, wie Menschen im Alltag der NS-Diktatur lebten, zwischen Begeisterung, Mitmachen, Angst und Verfolgung. Du weißt schon, dass der Staat alles lenken wollte, aber nicht jedes Leben vollständig lenkte.
+
+            Es gab nicht einen NS-Alltag. Für die einen war es eine Zeit mit Arbeit und Gemeinschaft. Die Arbeitslosigkeit sank von etwa sechs Millionen 1933 auf unter eine Million 1938. Es gab Freizeitangebote wie die Organisation „Kraft durch Freude“. Kinder und Jugendliche kamen in die Hitler-Jugend (HJ) und den Bund Deutscher Mädel (BDM). Für andere war es eine Zeit der Angst, der Ausgrenzung und der Verfolgung, etwa für Jüdinnen und Juden (mehr in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/)) und für politische Gegner.
+          en: |
+            On this page you can describe how people lived day to day in the Nazi dictatorship, between enthusiasm, joining in, fear and persecution. You already know that the state wanted to steer everything but did not steer every life completely.
+
+            There was not one Nazi daily life. For some it was a time with work and community. Unemployment fell from about six million in 1933 to under one million in 1938. There were leisure offers such as the organisation "Strength through Joy". Children and young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). For others it was a time of fear, exclusion and persecution, for example for Jews (more in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/)) and for political opponents.
+      - type: quote
+        text:
+          de: Die Stimmung in den Betrieben ist gedrückt. [...] Jetzt geht man schon deshalb schweren Herzens in die Fabrik, weil man immer fürchten muss, ein Wort zuviel zu sagen und sich in die Nesseln zu setzen. Auf dem ganzen Leben lastet ein Druck.
+          en: "The mood in the factories is low. [...] Now people go to the factory with a heavy heart, because they always have to fear saying a word too many and getting into trouble. A pressure weighs on the whole of life."
+        origin:
+          author: Sopade
+          work:
+            de: Deutschland-Bericht, Mitteldeutschland
+            en: Germany report, central Germany
+          year: 1938
+        source:
+          de: "Deutschland-Berichte der Sopade 1934–1940, Bd. 5, 1938, Nr. 9, S. 980 f., online: germanhistorydocs.org, Dokument 1553; englisch: eigene Übersetzung"
+          en: "Deutschland-Berichte der Sopade 1934–1940, vol. 5, 1938, no. 9, pp. 980 f., online: germanhistorydocs.org, document 1553; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Sopade-Bericht von 1938"
+          en: "Source card: Sopade report of 1938"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Stimmungsbericht aus einem Betrieb.", en: "A report on the mood in a workplace." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Vertrauensleute der Sozialdemokraten im Exil, ohne Namen.",
+                en: "Trusted contacts of the social democrats in exile, unnamed.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "September 1938.", en: "September 1938." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Parteiführung im Ausland und die Öffentlichkeit dort.",
+                en: "For the party leadership abroad and the public there.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie sollten über die Lage in Deutschland informieren und betonten Unzufriedenheit.",
+                en: "They were to inform about the situation in Germany and stressed dissatisfaction.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest, ein Bericht der Zeit. Er ist keine Umfrage unter allen Deutschen.",
+                en: "Remains, a report of the time. It is not a survey of all Germans.",
+              }
+  - type: section
+    id: haltungen
+    title:
+      de: Vier Möglichkeiten, sich zu verhalten
+      en: Four ways of behaving
+    blocks:
+      - type: text
+        text:
+          de: |
+            Historikerinnen und Historiker unterscheiden, wie Menschen sich verhielten:
+
+            - **Mitmachen:** in eine Organisation eintreten, Begeisterung zeigen, Befehle ausführen.
+            - **Wegsehen:** nicht hinsehen und nicht fragen, wenn Nachbarn verschwanden.
+            - **Helfen:** Verfolgte unterstützen, verstecken, warnen.
+            - **Widerstehen:** gegen den Staat handeln, zum Beispiel mit Flugblättern.
+
+            Die Spielräume waren sehr verschieden. Für Verfolgte waren sie klein. Wer nicht verfolgt wurde, konnte öfter wählen, trug aber auch Verantwortung für seine Wahl. Die Haltungen gingen ineinander über, und viele wechselten sie im Lauf der Zeit.
+          en: |
+            Historians distinguish how people behaved:
+
+            - **Joining in:** entering an organisation, showing enthusiasm, carrying out orders.
+            - **Looking away:** not looking and not asking when neighbours disappeared.
+            - **Helping:** supporting, hiding or warning the persecuted.
+            - **Resisting:** acting against the state, for example with leaflets.
+
+            The room for action differed greatly. For the persecuted it was small. Those who were not persecuted could choose more often but also bore responsibility for their choice. The attitudes merged into each other, and many changed them over time.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: sopade-schluss
+        text:
+          de: Was kannst du aus dem Sopade-Bericht am ehesten schließen?
+          en: What can you most reasonably conclude from the Sopade report?
+        options:
+          - text:
+              de: Menschen fürchteten, offen zu sprechen, doch der Bericht kommt von Gegnern des Regimes und zeigt nicht alle Stimmungen.
+              en: People feared speaking openly, but the report comes from opponents of the regime and does not show every mood.
+            correct: true
+            info:
+              de: Das Kärtchen nennt den Absender und seine Absicht. Beides gehört zur Einordnung.
+              en: The card names the sender and the aim. Both belong to the classification.
+          - text:
+              de: Alle Deutschen waren 1938 mit dem Regime unzufrieden.
+              en: All Germans were dissatisfied with the regime in 1938.
+            correct: false
+            info:
+              de: Der Bericht betont Unzufriedenheit. Viele Menschen waren zugleich zufrieden oder begeistert.
+              en: The report stresses dissatisfaction. Many people were at the same time content or enthusiastic.
+          - text:
+              de: Der Bericht ist wertlos, weil er von Gegnern kommt.
+              en: The report is worthless because it comes from opponents.
+            correct: false
+            info:
+              de: Auch eine parteiliche Quelle zeigt etwas, hier die Angst vor dem freien Wort.
+              en: Even a partisan source shows something, here the fear of free speech.
+          - text:
+              de: Alle Menschen standen hinter dem Regime, denn niemand beschwerte sich.
+              en: Everyone stood behind the regime, because no one complained.
+            correct: false
+            info:
+              de: Der Bericht sagt gerade, dass Beschweren gefährlich war.
+              en: The report says precisely that complaining was dangerous.
+        explanation:
+          de: Quellenkritik heißt, den Bericht ernst zu nehmen und seine Grenzen zu kennen.
+          en: Source criticism means taking the report seriously and knowing its limits.
+      - type: matching
+        id: haltungen-beispiele
+        text:
+          de: Ordne jeder Haltung ein Beispiel zu.
+          en: Match each attitude to an example.
+        pairs:
+          - left: { de: "Mitmachen", en: "Joining in" }
+            right:
+              { de: "Man tritt in die HJ ein und fährt mit auf Fahrt.", en: "One joins the HJ and goes on its trips." }
+          - left: { de: "Wegsehen", en: "Looking away" }
+            right:
+              {
+                de: "Man fragt nicht, wohin die Nachbarn verschwunden sind.",
+                en: "One does not ask where the neighbours have disappeared to.",
+              }
+          - left: { de: "Helfen", en: "Helping" }
+            right: { de: "Man versteckt einen Verfolgten.", en: "One hides a persecuted person." }
+          - left: { de: "Widerstehen", en: "Resisting" }
+            right:
+              {
+                de: "Man verteilt heimlich Flugblätter gegen das Regime.",
+                en: "One secretly distributes leaflets against the regime.",
+              }
+        explanation:
+          de: Die Haltungen unterscheiden sich in dem, was Menschen taten oder ließen.
+          en: The attitudes differ in what people did or did not do.
+      - type: multiple-choice
+        id: spielraeume
+        text:
+          de: Welche Aussagen über die Handlungsspielräume sind gut begründet?
+          en: Which statements about the room for action are well founded?
+        options:
+          - text:
+              de: Die Spielräume waren sehr verschieden, für Verfolgte waren sie am kleinsten.
+              en: The room for action differed greatly, and it was smallest for the persecuted.
+            correct: true
+            info:
+              de: Wer verfolgt wurde, hatte oft keine Wahl, wie er lebte.
+              en: Those who were persecuted often had no choice in how they lived.
+          - text:
+              de: Mitmachen und Wegsehen waren oft Entscheidungen und nicht nur Zwang.
+              en: Joining in and looking away were often decisions and not only compulsion.
+            correct: true
+            info:
+              de: Viele hätten anders handeln können, auch wenn es Mut kostete.
+              en: Many could have acted differently, even if it took courage.
+          - text:
+              de: Wer nicht mitmachte, wurde immer sofort getötet.
+              en: Anyone who did not join in was always killed at once.
+            correct: false
+            info:
+              de: Die Folgen reichten von Nachteilen bis zu Haft. Sie waren nicht immer gleich.
+              en: The consequences ranged from disadvantages to imprisonment. They were not always the same.
+          - text:
+              de: Alle Menschen hatten gleich große Handlungsspielräume.
+              en: All people had equally large room for action.
+            correct: false
+            info:
+              de: Alter, Herkunft und Verfolgung machten einen großen Unterschied.
+              en: Age, background and persecution made a big difference.
+        explanation:
+          de: "Ein Urteil über Verhalten braucht beides: Wie groß war der Spielraum, und was tat der Mensch damit?"
+          en: "A judgement on behaviour needs both: how large was the room for action, and what did the person do with it?"
+      - type: single-choice
+        id: wissen
+        text:
+          de: Nach dem Krieg sagten viele Menschen, sie hätten von allem nichts wissen können. Welche Beobachtung aus dem Sopade-Bericht spricht dagegen, dass man von der Gewalt des Staates nichts merkte?
+          en: After the war many people said they could not have known anything. Which observation from the Sopade report speaks against the idea that people did not notice the state's violence?
+        options:
+          - text:
+              de: Menschen fürchteten, durch ein falsches Wort Ärger zu bekommen. Sie spürten den Druck.
+              en: People feared getting into trouble through a wrong word. They felt the pressure.
+            correct: true
+            info:
+              de: Wer Angst vor Folgen hat, weiß, dass es sie gibt. Das ist noch kein Wissen über Lager und Morde.
+              en: Those who fear consequences know that they exist. That is not yet knowledge of camps and murders.
+          - text:
+              de: Die Arbeitslosigkeit sank von sechs Millionen auf unter eine Million.
+              en: Unemployment fell from six million to under one million.
+            correct: false
+            info:
+              de: Das sagt nichts über Gewalt, nur über Arbeit.
+              en: That says nothing about violence, only about work.
+          - text:
+              de: Der Volksempfänger war billig und weit verbreitet.
+              en: The Volksempfänger was cheap and widespread.
+            correct: false
+            info:
+              de: Er zeigt Propaganda, nicht Wissen über Gewalt.
+              en: It shows propaganda, not knowledge about violence.
+          - text:
+              de: Die HJ organisierte Ausflüge und Lieder.
+              en: The HJ organised trips and songs.
+            correct: false
+            info:
+              de: Das gehört zur Anziehungskraft des Staates, nicht zum Wissen über Terror.
+              en: That belongs to the appeal of the state, not to knowledge about terror.
+        explanation:
+          de: Wie viel Einzelne wussten, war verschieden. Viele wussten genug, um zu merken, dass Widerspruch gefährlich war.
+          en: How much individuals knew differed. Many knew enough to notice that contradiction was dangerous.
+      - type: true-false
+        id: einheit
+        text:
+          de: Alle Menschen im NS-Staat erlebten den Alltag auf dieselbe Weise.
+          en: All people in the Nazi state experienced daily life in the same way.
+        answer: false
+        explanation:
+          de: Für manche brachte die Zeit Arbeit und Gemeinschaft, für andere Angst und Verfolgung. Deshalb braucht jede Quelle ihr Kärtchen.
+          en: For some the period brought work and community, for others fear and persecution. That is why every source needs its card.

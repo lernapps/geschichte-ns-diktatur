@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Terror, Alltag und Widerstand
+  en: Terror, daily life and resistance
+summary:
+  de: Wie der NS-Staat Gegner verfolgte, wie Menschen im Alltag lebten und was sie tun konnten.
+  en: How the Nazi state persecuted opponents, how people lived day to day and what they could do.
+pages: [terror, totalitaer, alltag, widerstand]

@@ -1,0 +1,351 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Widerstand gegen den Nationalsozialismus
+  en: Resistance to Nazism
+description:
+  de: Formen und Gruppen des Widerstands, zum Beispiel die Weiße Rose und das Attentat vom 20. Juli 1944, und was sie uns heute bedeuten.
+  en: Forms and groups of resistance, for example the White Rose and the assassination attempt of 20 July 1944, and what they mean to us today.
+competencies: [widerstand]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Nein sagen
+      en: Saying no
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dieser Seite kannst du Formen und Gruppen des Widerstands nennen, zum Beispiel die Weiße Rose und das Attentat vom 20. Juli 1944. Du kannst beurteilen, was sie bewirkten.
+
+            **Widerstand** heißt, gegen den NS-Staat zu handeln. Er hatte viele Formen: Flugblätter, Hilfe für Verfolgte, Streiks, offene Kritik, Attentate. Wer Widerstand leistete, riskierte Haft und Tod. Er konnte die Diktatur nicht stürzen. Er zeigt, dass es Handlungsspielräume gab.
+          en: |
+            On this page you can name forms and groups of resistance, for example the White Rose and the assassination attempt of 20 July 1944. You can judge what they achieved.
+
+            **Resistance** means acting against the Nazi state. It took many forms: leaflets, help for the persecuted, strikes, open criticism, assassination attempts. Those who resisted risked prison and death. It could not overthrow the dictatorship. It shows that there was room for action.
+      - type: definition
+        term: { de: "Widerstand", en: "Resistance" }
+        explanation:
+          de: Handeln gegen den NS-Staat, aus politischen, religiösen oder moralischen Gründen, trotz der Gefahr.
+          en: Acting against the Nazi state, for political, religious or moral reasons, in spite of the danger.
+  - type: section
+    id: beispiele
+    title:
+      de: Menschen und Gruppen
+      en: People and groups
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Die Weiße Rose:** Studierende in München um Sophie und Hans Scholl, Christoph Probst, Alexander Schmorell und Willi Graf schrieben 1942 und 1943 Flugblätter. Sophie Scholl war als Jugendliche selbst im BDM gewesen. Am 18. Februar 1943 verteilten Hans und Sophie Scholl Flugblätter in der Münchner Universität und wurden entdeckt. Der Volksgerichtshof verurteilte sie am 22. Februar 1943 zum Tode, am selben Tag wurden sie hingerichtet. Sophie war 21, Hans 24 Jahre alt.
+
+            **Der 20. Juli 1944:** Offiziere um Claus Schenk Graf von Stauffenberg versuchten, Hitler mit einer Bombe zu töten und die Regierung zu stürzen. Das Attentat scheiterte. Viele Beteiligte wurden hingerichtet.
+
+            **Georg Elser:** Der Schreiner baute 1939 allein eine Bombe im Münchner Bürgerbräukeller. Hitler hatte den Saal früher verlassen. Elser wurde 1945 in Dachau ermordet.
+
+            **Bischof von Galen:** Er predigte am 3. August 1941 gegen die Ermordung kranker Menschen.
+
+            Daneben gab es Hilfe für Verfolgte und den Widerstand von Gewerkschaftern und Kommunisten, die Wilhelm Leuschner schon kennt.
+          en: |
+            **The White Rose:** Students in Munich around Sophie and Hans Scholl, Christoph Probst, Alexander Schmorell and Willi Graf wrote leaflets in 1942 and 1943. Sophie Scholl had herself been in the BDM as a young person. On 18 February 1943 Hans and Sophie Scholl distributed leaflets in the University of Munich and were discovered. The People's Court sentenced them to death on 22 February 1943, and they were executed on the same day. Sophie was 21, Hans 24 years old.
+
+            **20 July 1944:** Officers around Claus Schenk Graf von Stauffenberg tried to kill Hitler with a bomb and to overthrow the government. The attempt failed. Many of those involved were executed.
+
+            **Georg Elser:** The carpenter built a bomb alone in 1939 in the Bürgerbräukeller in Munich. Hitler had left the hall earlier. Elser was murdered in Dachau in 1945.
+
+            **Bishop von Galen:** On 3 August 1941 he preached against the murder of sick people.
+
+            There was also help for the persecuted and the resistance of trade unionists and communists, whom you know from Wilhelm Leuschner.
+      - type: quote
+        text:
+          de: Nichts ist eines Kulturvolkes unwürdiger, als sich ohne Widerstand von einer verantwortungslosen und dunklen Trieben ergebenen Herrscherclique »regieren« zu lassen.
+          en: "Nothing is more unworthy of a civilised people than to let itself be “governed” without resistance by an irresponsible clique of rulers given over to dark urges."
+        origin:
+          author: Weiße Rose
+          work:
+            de: Flugblatt I, Beginn
+            en: Leaflet I, opening
+          year: 1942
+        source:
+          de: "Wortlaut nach Projekt Gutenberg (projekt-gutenberg.org/weissros), spätere Edition, kein Faksimile des Flugblatts; englisch: eigene Übersetzung"
+          en: "Wording after Projekt Gutenberg (projekt-gutenberg.org/weissros), a later edition, not a facsimile of the leaflet; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Flugblatt I der Weißen Rose"
+          en: "Source card: leaflet I of the White Rose"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Flugblatt.", en: "A leaflet." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Hans Scholl und Alexander Schmorell, Studenten.",
+                en: "Hans Scholl and Alexander Schmorell, students.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Juni oder Juli 1942.", en: "June or July 1942." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für Gebildete in Deutschland, heimlich verschickt.",
+                en: "For educated people in Germany, sent in secret.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Sie wollten Menschen aufrütteln und zum Widerstand bewegen.",
+                en: "They wanted to rouse people and move them to resist.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - {
+                de: "Überrest. Der Wortlaut stammt aus einer späteren Ausgabe.",
+                en: "Remains. The wording comes from a later edition.",
+              }
+  - type: section
+    id: heute
+    title:
+      de: Was das heute bedeutet
+      en: What this means today
+    blocks:
+      - type: text
+        text:
+          de: Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet so. Gedenkorte wie die Gedenkstätte Deutscher Widerstand in Berlin und die Gedenkstätte Dachau erinnern an die Verfolgten und an die, die widerstanden. Auch Stolpersteine vor Häusern erinnern an einzelne Menschen.
+          en: The Basic Law of 1949 also answers this period. Its first sentence reads as follows. Memorials such as the German Resistance Memorial Centre in Berlin and the Dachau memorial remind us of the persecuted and of those who resisted. Stumbling stones (Stolpersteine) in front of houses also remember individual people.
+      - type: quote
+        text:
+          de: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+          en: Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority.
+        origin:
+          author: Parlamentarischer Rat
+          work:
+            de: Grundgesetz, Artikel 1, Absatz 1
+            en: Basic Law, Article 1, paragraph 1
+          year: 1949
+        source:
+          de: "Grundgesetz für die Bundesrepublik Deutschland; englisch: amtliche Übersetzung sinngemäß"
+          en: "Basic Law for the Federal Republic of Germany; English: after the official translation"
+        licence: gemeinfrei
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: flugblatt-absicht
+        text:
+          de: Wie ordnest du den Anfang des Flugblatts I der Weißen Rose ein?
+          en: How do you classify the opening of leaflet I of the White Rose?
+        material:
+          - type: quote
+            text:
+              de: Nichts ist eines Kulturvolkes unwürdiger, als sich ohne Widerstand von einer verantwortungslosen und dunklen Trieben ergebenen Herrscherclique »regieren« zu lassen.
+              en: "Nothing is more unworthy of a civilised people than to let itself be “governed” without resistance by an irresponsible clique of rulers given over to dark urges."
+            origin:
+              author: Weiße Rose
+              work: { de: "Flugblatt I, Beginn", en: "Leaflet I, opening" }
+              year: 1942
+            source:
+              de: "Wortlaut nach Projekt Gutenberg (projekt-gutenberg.org/weissros), spätere Edition; englisch: eigene Übersetzung"
+              en: "Wording after Projekt Gutenberg (projekt-gutenberg.org/weissros), a later edition; English: own translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte.
+              en: A secretly circulated text meant to move educated people to resist.
+            correct: true
+            info:
+              de: Der Text spricht die Leserinnen und Leser an und fordert sie zum Handeln auf.
+              en: The text addresses its readers and calls on them to act.
+          - text:
+              de: Ein Wahlaufruf einer Partei vor einer Wahl.
+              en: An election appeal by a party before an election.
+            correct: false
+            info:
+              de: Es gab 1942 keine freien Wahlen mehr.
+              en: There were no free elections any more in 1942.
+          - text:
+              de: Ein Bericht der Regierung über die Lage im Land.
+              en: A government report on the situation in the country.
+            correct: false
+            info:
+              de: Die Regierung wird darin scharf kritisiert.
+              en: The government is sharply criticised in it.
+          - text:
+              de: Ein Brief der Verfasser an Freunde, nur für private Zwecke.
+              en: A letter of the authors to friends, for private purposes only.
+            correct: false
+            info:
+              de: Es wurde verteilt, damit viele es lesen.
+              en: It was distributed so that many would read it.
+        explanation:
+          de: Der Text zeigt, was die Verfasser wollten. Ob er wirkte, zeigen andere Quellen.
+          en: The text shows what its authors wanted. Whether it had an effect, other sources show.
+      - type: matching
+        id: formen
+        text:
+          de: Ordne jedem Namen die Form des Widerstands zu.
+          en: Match each name to the form of resistance.
+        pairs:
+          - left: { de: "Weiße Rose", en: "White Rose" }
+            right: { de: "Flugblätter gegen das Regime.", en: "Leaflets against the regime." }
+          - left: { de: "Georg Elser", en: "Georg Elser" }
+            right:
+              {
+                de: "Bombenanschlag auf Hitler 1939, allein geplant.",
+                en: "Bomb attack on Hitler in 1939, planned alone.",
+              }
+          - left: { de: "Claus Schenk Graf von Stauffenberg", en: "Claus Schenk Graf von Stauffenberg" }
+            right:
+              {
+                de: "Attentat und Umsturzversuch am 20. Juli 1944.",
+                en: "Assassination attempt and attempted coup on 20 July 1944.",
+              }
+          - left: { de: "Bischof von Galen", en: "Bishop von Galen" }
+            right:
+              { de: "Predigt gegen die Ermordung kranker Menschen.", en: "Sermon against the murder of sick people." }
+        explanation:
+          de: Der Widerstand kam aus Universität, Armee, Kirche und aus einzelnen Menschen.
+          en: Resistance came from the university, the army, the church and from individuals.
+      - type: ordering
+        id: weisse-rose
+        text:
+          de: Ordne die Schritte der Weißen Rose.
+          en: Put the steps of the White Rose in order.
+        items:
+          - { de: "Die Gruppe schreibt und verschickt Flugblätter", en: "The group writes and sends out leaflets" }
+          - {
+              de: "Hans und Sophie Scholl verteilen Flugblätter in der Universität",
+              en: "Hans and Sophie Scholl distribute leaflets in the university",
+            }
+          - { de: "Sie werden entdeckt und verhaftet", en: "They are discovered and arrested" }
+          - {
+              de: "Der Volksgerichtshof verurteilt sie, und sie werden hingerichtet",
+              en: "The People's Court sentences them and they are executed",
+            }
+        explanation:
+          de: "Die Flugblätter erschienen 1942 und 1943. Entdeckt wurden die Geschwister am 18. Februar 1943, hingerichtet am 22. Februar."
+          en: "The leaflets appeared in 1942 and 1943. The siblings were discovered on 18 February 1943 and executed on 22 February."
+      - type: multiple-choice
+        id: widerstand-formen
+        text:
+          de: Welche Handlungen waren Widerstand gegen den NS-Staat?
+          en: Which actions were resistance to the Nazi state?
+        options:
+          - text:
+              de: Flugblätter schreiben und heimlich verteilen.
+              en: Writing leaflets and distributing them in secret.
+            correct: true
+            info:
+              de: Die Weiße Rose tat genau das.
+              en: The White Rose did exactly that.
+          - text:
+              de: Verfolgte verstecken oder warnen.
+              en: Hiding or warning the persecuted.
+            correct: true
+            info:
+              de: Hilfe für Verfolgte war eine Form des Widerstands, weil sie dem Staat widersprach.
+              en: Help for the persecuted was a form of resistance because it contradicted the state.
+          - text:
+              de: Ein Attentat auf Hitler planen.
+              en: Planning an assassination of Hitler.
+            correct: true
+            info:
+              de: Das taten Elser und die Gruppe um Stauffenberg.
+              en: Elser and the group around Stauffenberg did that.
+          - text:
+              de: In einem Verein weiter mitmachen und zu allem schweigen.
+              en: Carrying on in a club and saying nothing about anything.
+            correct: false
+            info:
+              de: Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
+              en: That is looking away. It does not turn against the state.
+        explanation:
+          de: Widerstand hat viele Formen. Entscheidend ist, dass Menschen gegen den Staat handelten.
+          en: Resistance has many forms. What matters is that people acted against the state.
+      - type: single-choice
+        id: urteil-widerstand
+        text:
+          de: Was wussten die Menschen im NS-Staat, und was konnten sie tun? Welches Urteil ist durch das Kapitel am besten gestützt?
+          en: What did people in the Nazi state know, and what could they do? Which verdict is best supported by the chapter?
+        options:
+          - text:
+              de: Viele wussten genug, um zu merken, dass Gegner verfolgt wurden. Die Spielräume waren klein, aber es gab sie.
+              en: Many knew enough to notice that opponents were persecuted. The room for action was small, but it existed.
+            correct: true
+            info:
+              de: Sopade-Bericht, Terror und Widerstand zeigen das zusammen.
+              en: The Sopade report, the terror and the resistance show this together.
+          - text:
+              de: Niemand wusste etwas, deshalb konnte niemand etwas tun.
+              en: Nobody knew anything, so nobody could do anything.
+            correct: false
+            info:
+              de: Das widerspricht dem Bericht über die Angst und den Beispielen des Widerstands.
+              en: That contradicts the report on fear and the examples of resistance.
+          - text:
+              de: Alle wussten alles und stimmten allem zu.
+              en: Everyone knew everything and agreed with everything.
+            correct: false
+            info:
+              de: Die Menschen verhielten sich sehr verschieden. Es gab Begeisterung, Angst, Hilfe und Widerstand.
+              en: People behaved very differently. There was enthusiasm, fear, help and resistance.
+          - text:
+              de: Widerstand war unmöglich, weil der Staat alles lückenlos kontrollierte.
+              en: Resistance was impossible because the state controlled everything without gaps.
+            correct: false
+            info:
+              de: Er war gefährlich, aber er geschah.
+              en: It was dangerous, but it happened.
+        explanation:
+          de: Dein Urteil ist gut, wenn es Wissen, Spielraum und Handeln zugleich berücksichtigt.
+          en: Your verdict is good if it takes knowledge, room for action and action into account together.
+      - type: single-choice
+        id: grundgesetz
+        text:
+          de: Welcher Erfahrung antwortet Artikel 1 des Grundgesetzes unter anderem?
+          en: To which experience does Article 1 of the Basic Law respond, among others?
+        material:
+          - type: quote
+            text:
+              de: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
+              en: Human dignity shall be inviolable. To respect and protect it shall be the duty of all state authority.
+            origin:
+              author: Parlamentarischer Rat
+              work: { de: "Grundgesetz, Artikel 1, Absatz 1", en: "Basic Law, Article 1, paragraph 1" }
+              year: 1949
+            source:
+              de: "Grundgesetz für die Bundesrepublik Deutschland; englisch: amtliche Übersetzung sinngemäß"
+              en: "Basic Law for the Federal Republic of Germany; English: after the official translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Dem NS-Staat, der Menschen entrechtete und verfolgte, ohne dass die Staatsgewalt Grenzen hatte.
+              en: The Nazi state, which deprived people of their rights and persecuted them while state power had no limits.
+            correct: true
+            info:
+              de: Der Artikel bindet jede staatliche Gewalt an die Menschenwürde.
+              en: The article binds all state power to human dignity.
+          - text:
+              de: Der Weltwirtschaftskrise von 1929.
+              en: The Great Depression of 1929.
+            correct: false
+            info:
+              de: Der Artikel regelt keine Wirtschaft, sondern die Pflicht des Staates.
+              en: The article does not regulate the economy but the duty of the state.
+          - text:
+              de: Dem Kaiserreich vor 1914.
+              en: The empire before 1914.
+            correct: false
+            info:
+              de: Der Bezug ist die Zeit der NS-Diktatur, die dem Grundgesetz unmittelbar vorausging.
+              en: The reference is the period of the Nazi dictatorship, which came directly before the Basic Law.
+          - text:
+              de: Dem Streit der Parteien im Reichstag.
+              en: The quarrels of the parties in the Reichstag.
+            correct: false
+            info:
+              de: Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
+              en: The article binds the state in relation to the individual person.
+        explanation:
+          de: Menschenwürde und Grenzen der Staatsgewalt sind die Lehre aus der Diktatur. Artikel 3 verbietet zudem die Benachteiligung wegen Herkunft, Glauben oder politischer Anschauung.
+          en: Human dignity and limits to state power are the lesson from the dictatorship. Article 3 also forbids discrimination because of origin, faith or political opinion.
