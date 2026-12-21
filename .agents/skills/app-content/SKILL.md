@@ -58,7 +58,7 @@ Reichsverfassung 1919, Verordnung zum Schutz von Volk und Staat (RGBl. I 1933, S
 1. Kompetenz in der Karte suchen (Lernlandkarte), Seitenordner unter `src/<kapitel>/` anlegen.
 2. Seite in `chapter.yaml` unter `pages`, Kapitel in `src/app.yaml` unter `chapters` eintragen.
 3. Seite mit Leitfrage, Quelle samt Kärtchen, mindestens vier Übungen schreiben, Deutsch und Englisch.
-4. Bilder über die Bilder-Session besorgen, Nachweis übernehmen.
+4. Bilder über die Bilder-Session besorgen, Nachweis übernehmen. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes

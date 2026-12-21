@@ -6,3 +6,13 @@ summary:
   de: Woran die Nationalsozialisten glaubten, und wie sie versuchten, Menschen mit Propaganda zu lenken.
   en: What the Nazis believed, and how they tried to steer people with propaganda.
 pages: [recap, ideologie, propaganda]
+selfAssessment:
+  pages:
+    - exercises:
+        - /weltbild/ideologie/#begriffe
+        - /weltbild/ideologie/#programm-punkt
+        - /weltbild/ideologie/#rassenlehre
+    - exercises:
+        - /weltbild/propaganda/#goebbels-absicht
+        - /weltbild/propaganda/#mittel-wirkung
+        - /weltbild/propaganda/#erkennen
