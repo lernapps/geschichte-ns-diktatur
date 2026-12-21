@@ -166,6 +166,52 @@ blocks:
           de: Die Nationalsozialisten brachten Länder, Parteien, Verbände und Vereine unter ihre Kontrolle, damit nichts Eigenständiges mehr blieb.
           en: The Nazis brought states, parties, associations and clubs under their control so that nothing independent remained.
   - type: section
+    id: aronstein
+    title:
+      de: Ein Mensch aus den ersten Jahren
+      en: A person from the first years
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Philipp Aronstein** (1862–1942) war Studienrat in Berlin und Fachmann für den Englischunterricht. Er schrieb 14 Bücher. Zum 70. Geburtstag 1932 ehrten ihn Fachleute im In- und Ausland. Er war jüdischer Herkunft und kein Gegner der Regierung. Ab 1933 schloss man ihn aus Fachvereinigungen aus, und er durfte nicht mehr veröffentlichen. Von 1934 bis 1938 erschienen nur noch Lesehefte für jüdische Schulen. Seine vier Kinder konnten auswandern. Er und seine Frau Luise schafften es nicht. Am 8. September 1942 wurden sie nach Theresienstadt deportiert. Er starb dort am 23. September 1942.
+
+            Darstellung (2026), eigene Zusammenfassung nach der Biografie in „Stolpersteine Berlin“. Es ist die einzige Quelle für diese Angaben. Mehr zur Verfolgung in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+          en: |
+            **Philipp Aronstein** (1862–1942) was a secondary school teacher in Berlin and an expert on teaching English. He wrote 14 books. For his 70th birthday in 1932 experts at home and abroad honoured him. He was of Jewish origin and no opponent of the government. From 1933 he was excluded from professional associations and was no longer allowed to publish. From 1934 to 1938 only reading booklets for Jewish schools appeared. His four children were able to emigrate. He and his wife Luise did not manage. On 8 September 1942 they were deported to Theresienstadt. He died there on 23 September 1942.
+
+            Account (2026), own summary after the biography in "Stolpersteine Berlin". It is the only source for these details. More on the persecution in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+      - type: figure
+        image: images/aronstein-methodik-titelblatt-1921.jpg
+        alt:
+          de: Gedrucktes Titelblatt auf vergilbtem Papier mit dem Titel „Methodik des neusprachlichen Unterrichts, Erster Band, Die Grundlagen“ von Philipp Aronstein, unten das Signet des Verlags Teubner und die Angabe Leipzig, Berlin 1921.
+          en: Printed title page on yellowed paper with the title “Methodik des neusprachlichen Unterrichts, Erster Band, Die Grundlagen” (Methods of teaching modern languages, first volume, The foundations) by Philipp Aronstein, with the publisher's emblem of Teubner and the note Leipzig, Berlin 1921 at the bottom.
+        caption:
+          de: "Titelblatt eines Buches von Philipp Aronstein, 1921. Es zeigt ihn als Fachmann, vor der Verfolgung. Ein Porträt fand sich nicht frei."
+          en: "Title page of a book by Philipp Aronstein, 1921. It shows him as an expert, before the persecution. No free portrait was found."
+        source: "https://nbn-resolving.de/urn:nbn:de:hebis:66:fuldig-10181392"
+        author: Philipp Aronstein; Verlag B. G. Teubner; Digitalisat Hochschul- und Landesbibliothek Fulda
+        licence: PD
+      - type: ordering
+        id: aronstein-weg
+        text:
+          de: Ordne die Stationen im Leben von Philipp Aronstein.
+          en: Put the stations in the life of Philipp Aronstein in order.
+        items:
+          - { de: Fachleute ehren ihn zum Geburtstag, en: Experts honour him on his birthday }
+          - {
+              de: Er wird aus Fachvereinigungen ausgeschlossen und darf nicht mehr veröffentlichen,
+              en: He is excluded from professional associations and may no longer publish,
+            }
+          - {
+              de: Es erscheinen von ihm nur noch Lesehefte für jüdische Schulen,
+              en: Only reading booklets for Jewish schools appear from him,
+            }
+          - { de: Er wird nach Theresienstadt deportiert, en: He is deported to Theresienstadt }
+        explanation:
+          de: "Die Ehrung war 1932. 1933 begann der Ausschluss, von 1934 bis 1938 erschienen nur Lesehefte, 1942 folgte die Deportation. Das zeigt Entrechtung in Stufen."
+          en: "The honour was in 1932. In 1933 the exclusion began, from 1934 to 1938 only reading booklets appeared, in 1942 came the deportation. That shows deprivation of rights in steps."
+  - type: section
     id: urteil
     title:
       de: Dein Urteil zur Leitfrage

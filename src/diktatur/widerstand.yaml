@@ -121,8 +121,8 @@ blocks:
             en: Basic Law, Article 1, paragraph 1
           year: 1949
         source:
-          de: "Grundgesetz für die Bundesrepublik Deutschland; englisch: amtliche Übersetzung sinngemäß"
-          en: "Basic Law for the Federal Republic of Germany; English: after the official translation"
+          de: "Grundgesetz, Art. 1 Abs. 1, gesetze-im-internet.de (Abruf 21.12.2026); englisch: Übersetzung nach der englischen Fassung des Grundgesetzes"
+          en: "Basic Law, Art. 1 para. 1, gesetze-im-internet.de (retrieved 21 December 2026); English: after the English version of the Basic Law"
         licence: gemeinfrei
   - type: section
     id: uebung
@@ -314,8 +314,8 @@ blocks:
               work: { de: "Grundgesetz, Artikel 1, Absatz 1", en: "Basic Law, Article 1, paragraph 1" }
               year: 1949
             source:
-              de: "Grundgesetz für die Bundesrepublik Deutschland; englisch: amtliche Übersetzung sinngemäß"
-              en: "Basic Law for the Federal Republic of Germany; English: after the official translation"
+              de: "Grundgesetz, Art. 1 Abs. 1, gesetze-im-internet.de (Abruf 21.12.2026); englisch: Übersetzung nach der englischen Fassung des Grundgesetzes"
+              en: "Basic Law, Art. 1 para. 1, gesetze-im-internet.de (retrieved 21 December 2026); English: after the English version of the Basic Law"
             licence: gemeinfrei
         options:
           - text:

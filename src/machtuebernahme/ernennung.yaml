@@ -112,8 +112,8 @@ blocks:
             en: Article 53
           year: 1919
         source:
-          de: "Reichsgesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
-          en: "Reichsgesetzblatt 1919, p. 1383 ff.; English: own translation"
+          de: "Reichsgesetzblatt 1919, S. 1383 ff., Art. 53 auf S. 1393 (Wortlaut nach documentArchiv.de, mit Wikisource abgeglichen); englisch: eigene Übersetzung"
+          en: "Reichsgesetzblatt 1919, p. 1383 ff., Art. 53 on p. 1393 (wording after documentArchiv.de, compared with Wikisource); English: own translation"
         licence: gemeinfrei
       - type: table
         caption:
@@ -202,8 +202,8 @@ blocks:
               work: { de: "Artikel 53", en: "Article 53" }
               year: 1919
             source:
-              de: "Reichsgesetzblatt 1919, S. 1383 ff.; englisch: eigene Übersetzung"
-              en: "Reichsgesetzblatt 1919, p. 1383 ff.; English: own translation"
+              de: "Reichsgesetzblatt 1919, S. 1383 ff., Art. 53 auf S. 1393 (Wortlaut nach documentArchiv.de, mit Wikisource abgeglichen); englisch: eigene Übersetzung"
+              en: "Reichsgesetzblatt 1919, p. 1383 ff., Art. 53 on p. 1393 (wording after documentArchiv.de, compared with Wikisource); English: own translation"
             licence: gemeinfrei
         options:
           - text:
