@@ -95,11 +95,11 @@ The room for action differed greatly. For the persecuted it was small. Those who
 - Task: What can you most reasonably conclude from the Sopade report?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People feared speaking openly, but the report comes from opponents of the regime and does not show every mood. – The card names the sender and the aim. Both belong to the classification.
-  - ✗ All Germans were dissatisfied with the regime in 1938. – The report stresses dissatisfaction. Many people were at the same time content or enthusiastic.
-  - ✗ The report is worthless because it comes from opponents. – Even a partisan source shows something, here the fear of free speech.
-  - ✗ Everyone stood behind the regime, because no one complained. – The report says precisely that complaining was dangerous.
-- Solution: People feared speaking openly, but the report comes from opponents of the regime and does not show every mood.
+  - ✓ People feared open words, but the report comes from opponents of the regime. – The card names the sender and the aim. Both belong to the classification.
+  - ✗ Almost all people in Germany were dissatisfied with the regime in 1938. – The report stresses dissatisfaction. Many people were at the same time content or enthusiastic.
+  - ✗ The report says nothing reliable, because opponents wrote it. – Even a partisan source shows something, here the fear of free speech.
+  - ✗ People stood behind the regime, because no one complained openly. – The report says precisely that complaining was dangerous.
+- Solution: People feared open words, but the report comes from opponents of the regime.
 - Explanation: Source criticism means taking the report seriously and knowing its limits.
 - Link: [../?via=tutor#sopade-schluss](../?via=tutor#sopade-schluss)
 

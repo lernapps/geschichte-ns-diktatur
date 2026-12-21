@@ -115,6 +115,6 @@ Darstellung (2026): Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher 
 
 - Aufgabe: Ordne die Stationen im Leben von Wilhelm Leuschner.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Er ist Gewerkschafter und Innenminister in Hessen, 2. Er wird verhaftet und in Lager gesperrt, 3. Er kommt frei und hilft, den Widerstand aufzubauen, 4. Er wird nach dem Attentat vom 20. Juli verhaftet und hingerichtet
+- Lösung: 1. Er ist Gewerkschafter und Innenminister in Hessen, 2. Er wird verhaftet und in Lager gesperrt, 3. Er kommt frei und hilft, den Widerstand aufzubauen, 4. Er wird nach dem gescheiterten Attentat auf Hitler verhaftet und hingerichtet
 - Erklärung: Zuerst die politische Verantwortung vor 1933, dann die Haft 1933 und 1934, danach der Widerstand bis 1944 und die Hinrichtung am 29. September 1944.
 - Link: [../?via=tutor#leuschner-weg](../?via=tutor#leuschner-weg)

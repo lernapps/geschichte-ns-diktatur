@@ -95,11 +95,11 @@ Die Spielräume waren sehr verschieden. Für Verfolgte waren sie klein. Wer nich
 - Aufgabe: Was kannst du aus dem Sopade-Bericht am ehesten schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen fürchteten, offen zu sprechen, doch der Bericht kommt von Gegnern des Regimes und zeigt nicht alle Stimmungen. – Das Kärtchen nennt den Absender und seine Absicht. Beides gehört zur Einordnung.
-  - ✗ Alle Deutschen waren 1938 mit dem Regime unzufrieden. – Der Bericht betont Unzufriedenheit. Viele Menschen waren zugleich zufrieden oder begeistert.
-  - ✗ Der Bericht ist wertlos, weil er von Gegnern kommt. – Auch eine parteiliche Quelle zeigt etwas, hier die Angst vor dem freien Wort.
-  - ✗ Alle Menschen standen hinter dem Regime, denn niemand beschwerte sich. – Der Bericht sagt gerade, dass Beschweren gefährlich war.
-- Lösung: Menschen fürchteten, offen zu sprechen, doch der Bericht kommt von Gegnern des Regimes und zeigt nicht alle Stimmungen.
+  - ✓ Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des Regimes. – Das Kärtchen nennt den Absender und seine Absicht. Beides gehört zur Einordnung.
+  - ✗ Fast alle Menschen in Deutschland waren 1938 mit dem Regime unzufrieden. – Der Bericht betont Unzufriedenheit. Viele Menschen waren zugleich zufrieden oder begeistert.
+  - ✗ Der Bericht sagt nichts Verlässliches, weil Gegner ihn geschrieben haben. – Auch eine parteiliche Quelle zeigt etwas, hier die Angst vor dem freien Wort.
+  - ✗ Die Menschen standen hinter dem Regime, denn offen beschwerte sich niemand. – Der Bericht sagt gerade, dass Beschweren gefährlich war.
+- Lösung: Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des Regimes.
 - Erklärung: Quellenkritik heißt, den Bericht ernst zu nehmen und seine Grenzen zu kennen.
 - Link: [../?via=tutor#sopade-schluss](../?via=tutor#sopade-schluss)
 

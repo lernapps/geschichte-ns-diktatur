@@ -115,6 +115,6 @@ Account (2026): The life story rests on the German Resistance Memorial Centre (B
 
 - Task: Put the stations in the life of Wilhelm Leuschner in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. He is a trade unionist and interior minister in Hesse, 2. He is arrested and locked in camps, 3. He is released and helps build up the resistance, 4. He is arrested after the assassination attempt of 20 July and executed
+- Solution: 1. He is a trade unionist and interior minister in Hesse, 2. He is arrested and locked in camps, 3. He is released and helps build up the resistance, 4. He is arrested after the failed assassination attempt on Hitler and executed
 - Explanation: First the political responsibility before 1933, then the imprisonment in 1933 and 1934, afterwards the resistance until 1944 and the execution on 29 September 1944.
 - Link: [../?via=tutor#leuschner-weg](../?via=tutor#leuschner-weg)

@@ -155,10 +155,10 @@ Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet 
 - Aufgabe: Welcher Erfahrung antwortet Artikel 1 des Grundgesetzes unter anderem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dem NS-Staat, der Menschen entrechtete und verfolgte, ohne dass die Staatsgewalt Grenzen hatte. – Der Artikel bindet jede staatliche Gewalt an die Menschenwürde.
-  - ✗ Der Weltwirtschaftskrise von 1929. – Der Artikel regelt keine Wirtschaft, sondern die Pflicht des Staates.
-  - ✗ Dem Kaiserreich vor 1914. – Der Bezug ist die Zeit der NS-Diktatur, die dem Grundgesetz unmittelbar vorausging.
-  - ✗ Dem Streit der Parteien im Reichstag. – Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
-- Lösung: Dem NS-Staat, der Menschen entrechtete und verfolgte, ohne dass die Staatsgewalt Grenzen hatte.
+  - ✓ Dem NS-Staat, in dem die Staatsgewalt keine Grenzen hatte. – Der Artikel bindet jede staatliche Gewalt an die Menschenwürde.
+  - ✗ Der Wirtschaftskrise vor der Machtübernahme. – Der Artikel regelt keine Wirtschaft, sondern die Pflicht des Staates.
+  - ✗ Dem Kaiserreich vor dem Ersten Weltkrieg. – Der Bezug ist die Zeit der NS-Diktatur, die dem Grundgesetz unmittelbar vorausging.
+  - ✗ Dem ständigen Streit der Parteien in Weimar. – Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
+- Lösung: Dem NS-Staat, in dem die Staatsgewalt keine Grenzen hatte.
 - Erklärung: Menschenwürde und Grenzen der Staatsgewalt sind die Lehre aus der Diktatur.
 - Link: [../?via=tutor#grundgesetz](../?via=tutor#grundgesetz)

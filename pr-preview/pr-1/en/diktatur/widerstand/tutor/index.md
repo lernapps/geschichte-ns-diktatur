@@ -155,10 +155,10 @@ The Basic Law of 1949 also answers this period. Its first sentence reads as foll
 - Task: To which experience does Article 1 of the Basic Law respond, among others?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nazi state, which deprived people of their rights and persecuted them while state power had no limits. – The article binds all state power to human dignity.
-  - ✗ The Great Depression of 1929. – The article does not regulate the economy but the duty of the state.
-  - ✗ The empire before 1914. – The reference is the period of the Nazi dictatorship, which came directly before the Basic Law.
-  - ✗ The quarrels of the parties in the Reichstag. – The article binds the state in relation to the individual person.
-- Solution: The Nazi state, which deprived people of their rights and persecuted them while state power had no limits.
+  - ✓ The Nazi state, in which state power had no limits. – The article binds all state power to human dignity.
+  - ✗ The economic crisis before the takeover. – The article does not regulate the economy but the duty of the state.
+  - ✗ The empire before the First World War. – The reference is the period of the Nazi dictatorship, which came directly before the Basic Law.
+  - ✗ The constant quarrels of the parties in Weimar. – The article binds the state in relation to the individual person.
+- Solution: The Nazi state, in which state power had no limits.
 - Explanation: Human dignity and limits to state power are the lesson from the dictatorship.
 - Link: [../?via=tutor#grundgesetz](../?via=tutor#grundgesetz)
