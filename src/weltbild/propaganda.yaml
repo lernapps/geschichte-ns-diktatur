@@ -1,0 +1,439 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Propaganda entschlüsseln
+  en: Decoding propaganda
+description:
+  de: Wie die Nationalsozialisten Menschen mit Propaganda beeinflussen wollten, und wie du eine Propagandaquelle prüfst.
+  en: How the Nazis wanted to influence people with propaganda, and how you examine a propaganda source.
+competencies: [propaganda]
+scope:
+  de: >-
+    Die Seite erklärt Propaganda als gezielte Werbung für eine Meinung, die mit Gefühlen arbeitet und Gegenargumente verschweigt. Um Zustimmung zu gewinnen, gründeten die Nationalsozialisten im März 1933 unter Joseph Goebbels ein Propagandaministerium, das Presse, Rundfunk, Film und Kultur kontrollierte. Sie nutzten das Radio, etwa den billigen Volksempfänger der Firma IDEAL-Werke, dazu Zeitungen, Wochenschau, Plakate und Massenveranstaltungen, mit Feindbild, Schlagworten, Angst, Stolz und Wiederholung. Goebbels nannte den Rundfunk am 25. März 1933 vor Rundfunkleitern das wichtigste Mittel zur Beeinflussung der Massen. Beim Winterhilfswerk lenkte die Regierung Zeitungen und Radio und stellte Spenden als Dienst an der „Volksgemeinschaft“ dar, deren Ausgrenzung sie verschwieg; Menschen gaben, um zu helfen, um dazuzugehören oder aus Angst vor Ärger. Eine Postkarte von 1938/39 zeigt dazu Gemeinschaft und Fülle, aber weder Druck noch Ausgrenzung. Quellen prüft man als Überrest oder Tradition und fragt nach Absender, Empfänger, Absicht und Auslassungen, was auch bei heutigen Videos, Werbung und Gerüchten hilft.
+  en: >-
+    The page explains propaganda as targeted promotion of an opinion that works with feelings and keeps quiet about counter-arguments. To win agreement, the Nazis set up a propaganda ministry under Joseph Goebbels in March 1933, which controlled press, radio, film and culture. They used radio, for example the cheap Volksempfänger made by the firm IDEAL-Werke, as well as newspapers, newsreels, posters and mass events, with an enemy image, slogans, fear, pride and repetition. On 25 March 1933 Goebbels told heads of radio companies that radio was the most important means of influencing the masses. With the Winter Relief the government controlled newspapers and radio and presented giving as a service to the “people's community” while keeping quiet about its exclusion; people gave in order to help, to belong or out of fear of trouble. A postcard from 1938/39 shows community and plenty, but neither pressure nor exclusion. Sources are examined as remains or tradition by asking about sender, receiver, aim and omissions, which also helps with videos, advertising and rumours today.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer will mich wozu bringen?
+      en: Who wants me to do what?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Dein Ziel auf dieser Seite: Du kannst an Beispielen zeigen, wie die Nationalsozialisten die Menschen mit Propaganda beeinflussen wollten. **Propaganda** ist gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und verschweigt, was dagegen spricht. Ein Wahlplakat hast du schon als Propaganda gelesen. Jetzt untersuchst du auch einen Gegenstand.
+
+            Die Nationalsozialisten wollten, dass möglichst viele Menschen ihnen zustimmten. Deshalb gründeten sie im März 1933 das „Reichsministerium für Volksaufklärung und Propaganda“. Sein Chef war Joseph Goebbels. Das Ministerium kontrollierte Presse, Rundfunk (Radio), Film und Kultur.
+
+            Wie brachte die Regierung ihre Reden in die Wohnungen? Ein Gegenstand gibt Auskunft: ein billiges Radio. Viele Menschen kauften es, weil sie Musik, Unterhaltung und Nachrichten hören wollten.
+          en: |
+            Your goal on this page: you can show with examples how the Nazis wanted to influence people with propaganda. **Propaganda** is targeted promotion of an opinion. It works with feelings and keeps quiet about what speaks against it. You have already read an election poster as propaganda. Now you will also examine an object.
+
+            The Nazis wanted as many people as possible to agree with them. So in March 1933 they set up the "Reich Ministry for Public Enlightenment and Propaganda". Its head was Joseph Goebbels. The ministry controlled press, radio, film and culture.
+
+            How did the government get its speeches into people's homes? An object tells us: a cheap radio. Many people bought it because they wanted to hear music, entertainment and news.
+      - type: figure
+        image: images/volksempfaenger-ve301w.jpg
+        alt:
+          de: Dunkelbraunes Radiogerät aus Bakelit mit rundem Lautsprecher in der Mitte und drei Drehknöpfen vor rosa Hintergrund.
+          en: Dark brown radio made of Bakelite with a round loudspeaker in the middle and three knobs against a pink background.
+        caption:
+          de: "Quelle als Gegenstand: Der Volksempfänger VE 301 W, 1933. Er war billig, damit möglichst viele Haushalte Radio hören konnten. Der Name bedeutet: ein Empfänger für das Volk."
+          en: "A source as an object: the “Volksempfänger” (people's receiver) VE 301 W, 1933. It was cheap so that as many households as possible could listen to the radio."
+        source: "https://rlp.museum-digital.de/object/75766"
+        author: Rainer Blazejewicz (Foto)
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert."
+          en: "Who had the radio built, for whom and why? The source card answers these questions. The last row says: “Remains” means the source was made for its own time, for example a law. “Tradition” means someone wrote something down so that people would remember it later."
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Volksempfänger VE 301 W"
+          en: "Source card: Volksempfänger VE 301 W"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Radiogerät aus Bakelit.", en: "A radio set made of Bakelite." }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Dieses Gerät baute die Firma IDEAL-Werke. Das Propagandaministerium wollte, dass es ein solches billiges Radio gibt.",
+                en: "The firm IDEAL-Werke built this set. The propaganda ministry wanted there to be such a cheap radio.",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1933.", en: "1933." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für alle Haushalte, auch für die ärmeren.", en: "For all households, including poorer ones." }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Die Regierung wollte mit ihren Reden und Sendungen jeden Haushalt erreichen.",
+                en: "The government wanted its speeches and programmes to reach every household.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - { de: "Überrest, ein Gegenstand aus der Zeit selbst.", en: "Remains, an object from the time itself." }
+      - type: text
+        text:
+          de: Ein Gegenstand zeigt, was jemand vorhatte und was möglich war. Er zeigt aber nicht, was die Menschen glaubten, die ihn besaßen.
+          en: An object shows what someone planned and what was possible. But it does not show what the people who owned it believed.
+  - type: section
+    id: mittel
+    title:
+      de: Mittel und Wirkung
+      en: Means and effect
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Wege der Propaganda.** Wie erreichte die Propaganda die Menschen? Sie nutzte alle Wege, die es gab:
+
+            - **Rundfunk:** Reden kamen bis in die Wohnung. Später war es verboten, ausländische Sender zu hören, weil die Regierung keine Gegenstimmen wollte.
+            - **Presse:** Zeitungen durften nur noch melden, was erlaubt war.
+            - **Kino:** Vor dem Film lief die Wochenschau, ein kurzer Nachrichtenfilm. Sie zeigte nur ausgewählte Bilder.
+            - **Plakate und Aufmärsche:** Plakate wiederholten einfache Sätze immer wieder. Bei großen Veranstaltungen fühlten sich viele Menschen als Teil einer Gemeinschaft.
+
+            **Mittel der Propaganda.** Ein wichtiges Mittel war das **Feindbild**: „Die anderen sind schuld.“ Dazu kamen einfache Schlagworte, Gefühle wie Angst und Stolz und ständige Wiederholung. Propaganda besteht nicht nur aus Lügen. Sie wählt aus, lässt weg und mischt Wahres mit Falschem. Frage deshalb bei einer solchen Quelle zuerst: Wer ist der Absender? Wer ist der Empfänger? Was ist die Absicht?
+          en: |
+            **Routes of propaganda.** How did propaganda reach people? It used every route there was:
+
+            - **Radio:** Speeches came right into the home. Later it was banned to listen to foreign stations, because the government did not want opposing voices.
+            - **Press:** Newspapers could only report what was allowed.
+            - **Cinema:** Before the film came the newsreel, a short news film. It showed only selected pictures.
+            - **Posters and marches:** Posters repeated simple sentences again and again. At large events many people felt part of a community.
+
+            **Means of propaganda.** One important means was the **enemy image**: "The others are to blame." Added to this were simple slogans, feelings such as fear and pride, and constant repetition. Propaganda does not consist only of lies. It selects, leaves out and mixes true and false. So with such a source, first ask: who is the sender? Who is the receiver? What is the aim?
+      - type: text
+        text:
+          de: "**Goebbels und das Radio.** Wie wichtig war der Regierung der Rundfunk? Das sagte Joseph Goebbels selbst."
+          en: "**Goebbels and radio.** How important was radio to the government? Joseph Goebbels said so himself."
+      - type: quote
+        text:
+          de: "Ich halte den Rundfunk für das allermodernste und für das allerwichtigste Massenbeeinflussungsinstrument, das es überhaupt gibt."
+          en: "I consider radio the most modern and the most important instrument for influencing the masses that there is."
+        origin:
+          author: "Joseph Goebbels"
+          work:
+            de: "Ansprache an die Rundfunkleiter, Berlin"
+            en: "Address to the heads of the radio companies, Berlin"
+          year: 1933
+        source:
+          de: "Wortlaut nach Heiber (Hrsg.), Goebbels-Reden Bd. 1, 1971, S. 90 (germanhistorydocs.org, Dokument 1579), Rechtschreibung heutiger Schreibung angepasst; englisch: eigene Übersetzung"
+          en: "Wording after Heiber (ed.), Goebbels-Reden vol. 1, 1971, p. 90 (germanhistorydocs.org, document 1579), spelling modernised; English: own translation"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: Zu wem sprach Goebbels, und was wollte er erreichen? Darauf antwortet das Quellenkärtchen.
+          en: Whom was Goebbels speaking to, and what did he want to achieve? The source card answers these questions.
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Ansprache von Joseph Goebbels"
+          en: "Source card: address by Joseph Goebbels"
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Rede. Wir kennen sie aus der Abschrift einer Tonaufnahme.",
+                en: "A speech. We know it from the transcript of a sound recording.",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Joseph Goebbels, Propagandaminister.", en: "Joseph Goebbels, propaganda minister." }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "25. März 1933.", en: "25 March 1933." }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für die Leiter der Rundfunkgesellschaften, nicht für die Öffentlichkeit.",
+                en: "For the heads of the radio companies, not for the public.",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Er wollte, dass der Rundfunk den Zielen der Regierung dient.",
+                en: "He wanted radio to serve the aims of the government.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
+            - { de: "Überrest, eine Quelle von den Tätern.", en: "Remains, a source from the perpetrators." }
+      - type: text
+        text:
+          de: |
+            **Spenden für das Winterhilfswerk.** Die Lage war so: Die Nationalsozialisten regierten und kontrollierten Zeitungen und Radio. Das Winterhilfswerk sammelte im Winter Spenden für Menschen in Not. Die Nationalsozialisten stellten das Spenden als Dienst an der „Volksgemeinschaft“ dar, also an ihrer Gemeinschaft, die viele ausschloss. Die Regierung wollte zeigen, dass die „Volksgemeinschaft“ zusammenhält. Dass viele ausgeschlossen waren, verschwieg sie.
+
+            **Warum Menschen mitspendeten.** Manche wollten helfen. Andere wollten dazugehören. Wieder andere fürchteten, unangenehm aufzufallen, denn wer nichts gab, konnte Ärger bekommen. Wer spendete, machte damit bei der Aktion der Nationalsozialisten mit.
+
+            Wie warb die Regierung für das Winterhilfswerk, und was verschwieg sie dabei? Das untersuchst du an einer Postkarte.
+          en: |
+            **Donations for the Winter Relief.** This was the situation: the Nazis governed and controlled newspapers and radio. In winter the Winter Relief collected donations for people in need. The Nazis presented giving as a service to the “people's community”, their community that shut many people out. The government wanted to show that the “people's community” stuck together. It kept quiet about the fact that many were shut out.
+
+            **Why people gave.** Some wanted to help. Others wanted to belong. Others again were afraid of standing out, because anyone who gave nothing could get into trouble. Those who gave were taking part in the Nazis' campaign.
+
+            How did the government promote the Winter Relief, and what did it keep quiet about? You can examine this on a postcard.
+      - type: figure
+        image: images/winterhilfswerk-postkarte-1938.jpg
+        alt:
+          de: Braun gedruckte Zeichnung einer lächelnden Frau mit Kopftuch und Getreidegarben, unten ein Reichsadler.
+          en: Brown printed drawing of a smiling woman with a headscarf and sheaves of grain, with an imperial eagle at the bottom.
+        caption:
+          de: "Propaganda als Quelle: Sonderpostkarte „Winterhilfswerk des deutschen Volkes 1938/39“ der Reichspost. Die Karte zeigt eine lächelnde Frau und volle Garben. So wirken Gemeinschaft und Fülle. Den Druck zu spenden und die Ausgrenzung lässt das Bild weg."
+          en: "Propaganda as a source: special postcard “Winter Relief of the German People 1938/39” of the Reich Post. The card shows a smiling woman and full sheaves. This suggests community and plenty. The picture leaves out the pressure to give and the exclusion."
+        source: "https://berlin.museum-digital.de/object/244474"
+        author: Deutsche Reichspost (Herausgeber); Digitalisat Landesgeschichtliche Vereinigung für die Mark Brandenburg e.V., Archiv
+        licence: CC-BY-4.0
+      - type: definition
+        term: { de: "Propaganda", en: "Propaganda" }
+        explanation:
+          de: Gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und lässt andere Sichten weg.
+          en: Targeted promotion of an opinion. It works with feelings and leaves out other views.
+      - type: note
+        title: { de: "Merke", en: "Remember" }
+        blocks:
+          - type: text
+            text:
+              de: Propaganda wählt aus, lässt weg und mischt Wahres mit Falschem. Deshalb zeigt eine Propagandaquelle vor allem, was ihr Absender wollte. Frage zuerst nach Absender, Empfänger und Absicht.
+              en: Propaganda selects, leaves out and mixes true and false. So a propaganda source shows above all what its sender wanted. First ask about sender, receiver and aim.
+  - type: section
+    id: heute
+    title:
+      de: Heute
+      en: Today
+    blocks:
+      - type: text
+        text:
+          de: "Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht? Wie oft ein Video angesehen wurde, wie echt es aussieht oder ob es zu deiner Meinung passt, sagt nicht, ob es stimmt."
+          en: "People still try to steer you today, for example with advertising, on social networks or with rumours. The questions from this page help you: who published this? Why? What does it not show? How often a video was watched, how real it looks or whether it fits your opinion does not tell you whether it is true."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: volksempfaenger
+        text:
+          de: Du untersuchst den Volksempfänger als Quelle. Was kannst du am sichersten daraus schließen?
+          en: You examine the Volksempfänger as a source. What can you most safely conclude from it?
+        material:
+          - type: text
+            text:
+              de: "Der Volksempfänger VE 301 W (1933) stammt von der Firma IDEAL-Werke, die dieses Gerät baute. Das Propagandaministerium wollte, dass es ein solches billiges Radio gibt. Er war billig, damit auch ärmere Haushalte Radio hören konnten."
+              en: "The Volksempfänger VE 301 W (1933) comes from the firm IDEAL-Werke, which built this set. The propaganda ministry wanted there to be such a cheap radio. It was cheap so that poorer households could also listen to the radio."
+        options:
+          - text:
+              de: "Die Regierung wollte mit ihren Botschaften möglichst viele Haushalte erreichen."
+              en: "The government wanted its messages to reach as many households as possible."
+            correct: true
+            info:
+              de: "Das Gerät war billig, damit viele es kaufen konnten. Daran erkennst du die Absicht."
+              en: "The set was cheap so that many could buy it. This shows the intention."
+          - text:
+              de: "Die Menschen, die ein solches Gerät kauften, glaubten den Reden der Regierung."
+              en: "The people who bought such a set believed the speeches of the government."
+            correct: false
+            info:
+              de: "Ein Gerät zeigt, was jemand besaß, aber nicht, was jemand glaubte."
+              en: "A set shows what someone owned, but not what someone believed."
+          - text:
+              de: "Die Regierung wollte die Menschen mit dem Gerät vor allem gut unterhalten."
+              en: "The government wanted above all to give people good entertainment with the set."
+            correct: false
+            info:
+              de: "Über das Radio liefen auch Reden und Nachrichten der Regierung. Genau diese sollten viele hören."
+              en: "Speeches and news of the government also came over the radio. These were what many were meant to hear."
+          - text:
+              de: "Die Firma wollte mit dem billigen Gerät vor allem möglichst viel Geld verdienen."
+              en: "The firm wanted above all to earn as much money as possible with the cheap set."
+            correct: false
+            info:
+              de: "Das Propagandaministerium wollte das billige Radio. Die Quelle zeigt deshalb die Absicht der Regierung."
+              en: "The propaganda ministry wanted the cheap radio. So the source shows what the government intended."
+        explanation:
+          de: Ein Gegenstand zeigt, was jemand vorhatte und was möglich war. Ob die Menschen überzeugt waren, erfährst du nur aus anderen Quellen.
+          en: An object shows what someone planned and what was possible. Only other sources tell you whether people were convinced.
+      - type: single-choice
+        id: goebbels-absicht
+        text:
+          de: Was wollte die Regierung mit dem Rundfunk? Lies den Satz von Joseph Goebbels.
+          en: What did the government want to do with radio? Read the sentence by Joseph Goebbels.
+        material:
+          - type: quote
+            text:
+              de: "Ich halte den Rundfunk für das allermodernste und für das allerwichtigste Massenbeeinflussungsinstrument, das es überhaupt gibt."
+              en: "I consider radio the most modern and the most important instrument for influencing the masses that there is."
+            origin:
+              author: "Joseph Goebbels"
+              work:
+                de: "Ansprache an die Rundfunkleiter, Berlin"
+                en: "Address to the heads of the radio companies, Berlin"
+              year: 1933
+            source:
+              de: "Wortlaut nach Heiber (Hrsg.), Goebbels-Reden Bd. 1, 1971, S. 90 (germanhistorydocs.org, Dokument 1579); englisch: eigene Übersetzung"
+              en: "Wording after Heiber (ed.), Goebbels-Reden vol. 1, 1971, p. 90 (germanhistorydocs.org, document 1579); English: own translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Der Rundfunk sollte unabhängig berichten, damit sich die Menschen eine eigene Meinung bilden.
+              en: Radio was to inform independently so that people could form their own opinions.
+            correct: false
+            info:
+              de: Davon spricht Goebbels nicht. Er will die Massen beeinflussen.
+              en: Goebbels does not speak of that. He wants to influence the masses.
+          - text:
+              de: Der Rundfunk sollte vor allem gute Unterhaltung bieten und die Politik den Zeitungen überlassen.
+              en: Radio was above all to offer good entertainment and leave politics to the newspapers.
+            correct: false
+            info:
+              de: Dem Satz nach ist der Rundfunk zum Beeinflussen da, nicht vor allem zum Unterhalten.
+              en: According to the sentence, radio is for influencing people, not mainly for entertaining them.
+          - text:
+              de: Der Rundfunk sollte die Meinung der Menschen formen und sie für die Regierung gewinnen.
+              en: Radio was to shape people's opinions and win them over to the government.
+            correct: true
+            info:
+              de: Goebbels nennt den Rundfunk selbst ein Instrument zur „Massenbeeinflussung“, also um viele Menschen zu lenken.
+              en: Goebbels himself calls radio an instrument for influencing the masses, that is, for steering many people.
+          - text:
+              de: Der Rundfunk sollte die Zeitungen nur ergänzen und weniger wichtig sein als sie.
+              en: Radio was only to supplement the newspapers and be less important than they were.
+            correct: false
+            info:
+              de: Goebbels nennt den Rundfunk das „allerwichtigste“ Instrument. Er ist ihm also nicht weniger wichtig.
+              en: Goebbels calls radio the most important instrument. So to him it is not less important.
+        explanation:
+          de: Die Quelle ist wertvoll, weil Goebbels darin offen sagt, was er vorhat. Sie zeigt aber nur, was er wollte, nicht, wie es wirkte.
+          en: The source is valuable because Goebbels openly says what he plans. But it shows only what he wanted, not how well it worked.
+      - type: matching
+        id: mittel-wirkung
+        text:
+          de: Wie sollten die Mittel der Propaganda wirken? Ordne zu.
+          en: How were the means of propaganda meant to work? Match them.
+        pairs:
+          - left: { de: "Rundfunk", en: "Radio" }
+            right: { de: "Reden kommen bis in die Wohnung.", en: "Speeches come right into the home." }
+          - left: { de: "Zeitung", en: "Newspaper" }
+            right: { de: "Nur erlaubte Meldungen werden gedruckt.", en: "Only permitted reports are printed." }
+          - left: { de: "Wochenschau", en: "Newsreel" }
+            right: { de: "Ausgewählte Filmbilder lenken die Stimmung.", en: "Selected film pictures steer the mood." }
+          - left: { de: "Massenveranstaltung", en: "Mass event" }
+            right: { de: "Viele fühlen sich als Teil einer Gemeinschaft.", en: "Many feel part of a community." }
+        distractors:
+          - { de: "Gegner der Regierung dürfen offen reden.", en: "Opponents of the government speak openly." }
+        explanation:
+          de: "Alle Mittel hatten denselben Zweck: Die Menschen sollten zustimmen und nicht widersprechen."
+          en: "All these means had the same purpose: people were to agree and not to object."
+      - type: multiple-choice
+        id: erkennen
+        text:
+          de: Woran erkennst du Propaganda in einer Quelle? Wähle alle passenden Merkmale.
+          en: How do you recognise propaganda in a source? Choose all matching features.
+        options:
+          - text:
+              de: Die Behauptungen darin sind frei erfunden.
+              en: The claims in it are made up.
+            correct: false
+            info:
+              de: Propaganda mischt Wahres mit Falschem und lässt Wichtiges weg.
+              en: Propaganda mixes true and false and leaves out important things.
+          - text:
+              de: Ein Feindbild, dem die Schuld an allem gegeben wird.
+              en: An enemy image that is blamed for everything.
+            correct: true
+            info:
+              de: So wird die Wut auf eine Gruppe gelenkt.
+              en: This way anger is directed at one group.
+          - text:
+              de: Einfache Schlagworte, die ständig wiederholt werden.
+              en: Simple slogans that are repeated constantly.
+            correct: true
+            info:
+              de: Was man oft hört, wird vertraut und wirkt deshalb wahr.
+              en: What you hear often becomes familiar and therefore seems true.
+          - text:
+              de: Gefühle wie Angst oder Stolz anstelle von Belegen.
+              en: Feelings such as fear or pride instead of evidence.
+            correct: true
+            info:
+              de: Gefühle wirken schneller als Argumente. Deshalb prüft man weniger.
+              en: Feelings work faster than arguments. So people check less.
+        explanation:
+          de: Die Merkmale zeigen dir nur, dass jemand dich lenken will. Ob etwas wahr ist, prüfst du mit anderen Quellen.
+          en: The features only show you that someone wants to steer you. You check with other sources whether something is true.
+      - type: single-choice
+        id: heute-frage
+        text:
+          de: "In einem sozialen Netzwerk siehst du ein Video. Es zeigt nur Streit und ruft: „Die anderen sind schuld!“ Was fragst du zuerst?"
+          en: "You see a video on a social network. It shows only quarrels and calls out: “The others are to blame!” What do you ask first?"
+        options:
+          - text:
+              de: "Wer hat das veröffentlicht, wozu, und was zeigt es nicht?"
+              en: "Who published this, why, and what does it not show?"
+            correct: true
+            info:
+              de: "So prüfst du eine Quelle: Du fragst nach dem Absender, nach der Absicht und nach dem, was fehlt."
+              en: "This is how you examine a source: you ask about the sender, the aim and what is missing."
+          - text:
+              de: "Wie viele haben das Video gesehen, und wie viele stimmen ihm zu?"
+              en: "How many have watched the video, and how many agree with it?"
+            correct: false
+            info:
+              de: "Auch ein oft angesehenes Video mit viel Zustimmung kann falsch sein."
+              en: "A video with many views and much approval can still be false."
+          - text:
+              de: "Wirken die Bilder echt, und sind sie scharf und gut gefilmt?"
+              en: "Do the pictures look real, and are they sharp and well filmed?"
+            correct: false
+            info:
+              de: "Auch echte und gut gefilmte Bilder können ausgewählt sein und Wichtiges weglassen."
+              en: "Real and well filmed pictures can also be selected and leave out important things."
+          - text:
+              de: "Klingt die Meinung vernünftig, und passt sie zu dem, was ich denke?"
+              en: "Does the opinion sound sensible, and does it fit what I think?"
+            correct: false
+            info:
+              de: "Dass etwas zu deiner Meinung passt, sagt nicht, ob es stimmt."
+              en: "That something fits your opinion does not tell you whether it is true."
+        explanation:
+          de: Nach Absender und Absicht fragst du bei einem Plakat von 1933 genauso wie bei einem Video von heute.
+          en: You ask about sender and aim for a poster from 1933 just as for a video today.
+      - type: true-false
+        id: leitfrage-kapitel
+        text:
+          de: "Die Propaganda der Nationalsozialisten bestand aus erfundenen Behauptungen und verzichtete auf wahre Angaben."
+          en: "Nazi propaganda consisted of invented claims and did without true statements."
+        answer: false
+        explanation:
+          de: Propaganda wählt aus, lässt weg und mischt Wahres mit Falschem. Deshalb reicht es nicht, einzelne Angaben zu prüfen. Du fragst auch nach Absender und Absicht.
+          en: Propaganda selects, leaves out and mixes true and false. That is why checking single statements is not enough. You also ask about sender and aim.
+      - type: open-task
+        id: spenden-erklaeren
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage war, als das Winterhilfswerk Spenden sammelte, und was die Menschen dazu brachte, mitzuspenden. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke an Zuschauer und Einrichtungen wie Zeitungen und Gerichte.
+          en: Describe in your own words what the situation was when the Winter Relief collected donations, and what made people give. What would have had to change from outside for people to act differently? Think of onlookers and institutions such as newspapers and courts.
+        hint:
+          de: Denke an Zuschauer, Zeitungen und Radio.
+          en: Think of onlookers, newspapers and radio.
+        points:
+          - text:
+              de: Ich habe die Lage beschrieben. Die Regierung lenkte Zeitungen und Radio und warb für das Spenden als Dienst an der „Volksgemeinschaft“, die viele ausschloss.
+              en: I described the situation. The government controlled newspapers and radio and promoted giving as a service to the “people's community”, which shut many out.
+            source: /weltbild/propaganda/#mittel
+          - text:
+              de: Ich habe mehrere Gründe zum Spenden genannt, nämlich helfen wollen, dazugehören wollen und Angst aufzufallen.
+              en: I named several reasons for giving, namely wanting to help, wanting to belong and fear of standing out.
+            source: /weltbild/propaganda/#mittel
+          - text:
+              de: Ich habe eine Änderung von außen genannt, die Zuschauer, Zeitungen oder Radio betrifft.
+              en: I named a change from outside that concerns onlookers, newspapers or radio.
+            source: /weltbild/propaganda/#mittel
+          - text:
+              de: Ich habe in ganzen Sätzen begründet (weil, deshalb, trotzdem).
+              en: I gave reasons in full sentences (because, so, still).
+            kind: form
+        solution:
+          de: |
+            Die Lage war so: Die Nationalsozialisten regierten und kontrollierten Zeitungen und Radio. Sie warben dafür, für das Winterhilfswerk zu spenden, und nannten das einen Dienst an der „Volksgemeinschaft“. Sie wollten zeigen, dass diese Gemeinschaft zusammenhält. Dass viele ausgeschlossen waren, verschwiegen sie.
+
+            Die Menschen spendeten aus verschiedenen Gründen. Manche wollten Menschen in Not helfen. Andere wollten dazugehören. Wieder andere hatten Angst aufzufallen, weil sie sonst Ärger bekommen konnten. Wer spendete, machte damit bei der Aktion der Nationalsozialisten mit.
+
+            Anders hätten viele vielleicht gehandelt, wenn freie Zeitungen und Sender gezeigt hätten, was die Propaganda verschwieg, nämlich Druck und Ausgrenzung. Außerdem hätten Zuschauer, etwa Nachbarn, niemanden unter Druck setzen dürfen, der nichts gab.
+          en: |
+            This was the situation: the Nazis governed and controlled newspapers and radio. They urged people to give to the Winter Relief and called this a service to the “people's community”. They wanted to show that this community stuck together. They kept quiet about the fact that many were shut out.
+
+            People gave for different reasons. Some wanted to help people in need. Others wanted to belong. Others again were afraid of standing out, because otherwise they could get into trouble. Those who gave were taking part in the Nazis' campaign.
+
+            Many might have acted differently if free newspapers and stations had shown what the propaganda kept quiet about, namely pressure and exclusion. Also, onlookers such as neighbours would not have put pressure on people who gave nothing.

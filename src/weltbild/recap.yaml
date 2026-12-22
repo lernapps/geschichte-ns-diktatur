@@ -1,0 +1,55 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Die Nationalsozialisten übernahmen ältere Gedanken. Hier siehst du, woher sie kamen.
+  en: The Nazis took over older ideas. Here you see where these came from.
+recap: geschichte/imperialismus
+scope:
+  de: >-
+    Die Seite wiederholt, was man vom Imperialismus für dieses Kapitel braucht. Im 19. Jahrhundert hielten viele Europäer ihr eigenes Volk für überlegen und fanden es deshalb richtig, andere Länder zu beherrschen. Nationalismus bedeutet, das eigene Volk besonders wichtig zu nehmen, und wurde oft zu der Haltung, andere seien weniger wert. Die Nationalsozialisten, abgekürzt mit „NS“, steigerten diese Haltung ins Extreme. Ihre „Rassenlehre“ baut auf der Vorstellung auf, manche Völker seien mehr wert.
+  en: >-
+    The page repeats what is needed from imperialism for this chapter. In the 19th century many Europeans considered their own people superior and therefore thought it right to rule other countries. Nationalism means treating your own people as especially important, and it often turned into the view that others are worth less. The National Socialists, or Nazis, pushed this view to an extreme. Their “racial doctrine” builds on the idea that some peoples are worth more.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? **Ich kann Motive des Imperialismus erklären, zum Beispiel wirtschaftliche Interessen, Nationalismus und die Vorstellung, überlegen zu sein.** Wenn nicht, lies zuerst die Seiten zum Imperialismus.
+
+        „NS“ ist die Abkürzung für „nationalsozialistisch“. Für diese Seiten brauchst du zwei Gedanken:
+
+        - Im 19. Jahrhundert glaubten viele Europäer, ihr Volk sei anderen überlegen. Deshalb hielten sie es für richtig, andere Länder zu beherrschen.
+        - **Nationalismus** heißt, das eigene Volk besonders wichtig zu nehmen. Daraus wurde oft die Haltung: Mein Volk zuerst, andere sind weniger wert. Die Nationalsozialisten trieben diese Haltung ins Extreme.
+      en: |
+        Can you do this already? **I can explain motives of imperialism, for example economic interests, nationalism and the idea of being superior.** If not, read the pages on imperialism first.
+
+        "NS" is the German short form for "National Socialist", or Nazi. For these pages you need two ideas:
+
+        - In the 19th century many Europeans believed their people were superior to others. So they thought it was right to rule other countries.
+        - **Nationalism** means treating your own people as especially important. It often turned into the attitude: my people first, others are worth less. The Nazis pushed this attitude to an extreme.
+  - type: self-test
+    question:
+      de: Welcher Gedanke aus dem Imperialismus taucht in der NS-Ideologie wieder auf?
+      en: Which idea from imperialism returns in Nazi ideology?
+    options:
+      - text:
+          de: "Die Vorstellung, manche Völker seien mehr wert."
+          en: "The idea that some peoples are worth more."
+        correct: true
+        info:
+          de: "Auf diesem Gedanken baut auf, was die Nationalsozialisten „Rassenlehre“ nannten."
+          en: "What the Nazis called “racial doctrine” builds on this idea."
+      - text:
+          de: "Die Vorstellung, alle Menschen seien gleich viel wert."
+          en: "The idea that all people are worth the same."
+        correct: false
+        info:
+          de: "Diesen Gedanken lehnten die Nationalsozialisten ab."
+          en: "The Nazis rejected this idea."
+    right:
+      de: "Genau. Diesen Gedanken findest du auf der nächsten Seite wieder."
+      en: "Exactly. You will meet this idea again on the next page."
+    wrong:
+      de: "Überlege: Womit begründeten viele Europäer, dass sie andere Länder beherrschten?"
+      en: "Think: how did many Europeans justify ruling other countries?"

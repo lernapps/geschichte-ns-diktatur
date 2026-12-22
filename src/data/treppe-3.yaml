@@ -1,0 +1,49 @@
+# Treppe in die Diktatur: die Pfeile des Verfassungsschaubilds von Weimar (verfassung-weimar-pfeile.yaml), Stück für Stück durchgestrichen (weg = Datum des Verlusts).
+- von: volk
+  nach: reichstag
+  verb: waehlt
+  weg:
+    de: "14.7.1933"
+    en: "14 July 1933"
+- von: volk
+  nach: praesident
+  verb: waehlt
+  weg:
+    de: "2.8.1934"
+    en: "2 August 1934"
+- von: praesident
+  nach: kanzler
+  verb: ernennt
+  weg:
+    de: "2.8.1934"
+    en: "2 August 1934"
+- von: praesident
+  nach: kanzler
+  verb: entlaesst
+  weg:
+    de: "2.8.1934"
+    en: "2 August 1934"
+- von: reichstag
+  nach: kanzler
+  verb: stuerzt
+  weg:
+    de: "24.3.1933"
+    en: "24 March 1933"
+- von: praesident
+  nach: reichstag
+  verb: loest-auf
+  weg:
+    de: "2.8.1934"
+    en: "2 August 1934"
+- von: praesident
+  nach: notverordnung
+  verb: erlaesst
+  weg:
+    de: "2.8.1934"
+    en: "2 August 1934"
+- von: reichstag
+  nach: notverordnung
+  verb: hebt-auf
+  weg:
+    de: "24.3.1933"
+    en: "24 March 1933"

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Machtübernahme 1933
+  en: The Nazi takeover of power in 1933
+summary:
+  de: Wie die Nationalsozialisten 1933 in wenigen Monaten die Demokratie beseitigten – Schritt für Schritt, auf einer Treppe in die Diktatur.
+  en: How in a few months in 1933 the Nazis abolished democracy, one step at a time, on a staircase into dictatorship.
+pages: [recap, ernennung, ermaechtigung, gleichschaltung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /machtuebernahme/ernennung/#rechtmaessig
+        - /machtuebernahme/ernennung/#weg-zur-kanzlerschaft
+        - /machtuebernahme/ernennung/#kabinett-personen
+    - exercises:
+        - /machtuebernahme/ermaechtigung/#wels-absicht
+        - /machtuebernahme/ermaechtigung/#gesetz-aussagen
+        - /machtuebernahme/ermaechtigung/#stufen
+    - exercises:
+        - /machtuebernahme/gleichschaltung/#reihenfolge
+        - /machtuebernahme/gleichschaltung/#monate
+        - /machtuebernahme/gleichschaltung/#bereiche

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weltbild und Propaganda
+  en: Worldview and propaganda
+summary:
+  de: Was die Nationalsozialisten glaubten, und wie sie Menschen mit Propaganda lenken wollten.
+  en: What the Nazis believed, and how they wanted to steer people with propaganda.
+pages: [recap, ideologie, propaganda]
+selfAssessment:
+  pages:
+    - exercises:
+        - /weltbild/ideologie/#begriffe
+        - /weltbild/ideologie/#programm-punkt
+        - /weltbild/ideologie/#rassenlehre
+    - exercises:
+        - /weltbild/propaganda/#goebbels-absicht
+        - /weltbild/propaganda/#mittel-wirkung
+        - /weltbild/propaganda/#erkennen
