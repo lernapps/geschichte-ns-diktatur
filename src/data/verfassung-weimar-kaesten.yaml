@@ -57,10 +57,10 @@
     en: and the ministers
   satzVon:
     de: Der Reichskanzler
-    en: The Chancellor
+    en: The Reich chancellor
   satzNach:
     de: den Reichskanzler
-    en: the Chancellor
+    en: the Reich chancellor
 - id: notverordnung
   art: amt
   platz: mitte

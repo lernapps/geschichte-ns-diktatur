@@ -1,10 +1,10 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Hitler wird Kanzler
-  en: Hitler becomes chancellor
+  de: Hitler wird Reichskanzler
+  en: Hitler becomes Reich chancellor
 description:
-  de: Wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde – durch eine Ernennung, nicht durch einen Umsturz.
-  en: How Adolf Hitler became chancellor on 30 January 1933, by appointment and not by a coup.
+  de: Wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Er stürzte niemanden, sondern wurde ernannt.
+  en: How Adolf Hitler became Reich chancellor on 30 January 1933. He did not overthrow anyone, he was appointed.
 competencies: [machtuebernahme-1933]
 blocks:
   - type: section
@@ -18,15 +18,19 @@ blocks:
           de: |
             **Leitfrage des Kapitels: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?**
 
-            Dieses Kapitel handelt auch von Gewalt gegen politische Gegner. Es beschreibt sie sachlich und zeigt keine Bilder von Opfern.
+            In diesem Kapitel geht es auch um Gewalt gegen politische Gegner. Der Text beschreibt sie sachlich und zeigt keine Bilder von Opfern.
 
-            Auf dieser Seite kannst du erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Du baust auf der Weimarer Verfassung auf.
+            Auf dieser Seite lernst du zu erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Dafür brauchst du die Weimarer Verfassung.
+
+            Wann geschah das, und was war davor? Darauf antwortet der Zeitstrahl.
           en: |
             **Key question of the chapter: How could democracy end in a few months in 1933 without anyone abolishing the constitution?**
 
-            This chapter also deals with violence against political opponents. It describes this soberly and shows no pictures of victims.
+            This chapter also deals with violence against political opponents. The text describes it soberly and shows no pictures of victims.
 
-            On this page you can explain how Adolf Hitler became Reich chancellor on 30 January 1933. You build on the Weimar constitution.
+            On this page you learn to explain how Adolf Hitler became Reich chancellor on 30 January 1933. For this you need the Weimar constitution.
+
+            When did this happen, and what came before? The timeline answers this question.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -47,6 +51,9 @@ blocks:
                 en: "Great Depression"
               jahr: 1929
           texte:
+            ausschnitt:
+              de: "Ausschnitt"
+              en: "Close-up"
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -98,9 +105,9 @@ blocks:
       - type: text
         text:
           de: |
-            Am 30. Januar 1933 ernannte Reichspräsident Paul von Hindenburg Adolf Hitler zum **Reichskanzler**. Hitler führte die **NSDAP** (Nationalsozialistische Deutsche Arbeiterpartei). Die Verfassung erlaubte diese Ernennung ausdrücklich:
+            Am 30. Januar 1933 ernannte Reichspräsident Paul von Hindenburg Adolf Hitler zum **Reichskanzler**. Hitler führte die **NSDAP** (Nationalsozialistische Deutsche Arbeiterpartei). Er lehnte die Demokratie ab und wollte die Macht für sich und seine Partei. Trotzdem war seine Ernennung erlaubt, denn in der Verfassung stand:
           en: |
-            On 30 January 1933 Reich President Paul von Hindenburg appointed Adolf Hitler **Reich chancellor**. Hitler led the **Nazi Party** (NSDAP, National Socialist German Workers' Party). The constitution explicitly allowed this appointment:
+            On 30 January 1933 Reich President Paul von Hindenburg appointed Adolf Hitler **Reich chancellor**. Hitler led the **Nazi Party** (NSDAP, National Socialist German Workers' Party). He rejected democracy and wanted power for himself and his party. Still, his appointment was allowed, because the constitution said:
       - type: quote
         text:
           de: Der Reichskanzler und auf seinen Vorschlag die Reichsminister werden vom Reichspräsidenten ernannt und entlassen.
@@ -115,6 +122,10 @@ blocks:
           de: "Reichsgesetzblatt 1919, S. 1383 ff., Art. 53 auf S. 1393 (Wortlaut nach documentArchiv.de, mit Wikisource abgeglichen); englisch: eigene Übersetzung"
           en: "Reichsgesetzblatt 1919, p. 1383 ff., Art. 53 on p. 1393 (wording after documentArchiv.de, compared with Wikisource); English: own translation"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer schrieb diesen Satz, wann und wozu? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert."
+          en: 'Who wrote this sentence, when and why? The source card answers these questions. The last row says: "Remains" means the source was made for its own time, for example a law. "Tradition" means someone wrote something down so that people would remember it later.'
       - type: table
         caption:
           de: "Quellenkärtchen: Artikel 53 der Reichsverfassung"
@@ -142,13 +153,25 @@ blocks:
       - type: text
         text:
           de: |
-            Die Nationalsozialisten nannten ihren Aufstieg später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht: Er bekam sie übertragen. Heute sagt man **Machtübernahme** oder Machtübertragung.
+            **Ein Wort der Täter:** Die Nationalsozialisten nannten den 30. Januar später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht, denn er bekam sie übertragen. Heute sagt man deshalb **Machtübernahme** oder Machtübertragung.
 
-            Warum ernannte Hindenburg ihn? Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Keine Regierung hatte eine Mehrheit. Berater Hindenburgs wie Franz von Papen wollten Hitler „einrahmen“: Im Kabinett saßen nur drei Nationalsozialisten, die übrigen Minister waren Konservative. Sie dachten, sie könnten ihn kontrollieren. Das war ein Irrtum.
+            **Die Lage 1932:** Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
+
+            **Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD und KPD. Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
+
+            **Der Irrtum:** Im Kabinett, also in der Regierung, saßen nur drei Nationalsozialisten. Die übrigen Minister waren Konservative. Papen wurde Vizekanzler, also Hitlers Stellvertreter. Alfred Hugenberg, Chef einer konservativen Partei, wurde Wirtschaftsminister. Der Nationalsozialist Wilhelm Frick wurde Innenminister. Deshalb glaubten die Berater, sie könnten Hitler „einrahmen“, also kontrollieren. Das war ein folgenschwerer Irrtum.
+
+            Wie stark war die NSDAP bei den Wählern? Darauf antwortet die Tabelle.
           en: |
-            The Nazis later called their rise a "Machtergreifung" ("seizure of power"). The word is meant to show that Hitler conquered power. That is wrong: power was handed to him. Today we say **takeover of power** or transfer of power.
+            **A word of the perpetrators:** The Nazis later called 30 January the "Machtergreifung" ("seizure of power"). The word is meant to show that Hitler conquered power. That is wrong, because power was handed to him. So today we say **takeover of power** or transfer of power.
 
-            Why did Hindenburg appoint him? In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. No government had a majority. Advisers of Hindenburg such as Franz von Papen wanted to "box Hitler in": the cabinet had only three Nazis, and the other ministers were conservatives. They thought they could control him. That was a mistake.
+            **The situation in 1932:** In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. Still, no government found a majority in the Reichstag. Without a majority, Reich chancellor Franz von Papen and his successor Kurt von Schleicher could not keep governing with emergency decrees either.
+
+            **Hindenburg and his advisers:** Hindenburg rejected Hitler for a long time. But he wanted a stable government without "the left", that is without the SPD and KPD. It was to be made of right-wing parties, which rejected the left and wanted strong leadership. His advisers, among them Franz von Papen, finally pushed him to appoint Hitler. Papen had been Reich chancellor himself in 1932 and wanted to govern again. The right included the conservatives, who wanted to preserve the old order. They wanted to use Hitler's many voters to govern without the left.
+
+            **The mistake:** The cabinet, that is the government, had only three Nazis. The other ministers were conservatives. Papen became Vice-chancellor, that is Hitler's deputy. Alfred Hugenberg, the leader of a conservative party, became economics minister. The Nazi Wilhelm Frick became minister of the interior. So the advisers believed they could "box Hitler in", that is control him. That mistake had grave results.
+
+            How strong was the Nazi Party with the voters? The table answers this question.
       - type: table
         caption:
           de: "Stimmenanteil der NSDAP bei Reichstagswahlen (gerundet, nach den amtlichen Ergebnissen)"
@@ -173,14 +196,14 @@ blocks:
         term: { de: "Machtübernahme", en: "Takeover of power" }
         explanation:
           de: Der Wechsel der Regierung zu Hitler 1933. Die Nationalsozialisten selbst sagten „Machtergreifung“ und wollten damit einen Sieg zeigen.
-          en: The change of government to Hitler in 1933. The Nazis themselves said "Machtergreifung" to suggest a victory.
+          en: The change of government to Hitler in 1933. The Nazis themselves said "Machtergreifung" to make it look like a victory.
       - type: note
         title: { de: "Die Treppe beginnt", en: "The staircase begins" }
         blocks:
           - type: text
             text:
-              de: Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten streichst du Stück für Stück durch, was die Demokratie schützte. Das ist die Treppe in die Diktatur.
-              en: On 30 January 1933 the constitution still applied in full. On the next pages you cross out, piece by piece, what protected democracy. This is the staircase into dictatorship.
+              de: Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten siehst du, wie Stück für Stück wegfällt, was die Demokratie schützte. Diese Schritte nennen wir die Treppe in die Diktatur. Die Ernennung ist die erste Stufe.
+              en: On 30 January 1933 the constitution still applied in full. On the next pages you see how what protected democracy falls away, piece by piece. We call these steps the staircase into dictatorship. The appointment is the first step.
   - type: section
     id: uebung
     title:
@@ -207,36 +230,36 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Der Präsident durfte den Kanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
-              en: The president could appoint the chancellor, and a vote of the Reichstag was not required for it.
+              de: Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
+              en: The Reich President could appoint the Reich chancellor, and a vote of the Reichstag was not required for it.
             correct: true
             info:
-              de: Der Artikel nennt nur den Präsidenten. Der Reichstag konnte einen Kanzler erst danach stürzen.
-              en: The article names only the president. The Reichstag could topple a chancellor only afterwards.
+              de: Der Artikel nennt nur den Reichspräsidenten. Der Reichstag konnte einen Reichskanzler erst danach stürzen.
+              en: The article names only the Reich President. The Reichstag could topple a Reich chancellor only afterwards.
           - text:
-              de: Der Präsident durfte nur einen Kanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte.
-              en: The president could only appoint a chancellor whom the Reichstag had first elected by a majority.
+              de: Der Reichspräsident durfte nur einen Reichskanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte.
+              en: The Reich President could only appoint a Reich chancellor whom the Reichstag had first elected by a majority.
             correct: false
             info:
-              de: Davon steht nichts im Artikel. Die Wahl durch den Reichstag gab es für den Kanzler nicht.
-              en: The article says nothing of the kind. The chancellor was not elected by the Reichstag.
+              de: Davon steht nichts im Artikel. Der Reichstag wählte den Reichskanzler nicht.
+              en: The article says nothing of the kind. The Reich chancellor was not elected by the Reichstag.
           - text:
-              de: Der Präsident durfte nur einen Kanzler ernennen, der Mitglied der stärksten Partei war.
-              en: The president could only appoint a chancellor who belonged to the strongest party.
+              de: Der Reichspräsident durfte nur einen Reichskanzler ernennen, der Mitglied der stärksten Partei war.
+              en: The Reich President could only appoint a Reich chancellor who belonged to the strongest party.
             correct: false
             info:
-              de: Auch das steht nicht im Artikel. Papen war 1932 Kanzler ohne Mehrheit im Reichstag.
-              en: That is not in the article either. Papen was chancellor in 1932 without a majority in the Reichstag.
+              de: Auch das steht nicht im Artikel. Papen war 1932 sogar Reichskanzler ohne eine Mehrheit im Reichstag.
+              en: That is not in the article either. Papen was Reich chancellor in 1932 without a majority in the Reichstag.
           - text:
-              de: Der Präsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war.
-              en: The president was not allowed to appoint Hitler because he had been Austrian.
+              de: Der Reichspräsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war.
+              en: The Reich President was not allowed to appoint Hitler because he had been Austrian.
             correct: false
             info:
-              de: Hitler war seit 1932 deutscher Staatsbürger. Der Artikel stellt keine Bedingung an die Person.
-              en: Hitler had been a German citizen since 1932. The article sets no condition on the person.
+              de: Hitler war seit 1932 deutscher Staatsbürger. Außerdem stellt der Artikel keine Bedingung an die Person.
+              en: Hitler had been a German citizen since 1932. Also, the article sets no condition on the person.
         explanation:
-          de: Die Ernennung war rechtlich in Ordnung. Das Problem war, wofür Hitler das Amt später nutzte.
-          en: The appointment was legal. The problem was what Hitler later used the office for.
+          de: Die Ernennung war rechtlich in Ordnung. Das Problem war, dass Hitler das Amt später nutzte, um die Demokratie zu beseitigen.
+          en: The appointment was legal. The problem was that Hitler later used the office to abolish democracy.
       - type: ordering
         id: weg-zur-kanzlerschaft
         text:
@@ -263,23 +286,23 @@ blocks:
       - type: multiple-choice
         id: gruende
         text:
-          de: Die NSDAP hatte im November 1932 Stimmen verloren. Welche Gründe erklären, dass Hitler trotzdem Kanzler wurde?
-          en: The Nazi Party had lost votes in November 1932. Which reasons explain why Hitler still became chancellor?
+          de: Die NSDAP hatte im November 1932 Stimmen verloren. Welche Gründe erklären, dass Hitler trotzdem Reichskanzler wurde?
+          en: The Nazi Party had lost votes in November 1932. Which reasons explain why Hitler still became Reich chancellor?
         options:
           - text:
               de: Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren.
               en: Hindenburg's advisers thought Hitler could be controlled as long as conservatives were the majority in the cabinet.
             correct: true
             info:
-              de: Diese Rechnung („Einrahmung“) erklärt die Zusammensetzung des Kabinetts.
-              en: This calculation ("boxing in") explains the make-up of the cabinet.
+              de: Dieser Plan („Einrahmung“) erklärt, warum im Kabinett so viele Konservative saßen.
+              en: This plan ("boxing in") explains why there were so many conservatives in the cabinet.
           - text:
               de: Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung.
               en: No other government found a majority in the Reichstag, and emergency decrees alone were no solution.
             correct: true
             info:
-              de: Die Präsidialkabinette von Papen und Schleicher waren gescheitert.
-              en: The presidential cabinets of Papen and Schleicher had failed.
+              de: Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
+              en: The presidential cabinets of Franz von Papen and his successor Kurt von Schleicher had failed.
           - text:
               de: Die NSDAP hatte im November 1932 die absolute Mehrheit der Sitze im Reichstag gewonnen.
               en: The Nazi Party had won an absolute majority of the seats in the Reichstag in November 1932.
@@ -288,15 +311,15 @@ blocks:
               de: Sie blieb mit etwa 33 % klar darunter.
               en: With about 33 % it stayed well below it.
           - text:
-              de: Hindenburg hatte Hitler schon lange geschätzt und ihn seit 1930 als Kanzler gewollt.
-              en: Hindenburg had long respected Hitler and had wanted him as chancellor since 1930.
+              de: Hindenburg hatte Hitler schon lange geschätzt und ihn seit 1930 als Reichskanzler gewollt.
+              en: Hindenburg had long respected Hitler and had wanted him as Reich chancellor since 1930.
             correct: false
             info:
               de: Hindenburg lehnte Hitler lange ab. Erst der Druck seiner Berater Ende Januar 1933 änderte das.
               en: Hindenburg rejected Hitler for a long time. Only the pressure of his advisers in late January 1933 changed that.
         explanation:
-          de: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer glaubten, Hitler zähmen zu können.
-          en: The appointment had several causes. What mattered was that influential men believed they could tame Hitler.
+          de: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer Hitler für kontrollierbar hielten.
+          en: The appointment had several causes. What mattered was that influential men thought Hitler could be controlled.
       - type: true-false
         id: mehrheit-kabinett
         text:
@@ -304,8 +327,8 @@ blocks:
           en: In the cabinet of 30 January 1933 the Nazi Party held the majority of the ministers.
         answer: false
         explanation:
-          de: Nur drei Mitglieder waren Nationalsozialisten, darunter Hitler selbst. Genau darauf baute die Rechnung der Konservativen.
-          en: Only three members were Nazis, Hitler himself among them. The conservatives' calculation rested on exactly that.
+          de: Nur drei Mitglieder waren Nationalsozialisten, darunter Hitler selbst. Deshalb glaubten die Konservativen, sie könnten ihn kontrollieren.
+          en: Only three members were Nazis, Hitler himself among them. That is why the conservatives believed they could control him.
       - type: matching
         id: kabinett-personen
         text:
@@ -313,7 +336,11 @@ blocks:
           en: Match the people to their role in January 1933.
         pairs:
           - left: { de: "Paul von Hindenburg", en: "Paul von Hindenburg" }
-            right: { de: "Reichspräsident, ernannte den Kanzler", en: "Reich President who appointed the chancellor" }
+            right:
+              {
+                de: "Reichspräsident, ernannte den Reichskanzler",
+                en: "Reich President who appointed the Reich chancellor",
+              }
           - left: { de: "Franz von Papen", en: "Franz von Papen" }
             right: { de: "Vizekanzler, wollte Hitler „einrahmen“", en: 'Vice-chancellor who wanted to "box Hitler in"' }
           - left: { de: "Alfred Hugenberg", en: "Alfred Hugenberg" }
@@ -327,5 +354,5 @@ blocks:
         distractors:
           - { de: "Vorsitzender des Zentrums, Kabinettsmitglied", en: "Leader of the Centre Party and cabinet member" }
         explanation:
-          de: Im Kabinett standen Konservative und Nationalsozialisten nebeneinander. Mit dem Innenministerium bekam die NSDAP die Polizeigewalt, wenn auch zunächst nur im Reich.
-          en: Conservatives and Nazis stood side by side in the cabinet. With the interior ministry the Nazi Party gained control of the police, at first only at national level.
+          de: Im Kabinett saßen Konservative und Nationalsozialisten nebeneinander. Mit dem Innenministerium bekam die NSDAP Einfluss auf die Polizei, zunächst aber nur für das Reich.
+          en: Conservatives and Nazis sat side by side in the cabinet. With the interior ministry the Nazi Party gained influence over the police, but at first only at national level.

@@ -3,15 +3,15 @@ title:
   de: Terror gegen politische Gegner
   en: Terror against political opponents
 description:
-  de: Wie der NS-Staat politische Gegner mit SA, Gestapo und Konzentrationslagern verfolgte, am Beispiel von Wilhelm Leuschner.
-  en: How the Nazi state persecuted political opponents with the SA, the Gestapo and concentration camps, using Wilhelm Leuschner as an example.
+  de: Wie der NS-Staat seine politischen Gegner mit SA, Gestapo und Konzentrationslagern verfolgte. Als Beispiel dient das Leben von Wilhelm Leuschner.
+  en: How the Nazi state persecuted its political opponents with the SA, the Gestapo and concentration camps. The life of Wilhelm Leuschner serves as an example.
 competencies: [terror-und-verfolgung]
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Wer sich widersetzte
-      en: Those who resisted
+      de: Wie der NS-Staat Gegner verfolgte
+      en: How the Nazi state persecuted opponents
     blocks:
       - type: text
         text:
@@ -20,13 +20,21 @@ blocks:
 
             Dieses Kapitel handelt von Gewalt und Mord an Menschen. Die Seiten beschreiben sie sachlich und zeigen keine Bilder von Toten oder Misshandelten.
 
-            Auf dieser Seite kannst du erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte. Du kennst schon die Verordnung vom 28. Februar 1933, die Grundrechte außer Kraft setzte.
+            Auf dieser Seite lernst du zu erklären, wie der NS-Staat seine Gegner verfolgte. NS ist die Abkürzung für „nationalsozialistisch“. Dafür nutzte er Terror, eine Geheimpolizei und Konzentrationslager. Terror heißt: Gewalt, die den Menschen Angst machen soll.
+
+            Du kennst schon die Verordnung vom 28. Februar 1933. Sie setzte Grundrechte außer Kraft. Deshalb konnte sich kaum jemand vor Gericht gegen eine Verhaftung wehren.
+
+            Wann geschah das, worum es in diesem Kapitel geht? Das zeigt der Zeitstrahl.
           en: |
             **Key question of the chapter: What did people in the Nazi state know, and what could they do?**
 
             This chapter is about violence and murder against people. The pages describe it soberly and show no pictures of the dead or the abused.
 
-            On this page you can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps. You already know the decree of 28 February 1933 that suspended basic rights.
+            On this page you learn to explain how the Nazi state persecuted its opponents. It used terror, a secret police and concentration camps. Terror means violence that is meant to frighten people.
+
+            You already know the decree of 28 February 1933. It suspended basic rights. So hardly anyone could defend themselves in court against an arrest.
+
+            When did the events of this chapter happen? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -35,8 +43,8 @@ blocks:
             von: 1933
             bis: 1945
             name:
-              de: "Terror und Alltag"
-              en: "Terror and daily life"
+              de: "Terror, Alltag, Widerstand"
+              en: "Terror, daily life, resistance"
           frueher:
             - name:
                 de: "Machtübernahme"
@@ -86,6 +94,9 @@ blocks:
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             massstab:
               de: "Maßstab: große Zeitleiste"
               en: "Scale: big timeline"
@@ -93,47 +104,47 @@ blocks:
               de: Ein Kästchen ist ein Jahrzehnt.
               en: One box is a decade.
             satz:
-              de: "Zeitstrahl: Terror, Alltag und Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
-              en: "Timeline: terror, daily life and resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
+              de: "Zeitstrahl: Terror, Alltag, Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
+              en: "Timeline: terror, daily life, resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
         nojs:
-          de: "Zeitstrahl: Terror, Alltag und Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
-          en: "Timeline: terror, daily life and resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
+          de: "Zeitstrahl: Terror, Alltag, Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944."
+          en: "Timeline: terror, daily life, resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944."
   - type: section
     id: terror
     title:
-      de: Terror als Mittel der Herrschaft
-      en: Terror as a means of rule
+      de: Herrschen durch Angst
+      en: Ruling through fear
     blocks:
       - type: text
         text:
           de: |
-            **Wer?** Die **SA** („Sturmabteilung“) der NSDAP verprügelte und verschleppte 1933 Gegner auf der Straße. Die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) übernahmen die dauerhafte Verfolgung.
+            **Wer übte Gewalt aus?** 1933 verprügelte und verschleppte die **SA** („Sturmabteilung“, die Kampftruppe der NSDAP) Gegner auf der Straße. Viele SA-Männer hatten schon vor 1933 auf der Straße gegen politische Gegner gekämpft. Jetzt war ihre Partei an der Macht, und der Staat ließ ihre Gewalt zu. Später übernahmen vor allem die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) die dauerhafte Verfolgung.
 
-            **Wie?** Die Polizei verhaftete Menschen in „Schutzhaft“. Das war Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es ein **Konzentrationslager** in Dachau bei München. Dort kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter hin. Bis Ende 1933 waren es nach Schätzungen der Forschung bis zu etwa 100 000 Menschen, je nach Zählung weniger.
+            **Wie wurden Gegner eingesperrt?** Die Polizei nahm Menschen in „Schutzhaft“. So nannten die Nationalsozialisten eine Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es in Dachau bei München ein **Konzentrationslager**. Dorthin kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter. Die Forschung schätzt: Bis Ende 1933 wurden bis zu etwa 100 000 Menschen eingesperrt. Genau weiß man die Zahl nicht.
 
-            **Wozu?** Die Gewalt sollte Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher.
+            **Wozu diente die Gewalt?** Die Nationalsozialisten wollten ihre Macht sichern. Deshalb sollte die Gewalt Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher, weil er Angst um sich und seine Familie hatte.
 
-            **Ein Lebenslauf: Wilhelm Leuschner.** Er wurde 1890 geboren, war Holzbildhauer, Gewerkschafter und Innenminister in Hessen. 1933 verhaftete man ihn. Er war in den Lagern Börgermoor und Lichtenburg. 1934 kam er frei. Danach half er, den Widerstand aufzubauen. Nach dem Attentat vom 20. Juli 1944 wurde er verhaftet und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
+            **Ein Lebenslauf: Wilhelm Leuschner.** Leuschner wurde 1890 geboren. Er war Holzbildhauer, Gewerkschafter und Innenminister in Hessen. Als Sozialdemokrat und Gewerkschafter lehnte er die Diktatur ab. 1933 wurde er verhaftet und kam in die Lager Börgermoor und Lichtenburg. 1934 kam er frei. Trotz der Haft half er danach, den Widerstand aufzubauen. Er gehörte zu dem Widerstandskreis, aus dem der Anschlag vom 20. Juli 1944 kam. An diesem Tag versuchten Verschwörer, Hitler zu töten. Danach wurde Leuschner verhaftet und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
           en: |
-            **Who?** The **SA** ("Sturmabteilung", storm detachment) of the Nazi Party beat up and abducted opponents on the street in 1933. The **SS** ("Schutzstaffel") and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
+            **Who used violence?** In 1933 the **SA** ("Sturmabteilung", storm detachment, the fighting force of the Nazi Party) beat up and abducted opponents on the street. Many SA men had already fought political opponents on the street before 1933. Now their party was in power, and the state allowed their violence. Later, mainly the **SS** ("Schutzstaffel", protection squad) and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
 
-            **How?** The police arrested people in "protective custody". That meant imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. At first communists, social democrats and trade unionists were sent there. By the end of 1933, according to estimates by historians, up to about 100,000 people had been taken into custody, fewer depending on the count.
+            **How were opponents locked up?** The police took people into "protective custody". This was what the Nazis called imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. The first to be sent there were communists, social democrats and trade unionists. Historians estimate that up to about 100,000 people had been locked up by the end of 1933. The exact number is not known.
 
-            **Why?** The violence was meant to eliminate opponents and to intimidate everyone else. Those who saw what happened to opponents were more likely to keep quiet.
+            **What was the violence for?** The Nazis wanted to secure their power. So the violence was meant to eliminate opponents and to intimidate everyone else. People who saw what happened to opponents were more likely to keep quiet, because they feared for themselves and their families.
 
-            **A life story: Wilhelm Leuschner.** He was born in 1890, was a wood carver, a trade unionist and interior minister in Hesse. In 1933 he was arrested. He was held in the camps Börgermoor and Lichtenburg. In 1934 he was released. Afterwards he helped build up the resistance. After the assassination attempt of 20 July 1944 he was arrested and executed on 29 September 1944 in Berlin-Plötzensee.
+            **A life story: Wilhelm Leuschner.** Leuschner was born in 1890. He was a wood carver, a trade unionist and interior minister in Hesse. As a social democrat and trade unionist he rejected the dictatorship. In 1933 he was arrested and held in the camps Börgermoor and Lichtenburg. In 1934 he was released. In spite of the imprisonment he then helped to build up the resistance. He belonged to the resistance circle behind the attack of 20 July 1944. On that day conspirators tried to kill Hitler. Afterwards Leuschner was arrested and executed on 29 September 1944 in Berlin-Plötzensee.
       - type: definition
         term: { de: "Konzentrationslager", en: "Concentration camp" }
         explanation:
-          de: Ein Lager, in das der NS-Staat Menschen ohne Gerichtsurteil sperrte. In der Anfangszeit waren es vor allem politische Gegner. Später wurden daraus auch Orte des Massenmords.
-          en: A camp into which the Nazi state locked people without a court verdict. In the early period they were mainly political opponents. Later they also became places of mass murder.
+          de: Ein Lager, in das der NS-Staat Menschen ohne Gerichtsurteil sperrte. Am Anfang waren dort vor allem politische Gegner eingesperrt. Später wurden Konzentrationslager auch zu Orten des Massenmords.
+          en: A camp where the Nazi state locked people up without a court verdict. At first the prisoners were mainly political opponents. Later concentration camps also became places of mass murder.
       - type: note
-        title: { de: "Wie du das einordnest", en: "How to classify this" }
+        title: { de: "Woher der Lebenslauf stammt", en: "Where the life story comes from" }
         blocks:
           - type: text
             text:
-              de: "Darstellung (2026): Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher Widerstand (Berlin) und die Bundeszentrale für politische Bildung. Er ist eine Nacherzählung, kein Zitat von Leuschner selbst. Wo du mehr sehen kannst: die Gedenkstätte Deutscher Widerstand in Berlin und die KZ-Gedenkstätte Dachau in Bayern."
-              en: "Account (2026): The life story rests on the German Resistance Memorial Centre (Berlin) and the Federal Agency for Civic Education. It is a retelling, not a quotation of Leuschner himself. Where you can see more: the German Resistance Memorial Centre in Berlin and the Dachau concentration camp memorial in Bavaria."
+              de: "Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher Widerstand (Berlin) und die Bundeszentrale für politische Bildung. Er erzählt Leuschners Leben nach, es spricht also nicht Leuschner selbst. Mehr sehen kannst du in der Gedenkstätte Deutscher Widerstand in Berlin und in der KZ-Gedenkstätte Dachau in Bayern."
+              en: "The life story rests on the German Resistance Memorial Centre (Berlin) and the Federal Agency for Civic Education. It retells Leuschner's life, so it is not Leuschner speaking. You can see more at the German Resistance Memorial Centre in Berlin and at the Dachau concentration camp memorial in Bavaria."
   - type: section
     id: uebung
     title:
@@ -162,26 +173,26 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Sie erlaubte, die persönliche Freiheit auch ohne die sonst nötigen gesetzlichen Grenzen einzuschränken.
-              en: It allowed personal liberty to be restricted even without the legal limits otherwise required.
+              de: Sie erlaubte, die persönliche Freiheit stärker einzuschränken, als die Gesetze es sonst zuließen.
+              en: It allowed personal liberty to be restricted further than the law otherwise permitted.
             correct: true
             info:
-              de: Damit konnte die Polizei Menschen festnehmen, ohne dass ein Gericht entschied.
-              en: With that the police could arrest people without a court deciding.
+              de: Deshalb konnte die Polizei Menschen einsperren, ohne dass ein Gericht darüber entschied.
+              en: So the police could lock people up without a court deciding on it.
           - text:
-              de: Sie verlangte, dass jede Verhaftung ein Richter vorher genehmigen musste.
+              de: Sie verlangte, dass ein Richter jede Verhaftung vorher genehmigen musste.
               en: It required that a judge approve every arrest beforehand.
             correct: false
             info:
-              de: Das stand nicht darin. Gerade diese Schranke fiel weg.
+              de: Das stand nicht darin. Gerade dieser Schutz fiel weg.
               en: That was not in it. This very safeguard fell away.
           - text:
               de: Sie erlaubte nur Haft für Menschen, die vorher verurteilt worden waren.
               en: It allowed imprisonment only for people who had been convicted beforehand.
             correct: false
             info:
-              de: Die Haft traf vor allem Menschen, die nie verurteilt waren.
-              en: The imprisonment hit above all people who had never been convicted.
+              de: Die „Schutzhaft“ traf gerade Menschen, die kein Gericht verurteilt hatte.
+              en: “Protective custody” hit precisely people whom no court had convicted.
           - text:
               de: Sie beschränkte die Rechte der Polizei und stärkte die Gerichte.
               en: It limited the rights of the police and strengthened the courts.
@@ -190,27 +201,31 @@ blocks:
               de: Das Gegenteil war der Fall.
               en: The opposite was the case.
         explanation:
-          de: Die Verordnung nahm den Menschen den rechtlichen Schutz. Dafür stand das Wort „Schutzhaft“.
-          en: The decree took away people's legal protection. That is what the word “protective custody” stood for.
+          de: Die Verordnung nahm den Menschen den Schutz durch das Recht. Deshalb schützte die „Schutzhaft“ die Verhafteten nicht, sondern lieferte sie der Polizei aus.
+          en: The decree took away people's protection by law. So “protective custody” did not protect those arrested but put them at the mercy of the police.
       - type: matching
         id: akteure
         text:
-          de: Ordne jede Stelle ihrer Rolle im Terror zu.
-          en: Match each body to its role in the terror.
+          de: Welche Aufgabe hatten SA, Gestapo und Konzentrationslager beim Terror? Ordne zu.
+          en: What role did the SA, the Gestapo and the concentration camps play in the terror? Match them.
         pairs:
           - left: { de: "SA", en: "SA" }
-            right: { de: "Gewalt auf der Straße im Jahr 1933.", en: "Violence on the street in 1933." }
+            right:
+              {
+                de: "Schläger, die 1933 auf der Straße angriffen.",
+                en: "Thugs who attacked people on the street in 1933.",
+              }
           - left: { de: "Gestapo", en: "Gestapo" }
             right:
               {
-                de: "Geheime Staatspolizei, überwachte und verhaftete Gegner.",
-                en: "Secret state police that watched and arrested opponents.",
+                de: "Geheimpolizei, die Gegner überwachte und verhaftete.",
+                en: "Secret police that watched and arrested opponents.",
               }
           - left: { de: "Konzentrationslager", en: "Concentration camp" }
             right:
               {
-                de: "Haft ohne Gericht für politische Gegner.",
-                en: "Imprisonment without a court for political opponents.",
+                de: "Orte, an denen Gegner ohne Urteil eingesperrt waren.",
+                en: "Places where opponents were locked up without a verdict.",
               }
         distractors:
           - {
@@ -218,13 +233,13 @@ blocks:
               en: "A court that checked every arrest beforehand.",
             }
         explanation:
-          de: Die Stellen arbeiteten zusammen. Die Polizei verhaftete, die Lager hielten fest, die SA und SS übten Gewalt aus.
-          en: The bodies worked together. The police arrested, the camps held, the SA and SS used violence.
+          de: Alle wirkten zusammen. Die Gestapo verhaftete, in den Lagern hielt man die Menschen fest, und SA und SS übten Gewalt aus.
+          en: They all worked together. The Gestapo made arrests, the camps held people, and the SA and SS used violence.
       - type: multiple-choice
         id: ziele
         text:
-          de: Wozu diente der Terror gegen politische Gegner? Wähle alle zutreffenden Ziele.
-          en: What was the terror against political opponents for? Choose all matching aims.
+          de: Welche Ziele verfolgten die Nationalsozialisten mit dem Terror gegen politische Gegner? Wähle alle richtigen aus.
+          en: What did the Nazis want to achieve with the terror against political opponents? Choose all correct aims.
         options:
           - text:
               de: Gegner auszuschalten, bevor sie sich organisieren konnten.
@@ -238,29 +253,29 @@ blocks:
               en: To intimidate everyone else so that they kept quiet.
             correct: true
             info:
-              de: Die Angst vor Haft wirkte auch auf Menschen, die gar nicht verhaftet wurden.
-              en: The fear of arrest also worked on people who were never arrested.
+              de: Auch wer nicht verhaftet wurde, hatte Angst vor der Haft und schwieg deshalb eher.
+              en: Even people who were not arrested feared prison and so were more likely to keep quiet.
           - text:
-              de: Die Bevölkerung vor einer Gefahr durch Kriminelle zu schützen.
+              de: Die Bevölkerung vor der Gefahr durch Verbrecher zu schützen.
               en: To protect the population from a danger from criminals.
             correct: false
             info:
-              de: „Schutz“ war nur das Wort. Verfolgt wurden Menschen wegen ihrer politischen Überzeugung.
-              en: “Protection” was only the word. People were persecuted for their political convictions.
+              de: Vom Schutz sprach nur das Wort „Schutzhaft“. Verfolgt wurden diese Menschen wegen ihrer politischen Überzeugung.
+              en: Only the words “protective custody” spoke of protection. These people were persecuted for their political beliefs.
           - text:
               de: Nach einem Gerichtsurteil Strafen zu vollziehen.
               en: To carry out sentences after a court verdict.
             correct: false
             info:
-              de: Die Haft erfolgte gerade ohne Urteil.
-              en: The imprisonment took place precisely without a verdict.
+              de: Die „Schutzhaft“ kam gerade ohne Urteil aus.
+              en: “Protective custody” worked precisely without a verdict.
         explanation:
-          de: "Terror wirkt doppelt: auf die Betroffenen und auf alle, die zusehen."
-          en: "Terror works twice: on those affected and on everyone who watches."
+          de: "Terror wirkt doppelt: Er trifft die Verfolgten, und er macht allen Angst, die zusehen."
+          en: "Terror works twice: it hits the persecuted, and it frightens everyone who watches."
       - type: ordering
         id: leuschner-weg
         text:
-          de: Ordne die Stationen im Leben von Wilhelm Leuschner.
+          de: Bringe die Stationen im Leben von Wilhelm Leuschner in die richtige Reihenfolge.
           en: Put the stations in the life of Wilhelm Leuschner in order.
         items:
           - {
@@ -277,5 +292,5 @@ blocks:
               en: "He is arrested after the failed assassination attempt on Hitler and executed",
             }
         explanation:
-          de: "Zuerst die politische Verantwortung vor 1933, dann die Haft 1933 und 1934, danach der Widerstand bis 1944 und die Hinrichtung am 29. September 1944."
-          en: "First the political responsibility before 1933, then the imprisonment in 1933 and 1934, afterwards the resistance until 1944 and the execution on 29 September 1944."
+          de: "Vor 1933 trug Leuschner politische Verantwortung. 1933 kam er in Haft. Nach der Freilassung 1934 half er trotzdem beim Widerstand. Am 29. September 1944 wurde er hingerichtet."
+          en: "Before 1933 Leuschner held political office. In 1933 he was imprisoned. After his release in 1934 he nevertheless helped the resistance. He was executed on 29 September 1944."

@@ -3,8 +3,8 @@ title:
   de: Merkmale einer totalitären Diktatur
   en: Features of a totalitarian dictatorship
 description:
-  de: Woran man eine totalitäre Diktatur erkennt, gezeigt am NS-Staat und im Vergleich mit der Demokratie.
-  en: How to recognise a totalitarian dictatorship, shown with the Nazi state and compared with democracy.
+  de: Woran man eine totalitäre Diktatur erkennt. Als Beispiel dient der NS-Staat, im Vergleich mit der Demokratie.
+  en: How to recognise a totalitarian dictatorship. The Nazi state serves as the example, compared with democracy.
 competencies: [totalitaere-diktatur]
 blocks:
   - type: section
@@ -16,13 +16,17 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite kannst du die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen. Du kennst schon Terror, Propaganda und die Treppe in die Diktatur. Jetzt fasst du sie zusammen.
+            Auf dieser Seite lernst du, die Merkmale einer **totalitären Diktatur** zu nennen und am NS-Staat zu zeigen. NS ist die Abkürzung für „nationalsozialistisch“. Du kennst schon den Terror, die Propaganda und die Treppe in die Diktatur. Jetzt setzt du sie zu einem Bild zusammen.
 
-            Eine Diktatur ist **totalitär**, wenn der Staat nicht nur regiert, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit, Denken.
+            In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
+
+            Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt die Tabelle.
           en: |
-            On this page you can name the features of a **totalitarian dictatorship** and show them in the Nazi state. You already know terror, propaganda and the staircase into dictatorship. Now you put them together.
+            On this page you learn to name the features of a **totalitarian dictatorship** and to show them in the Nazi state. You already know the terror, the propaganda and the staircase into dictatorship. Now you put them together into one picture.
 
-            A dictatorship is **totalitarian** when the state does not only govern but wants to shape and control people's whole lives: politics, work, school, leisure, thinking.
+            In a dictatorship a person or group rules whom nobody can vote out. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
+
+            What was different in the Weimar democracy from the Nazi state? The table shows it.
       - type: table
         caption:
           de: Demokratie von Weimar und NS-Staat im Vergleich
@@ -38,27 +42,33 @@ blocks:
             - { de: "Nur eine Partei, Wahlen ohne Auswahl.", en: "Only one party, elections without choice." }
           - - { de: "Grundrechte", en: "Basic rights" }
             - { de: "Meinungs- und Pressefreiheit galten.", en: "Freedom of opinion and of the press applied." }
-            - { de: "Außer Kraft gesetzt, Haft ohne Gericht.", en: "Suspended, imprisonment without a court." }
+            - {
+                de: "Außer Kraft gesetzt. Haft ohne Gericht war möglich.",
+                en: "Suspended. Imprisonment without a court was possible.",
+              }
           - - { de: "Macht", en: "Power" }
             - {
-                de: "Geteilt zwischen Präsident, Regierung und Reichstag.",
-                en: "Shared between president, government and Reichstag.",
+                de: "Geteilt zwischen Reichspräsident, Regierung und Reichstag.",
+                en: "Shared between Reich President, government and Reichstag.",
               }
-            - { de: "Beim „Führer“, ohne Kontrolle.", en: "With the “Führer”, without control." }
+            - {
+                de: "Beim „Führer“ Hitler, den niemand kontrollierte.",
+                en: "With the “Führer” Hitler, whom nobody controlled.",
+              }
           - - { de: "Medien", en: "Media" }
             - { de: "Viele Zeitungen mit verschiedenen Meinungen.", en: "Many newspapers with different opinions." }
             - { de: "Gelenkt vom Propagandaministerium.", en: "Steered by the propaganda ministry." }
           - - { de: "Jugend", en: "Youth" }
             - { de: "Viele freie Verbände.", en: "Many free associations." }
             - {
-                de: "Staatsjugend, in die Kinder hineingezogen wurden.",
-                en: "State youth organisation that children were drawn into.",
+                de: "Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.",
+                en: "The Hitler Youth (HJ), into which the state pushed children.",
               }
       - type: definition
         term: { de: "Totalitäre Diktatur", en: "Totalitarian dictatorship" }
         explanation:
-          de: Eine Herrschaft ohne Kontrolle und ohne freie Wahlen, die mit Ideologie, Propaganda und Terror das ganze Leben der Menschen lenken will.
-          en: Rule without control and without free elections that wants to steer people's whole lives with ideology, propaganda and terror.
+          de: Eine Herrschaft ohne Kontrolle und ohne freie Wahlen. Sie will das ganze Leben der Menschen lenken. Dafür nutzt sie eine Ideologie, Propaganda und Terror.
+          en: Rule without control and without free elections. It wants to steer people's whole lives. To do this it uses an ideology, propaganda and terror.
   - type: section
     id: merkmale
     title:
@@ -68,25 +78,25 @@ blocks:
       - type: text
         text:
           de: |
-            Fünf Merkmale zeigen sich im NS-Staat:
+            Warum wollte der NS-Staat alles lenken? Die Nationalsozialisten wollten die Menschen nach ihren Vorstellungen formen und ihre eigene Macht sichern. Deshalb zeigen sich im NS-Staat fünf Merkmale:
 
-            1. **Eine Ideologie mit Anspruch auf alles:** Die „Volksgemeinschaft“ sollte jeden betreffen.
-            2. **Eine Partei und ein „Führer“:** Ohne Wahl, ohne Opposition.
-            3. **Kontrolle der Medien:** Presse, Rundfunk und Kino lenkte der Staat.
-            4. **Terror gegen Gegner:** Gestapo, SS und Lager.
-            5. **Erfassung aller:** Jugendliche kamen in die Hitler-Jugend (HJ) und in den Bund Deutscher Mädel (BDM). Erwachsene gehörten Berufsverbänden und der Arbeitsfront an.
+            1. **Eine Ideologie mit Anspruch auf alles:** Jeder sollte sich in die „Volksgemeinschaft“ einfügen. So nannten die Nationalsozialisten ihre Wunschgesellschaft, aus der sie viele Menschen ausschlossen.
+            2. **Eine Partei und ein „Führer“:** So ließ sich Hitler nennen. Es gab keine echte Wahl und keine Opposition.
+            3. **Kontrolle der Medien:** Der Staat lenkte Presse, Rundfunk und Kino.
+            4. **Terror gegen Gegner:** Gestapo, SS und Konzentrationslager verfolgten sie.
+            5. **Erfassung aller:** Der Staat wollte niemanden sich selbst überlassen. Deshalb sollten Jugendliche in die Hitler-Jugend (HJ) und in den Bund Deutscher Mädel (BDM) eintreten. Erwachsene gehörten Berufsverbänden und der Arbeitsfront an, dem NS-Verband anstelle der Gewerkschaften.
 
-            Nicht jedes Leben war lückenlos gelenkt. Im Alltag blieben Lücken, in denen Menschen sich entscheiden konnten. Davon handelt die nächste Seite.
+            Trotzdem lenkte der Staat nicht jedes Leben lückenlos. Im Alltag blieben Lücken, in denen Menschen sich entscheiden konnten. Davon handelt die nächste Seite.
           en: |
-            Five features show in the Nazi state:
+            Why did the Nazi state want to steer everything? The Nazis wanted to shape people according to their ideas and to secure their own power. So the Nazi state shows five features:
 
-            1. **An ideology that claims everything:** The "people's community" was to affect everyone.
-            2. **One party and one "Führer":** Without election, without opposition.
+            1. **An ideology that claims everything:** Everyone was to fit into the "people's community". This was what the Nazis called the society they wished for, from which they excluded many people.
+            2. **One party and one "Führer":** This was what Hitler had people call him. There was no real election and no opposition.
             3. **Control of the media:** The state steered press, radio and cinema.
-            4. **Terror against opponents:** Gestapo, SS and camps.
-            5. **Capturing everyone:** Young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). Adults belonged to professional associations and the Labour Front.
+            4. **Terror against opponents:** The Gestapo, the SS and concentration camps persecuted them.
+            5. **Capturing everyone:** The state did not want to leave anyone to themselves. So young people were to join the Hitler Youth (HJ) and the League of German Girls (BDM). Adults belonged to professional associations and to the Labour Front, the Nazi organisation that replaced the trade unions.
 
-            Not every life was steered without gaps. In daily life gaps remained in which people could decide. The next page is about that.
+            Nevertheless the state did not steer every life without gaps. In daily life gaps remained in which people could make decisions. The next page is about that.
   - type: section
     id: uebung
     title:
@@ -111,16 +121,16 @@ blocks:
           - left: { de: "Erfassung aller", en: "Capturing everyone" }
             right:
               {
-                de: "Kinder werden Mitglied in einer Staatsjugend.",
-                en: "Children become members of a state youth organisation.",
+                de: "Kinder werden Mitglied der Hitler-Jugend (HJ).",
+                en: "Children become members of the Hitler Youth (HJ).",
               }
           - left: { de: "Eine Partei", en: "One party" }
             right: { de: "Ein Gesetz verbietet jede andere Partei.", en: "A law bans every other party." }
         distractors:
           - { de: "Mehrere Parteien streiten im Parlament.", en: "Several parties argue in parliament." }
         explanation:
-          de: Jedes Beispiel zeigt, wie eine Kontrolle der Demokratie durch Lenkung ersetzt wurde.
-          en: Each example shows how a check of democracy was replaced by steering.
+          de: In jedem Beispiel lenkt der Staat, was in einer Demokratie frei ist.
+          en: In each example the state steers something that is free in a democracy.
       - type: multiple-choice
         id: unterschiede
         text:
@@ -132,18 +142,18 @@ blocks:
               en: In the Nazi state there were no free elections any more, in Weimar there were.
             correct: true
             info:
-              de: Die Wahlen nach 1933 hatten keine Auswahl.
-              en: Elections after 1933 had no choice.
+              de: Bei den Wahlen nach 1933 konnte man nicht zwischen Parteien wählen.
+              en: In elections after 1933 you could not choose between parties.
           - text:
-              de: Im NS-Staat konnten Menschen ohne Gericht verhaftet werden, in Weimar sollte das nicht sein.
-              en: In the Nazi state people could be arrested without a court, in Weimar that was not meant to be.
+              de: Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein.
+              en: In the Nazi state people could be locked up without a court, in Weimar that was not meant to be.
             correct: true
             info:
-              de: Die Grundrechte wurden außer Kraft gesetzt.
-              en: The basic rights were suspended.
+              de: Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
+              en: The Nazi state had suspended the basic rights meant to protect people from this.
           - text:
-              de: Im NS-Staat gab es keine Medien mehr.
-              en: In the Nazi state there were no media any more.
+              de: Im NS-Staat gab es keine Zeitungen, kein Radio und kein Kino mehr.
+              en: In the Nazi state there were no newspapers, radio or cinema any more.
             correct: false
             info:
               de: Es gab Zeitungen, Radio und Kino, aber der Staat lenkte sie.
@@ -153,54 +163,54 @@ blocks:
               en: In the Nazi state power was divided among more bodies than in Weimar.
             correct: false
             info:
-              de: Sie lag beim „Führer“, ohne Kontrolle.
-              en: It lay with the “Führer”, without control.
+              de: Die Macht lag beim „Führer“ Hitler, und niemand kontrollierte ihn.
+              en: Power lay with the “Führer” Hitler, and nobody controlled him.
         explanation:
-          de: Der Unterschied liegt nicht darin, ob es Medien oder Regeln gab, sondern darin, ob Macht kontrolliert wurde.
-          en: The difference is not whether there were media or rules, but whether power was controlled.
+          de: Medien und Regeln gab es in beiden Staaten. Der Unterschied liegt darin, ob jemand die Macht kontrollieren durfte.
+          en: Both states had media and rules. The difference is whether anyone was allowed to check power.
       - type: single-choice
         id: totalitaer-pruefen
         text:
-          de: Ein Land hat nur eine Partei, lenkt alle Medien, verhaftet Gegner ohne Gericht und zieht Kinder in eine Staatsjugend. Wie ordnest du es ein?
-          en: A country has only one party, steers all media, arrests opponents without a court and draws children into a state youth organisation. How do you classify it?
+          de: Ein Land hat nur eine Partei, lenkt alle Medien, verhaftet Gegner ohne Gericht und drängt Kinder in eine Jugendorganisation des Staates. Wie ordnest du es ein?
+          en: A country has only one party, steers all media, arrests opponents without a court and pushes children into a youth organisation run by the state. How do you classify it?
         options:
           - text:
-              de: Es hat die Merkmale einer totalitären Diktatur.
-              en: It has the features of a totalitarian dictatorship.
+              de: Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will.
+              en: It is a totalitarian dictatorship, because the state wants to steer people's lives.
             correct: true
             info:
-              de: Diese vier Merkmale gehören dazu.
-              en: These four features belong to it.
+              de: Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
+              en: One party, steered media, terror and capturing the young are among the features.
           - text:
-              de: Es ist eine Demokratie, in der die Regierung in einer Krise hart durchgreift.
-              en: It is a democracy in which the government acts hard in a crisis.
+              de: Es ist eine Demokratie in Not, weil die Regierung Ordnung schaffen will.
+              en: It is a democracy in trouble, because the government wants to restore order.
             correct: false
             info:
-              de: Demokratien haben freie Wahlen, Opposition und Gerichte, die Macht kontrollieren.
-              en: Democracies have free elections, opposition and courts that check power.
+              de: Demokratien haben freie Wahlen, eine Opposition und Gerichte, die die Macht kontrollieren.
+              en: Democracies have free elections, an opposition and courts that check power.
           - text:
-              de: Es ist eine Demokratie in einer Krise.
-              en: It is a democracy in a crisis.
+              de: Es ist eine Diktatur, aber keine totalitäre, weil es nur um Politik geht.
+              en: It is a dictatorship, but not a totalitarian one, because it is only about politics.
             correct: false
             info:
-              de: Eine Krise erklärt die Merkmale nicht. Ohne Wahlen und Gerichte endet die Demokratie.
-              en: A crisis does not explain the features. Without elections and courts democracy ends.
+              de: Der Staat lenkt auch die Medien und die Jugend, also mehr als nur die Politik.
+              en: The state also steers the media and young people, so more than just politics.
           - text:
-              de: Es ist ein Rechtsstaat, in dem Gerichte die Haft später prüfen.
-              en: It is a state under the rule of law in which courts later review the detention.
+              de: Es ist ein Rechtsstaat, weil die Regierung eigene Gesetze anwenden kann.
+              en: It is a state under the rule of law, because the government can apply its own laws.
             correct: false
             info:
-              de: Im Rechtsstaat prüft ein Gericht eine Haft. Hier gibt es kein Gericht.
-              en: In a state under the rule of law a court reviews detention. Here there is no court.
+              de: Im Rechtsstaat ist auch der Staat an das Recht gebunden, und Gerichte prüfen die Haft.
+              en: Under the rule of law the state is bound by law too, and courts review detention.
         explanation:
-          de: "Entscheidend ist das Zusammenspiel: Erst alle Merkmale zusammen machen die Herrschaft totalitär."
-          en: "What matters is the interplay: only all the features together make the rule totalitarian."
+          de: "Entscheidend ist das Zusammenspiel: Die Merkmale zusammen zeigen, dass der Staat das ganze Leben lenken will."
+          en: "What matters is the interplay: the features together show that the state wants to steer people's whole lives."
       - type: true-false
         id: luecken
         text:
-          de: In einer totalitären Diktatur wie dem NS-Staat erreichte der Staat tatsächlich jeden Winkel des Lebens.
-          en: In a totalitarian dictatorship such as the Nazi state the state actually reached every corner of life.
+          de: Im NS-Staat bestimmte der Staat auch, ob jemand wegsah oder einem Verfolgten half.
+          en: In the Nazi state the state also decided whether someone looked away or helped a persecuted person.
         answer: false
         explanation:
-          de: Der Anspruch war total, die Wirklichkeit hatte Lücken. Menschen konnten mitmachen, wegsehen, helfen oder widerstehen. Darum geht es auf den nächsten Seiten.
-          en: The claim was total, reality had gaps. People could join in, look away, help or resist. That is what the next pages are about.
+          de: Der Staat wollte alles lenken, trotzdem blieben Lücken. Deshalb konnten Menschen mitmachen, wegsehen, helfen oder widerstehen. Darum geht es auf den nächsten Seiten.
+          en: The state wanted to steer everything, but gaps remained. So people could join in, look away, help or resist. The next pages are about that.

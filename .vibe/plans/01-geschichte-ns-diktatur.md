@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 0
-failedChecks: { plan-file: 1 }
+failedChecks: { checks-pass: 1, plan-file: 1 }
 ---
 
 # Plan: geschichte-ns-diktatur, first version

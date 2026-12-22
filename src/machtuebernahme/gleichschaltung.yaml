@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
   de: Gleichschaltung
-  en: Gleichschaltung
+  en: Gleichschaltung (bringing into line)
 description:
   de: Wie Länder, Parteien, Gewerkschaften und Vereine 1933 und 1934 unter die Kontrolle der Nationalsozialisten kamen.
   en: How states, parties, trade unions and clubs came under Nazi control in 1933 and 1934.
@@ -16,13 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Auf dieser Seite kannst du an Beispielen erklären, wie die Nationalsozialisten Länder, Parteien, Gewerkschaften und Vereine „gleichschalteten“. Das Wort kommt aus der Technik: Alles soll im selben Takt laufen. Die Nationalsozialisten benutzten es selbst. Gemeint ist, dass keine eigenständige Stelle mehr übrig bleiben sollte.
+            Auf dieser Seite lernst du, an Beispielen zu erklären, wie die Nationalsozialisten Länder, Parteien, Gewerkschaften und Vereine „gleichschalteten“. Das Wort benutzten sie selbst. Es kommt aus der Technik: Alles soll im selben Takt laufen. Gemeint war, dass nichts Eigenständiges übrig bleiben sollte, das ihnen widersprechen konnte.
 
-            Nach dem Ermächtigungsgesetz ging es schnell. Das Schaubild zeigt den Stand am Ende der Treppe.
+            Nach dem Ermächtigungsgesetz ging es schnell. Was blieb am Ende von der Verfassung übrig? Darauf antwortet das Schaubild.
           en: |
-            On this page you can explain with examples how the Nazis "coordinated" (gleichschalten) states, parties, trade unions and clubs. The word comes from engineering: everything should run in the same beat. The Nazis used it themselves. It means that no independent body should be left.
+            On this page you learn to explain with examples how the Nazis "brought into line" (gleichschalten) states, parties, trade unions and clubs. They used the word themselves. It comes from engineering: everything should run in the same beat. It meant that nothing independent should be left that could oppose them.
 
-            After the Enabling Act things moved fast. The diagram shows the state at the end of the staircase.
+            After the Enabling Act things moved fast. What was left of the constitution in the end? The diagram answers this question.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -61,36 +61,52 @@ blocks:
               de: "{satz} (Nicht mehr seit {datum}.)"
               en: "{satz} (No longer since {datum}.)"
         nojs:
-          de: "Schaubild der Weimarer Verfassung, jetzt vollständig durchgestrichen. Seit dem 24. März 1933 stürzt der Reichstag den Kanzler nicht mehr und hebt keine Notverordnungen mehr auf. Seit dem 14. Juli 1933 wählen die Wahlberechtigten keinen freien Reichstag mehr. Seit dem 2. August 1934 gibt es die Pfeile des Reichspräsidenten nicht mehr."
-          en: "Diagram of the Weimar constitution, now crossed out completely. Since 24 March 1933 the Reichstag no longer topples the chancellor or cancels emergency decrees. Since 14 July 1933 the voters no longer elect a free Reichstag. Since 2 August 1934 the arrows of the Reich President no longer exist."
+          de: "Schaubild der Weimarer Verfassung, jetzt vollständig durchgestrichen. Seit dem 24. März 1933 stürzt der Reichstag den Reichskanzler nicht mehr und hebt keine Notverordnungen mehr auf. Seit dem 14. Juli 1933 wählen die Wahlberechtigten keinen freien Reichstag mehr. Seit dem 2. August 1934 gibt es die Pfeile des Reichspräsidenten nicht mehr."
+          en: "Diagram of the Weimar constitution, now crossed out completely. Since 24 March 1933 the Reichstag no longer topples the Reich chancellor or cancels emergency decrees. Since 14 July 1933 the voters no longer elect a free Reichstag. Since 2 August 1934 the arrows of the Reich President no longer exist."
   - type: section
     id: beispiele
     title:
-      de: Vier Beispiele
-      en: Four examples
+      de: Beispiele
+      en: Examples
     blocks:
       - type: text
         text:
+          de: Wen brachten die Nationalsozialisten unter ihre Kontrolle, und wie? Darauf antworten die folgenden Beispiele.
+          en: Whom did the Nazis bring under their control, and how? The following examples answer this question.
+      - type: text
+        text:
           de: |
-            **Länder:** Am 31. März 1933 mussten die Landtage nach dem Ergebnis der Reichstagswahl neu besetzt werden. Ab April ersetzten Reichsstatthalter, vom Reich eingesetzte Aufseher, die Landesregierungen. Die Länder verloren ihre eigene Macht.
+            **Länder:** Die Länder hatten eigene Parlamente, die Landtage, und eigene Regierungen. Ein Gesetz vom 31. März 1933 besetzte die Landtage neu, und zwar nach dem Ergebnis der Reichstagswahl. So bekam die NSDAP auch dort mehr Sitze. Ab April setzte die Reichsregierung außerdem Reichsstatthalter ein. Diese Aufseher standen über den Landesregierungen. Deshalb verloren die Länder ihre eigene Macht.
 
-            **Gewerkschaften:** Am 1. Mai 1933 feierten die Nationalsozialisten den „Tag der nationalen Arbeit“. Am 2. Mai besetzten SA und SS die Gewerkschaftshäuser. Die Gewerkschaften wurden in die „Deutsche Arbeitsfront“ gezwungen, eine Einheitsorganisation unter Führung der NSDAP. Streiks wurden bald verboten.
+            **Gewerkschaften:** Sie vertraten die Arbeiter und konnten zu Streiks aufrufen. Die Nationalsozialisten wollten die Arbeiter aber auf ihre Seite ziehen. Deshalb feierten sie am 1. Mai 1933 den „Tag der nationalen Arbeit“. Schon am 2. Mai besetzten SA und SS die Gewerkschaftshäuser. Die Gewerkschaften wurden in die „Deutsche Arbeitsfront“ gezwungen, eine Einheitsorganisation unter Führung der NSDAP. Streiks wurden bald verboten.
 
-            **Parteien:** Die KPD wurde im Frühjahr unterdrückt, die SPD am 22. Juni verboten. Die anderen Parteien lösten sich im Juni und Juli auf. Am 14. Juli 1933 erklärte ein Gesetz die NSDAP zur einzigen Partei in Deutschland.
+            **Parteien:** Die NSDAP wollte keine Gegner mehr zulassen. Die KPD wurde im Frühjahr unterdrückt, die SPD am 22. Juni verboten. Unter diesem Druck lösten sich die anderen Parteien im Juni und Juli selbst auf. Am 14. Juli 1933 erklärte ein Gesetz die NSDAP zur einzigen Partei in Deutschland.
 
-            **Beamte und Verfolgte:** Am 1. April 1933 riefen die Nationalsozialisten zum Boykott jüdischer Geschäfte auf. Am 7. April erlaubte ein Gesetz, jüdische und politisch unliebsame Beamte zu entlassen. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+            **Ämter:** Auch in den Ämtern sollte niemand widersprechen. Deshalb erlaubte ein Gesetz am 7. April 1933, politisch unerwünschte Beamte zu entlassen. Es traf auch jüdische Beamte.
 
-            **Staatsoberhaupt:** Nach Hindenburgs Tod am 2. August 1934 vereinigte Hitler die Ämter von Präsident und Kanzler. Er nannte sich „Führer und Reichskanzler“. Die Soldaten wurden auf ihn persönlich vereidigt.
+            **Auch gegen Juden ging die Regierung vor.** Die Nationalsozialisten wollten Juden aus dem Leben des Landes verdrängen. Am 1. April 1933 riefen sie zum Boykott jüdischer Geschäfte auf, die Menschen sollten dort also nicht mehr kaufen. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+            **Staatsoberhaupt:** Nach Hindenburgs Tod am 2. August 1934 vereinigte Hitler die Ämter von Reichspräsident und Reichskanzler. So stand niemand mehr über ihm. Er nannte sich „Führer und Reichskanzler“. Die Soldaten mussten ihm persönlich Treue schwören.
+
+            **Mitmachen und sich fügen:** Viele Menschen machten mit, weil sie von den Nationalsozialisten überzeugt waren oder auf Arbeit und Ordnung hofften. Andere wollten ihre Stelle behalten oder hatten Angst vor Verhaftung und Gewalt. Manche Vereine passten sich sogar an, bevor es jemand befahl. Wer mitmachte, half damit, die Diktatur zu festigen.
+
+            Was plante die Partei gegen die Gewerkschaften? Das zeigt ein Rundschreiben, also ein Brief an viele Stellen. Darin kommen drei Wörter vor. „Freie Gewerkschaften“ hießen große Gewerkschaften, die der SPD nahestanden. „Funktionäre“ sind Menschen, die für eine Organisation arbeiten und sie leiten. „Schutzhaft“ nannten die Nationalsozialisten eine Haft ohne Gericht, die niemanden schützte.
           en: |
-            **States:** On 31 March 1933 the state parliaments had to be re-formed according to the Reichstag election result. From April, Reich governors, supervisors appointed by the Reich, replaced the state governments. The states lost their own power.
+            **States:** The states had their own parliaments and their own governments. A law of 31 March 1933 re-formed the state parliaments according to the Reichstag election result. So the Nazi Party got more seats there too. From April, the Reich government also appointed Reich governors. These supervisors stood above the state governments. That is why the states lost their own power.
 
-            **Trade unions:** On 1 May 1933 the Nazis celebrated the "Day of National Labour". On 2 May SA and SS men occupied the union buildings. The unions were forced into the "German Labour Front", one organisation led by the Nazi Party. Strikes were soon banned.
+            **Trade unions:** They spoke for the workers and could call strikes. But the Nazis wanted to draw the workers to their side. So they celebrated the "Day of National Labour" on 1 May 1933. The very next day SA and SS men occupied the union buildings. The unions were forced into the "German Labour Front", one organisation led by the Nazi Party. Strikes were soon banned.
 
-            **Parties:** The KPD was suppressed in the spring, the SPD was banned on 22 June. The other parties dissolved in June and July. On 14 July 1933 a law declared the Nazi Party the only party in Germany.
+            **Parties:** The Nazi Party did not want to allow any opponents. The KPD was suppressed in the spring, the SPD was banned on 22 June. Under this pressure the other parties dissolved themselves in June and July. On 14 July 1933 a law declared the Nazi Party the only party in Germany.
 
-            **Civil servants and the persecuted:** On 1 April 1933 the Nazis called for a boycott of Jewish shops. On 7 April a law allowed Jewish and politically unwelcome civil servants to be dismissed. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+            **Offices:** In public offices, too, no one was to object. So a law of 7 April 1933 allowed politically unwelcome civil servants to be dismissed. It also hit Jewish civil servants.
 
-            **Head of state:** After Hindenburg's death on 2 August 1934 Hitler combined the offices of president and chancellor. He called himself "Führer and Reich chancellor". The soldiers were sworn in to him personally.
+            **The government also acted against Jews.** The Nazis wanted to push Jews out of the life of the country. On 1 April 1933 they called for a boycott of Jewish shops, so people should no longer buy there. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+
+            **Head of state:** After Hindenburg's death on 2 August 1934 Hitler combined the offices of Reich President and Reich chancellor. So no one stood above him any more. He called himself "Führer and Reich chancellor". The soldiers had to swear loyalty to him personally.
+
+            **Joining in and giving in:** Many people joined in because they believed in the Nazis or hoped for work and order. Others wanted to keep their jobs or were afraid of arrest and violence. Some clubs even adapted before anyone ordered them to. Those who joined in helped to strengthen the dictatorship.
+
+            What did the party plan against the trade unions? A circular, that is a letter to many offices, shows this. It uses three terms. The "Free Trade Unions" were large unions close to the SPD. "Officials" are people who work for an organisation and lead it. The Nazis used "protective custody" for imprisonment without a court, which protected no one.
       - type: quote
         text:
           de: "Die Übernahme der Freien Gewerkschaften muß in der Form vor sich gehen, daß dem Arbeiter und Angestellten das Gefühl gegeben wird, daß diese Aktion sich nicht gegen ihn, sondern gegen ein überaltertes und mit den Interessen der deutschen Nation nicht übereinstimmendes System richtet."
@@ -105,6 +121,10 @@ blocks:
           de: "Wortlaut nach Der Prozess gegen die Hauptkriegsverbrecher, Beweisstück US-326 (germanhistorydocs.org, Dokument 1501), Rechtschreibung der Vorlage; englisch: eigene Übersetzung"
           en: "Wording after The Trial of the Major War Criminals, exhibit US-326 (germanhistorydocs.org, document 1501), spelling of the source; English: own translation"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wer schrieb das Rundschreiben, für wen und warum? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert."
+          en: 'Who wrote the circular, for whom and why? The source card answers these questions. The last row says: "Remains" means the source was made for its own time, for example a law. "Tradition" means someone wrote something down so that people would remember it later.'
       - type: table
         caption:
           de: "Quellenkärtchen: Rundschreiben von Robert Ley"
@@ -135,6 +155,10 @@ blocks:
                 de: "Überrest, später als Beweisstück in Nürnberg 1945 verwendet.",
                 en: "Remains, later used as an exhibit at Nuremberg in 1945.",
               }
+      - type: text
+        text:
+          de: Welche Partei war nun noch erlaubt? Das stand im Gesetz.
+          en: Which party was still allowed now? The law said so.
       - type: quote
         text:
           de: "In Deutschland besteht als einzige politische Partei die Nationalsozialistische Deutsche Arbeiterpartei."
@@ -161,10 +185,10 @@ blocks:
         author: Landesgeschichtliche Vereinigung für die Mark Brandenburg e.V., Archiv
         licence: CC-BY-4.0
       - type: definition
-        term: { de: "Gleichschaltung", en: "Gleichschaltung (coordination)" }
+        term: { de: "Gleichschaltung", en: "Gleichschaltung (bringing into line)" }
         explanation:
-          de: Die Nationalsozialisten brachten Länder, Parteien, Verbände und Vereine unter ihre Kontrolle, damit nichts Eigenständiges mehr blieb.
-          en: The Nazis brought states, parties, associations and clubs under their control so that nothing independent remained.
+          de: "Das Wort der Nationalsozialisten dafür, dass sie Länder, Parteien, Verbände und Vereine unter ihre Kontrolle brachten. Nichts Eigenständiges sollte bleiben."
+          en: The Nazis' word for bringing states, parties, associations and clubs under their control. Nothing independent was to remain.
   - type: section
     id: aronstein
     title:
@@ -174,13 +198,25 @@ blocks:
       - type: text
         text:
           de: |
-            **Philipp Aronstein** (1862–1942) war Studienrat in Berlin und Fachmann für den Englischunterricht. Er schrieb 14 Bücher. Zum 70. Geburtstag 1932 ehrten ihn Fachleute im In- und Ausland. Er war jüdischer Herkunft und kein Gegner der Regierung. Ab 1933 schloss man ihn aus Fachvereinigungen aus, und er durfte nicht mehr veröffentlichen. Von 1934 bis 1938 erschienen nur noch Lesehefte für jüdische Schulen. Seine vier Kinder konnten auswandern. Er und seine Frau Luise schafften es nicht. Am 8. September 1942 wurden sie nach Theresienstadt deportiert. Er starb dort am 23. September 1942.
+            Was bedeutete diese Zeit für einen einzelnen Menschen? Das zeigt das Leben von Philipp Aronstein.
 
-            Darstellung (2026), eigene Zusammenfassung nach der Biografie in „Stolpersteine Berlin“. Es ist die einzige Quelle für diese Angaben. Mehr zur Verfolgung in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+            **Philipp Aronstein** (1862–1942) war Studienrat, also Lehrer an einer höheren Schule, in Berlin. Er war ein Fachmann für den Englischunterricht und schrieb 14 Bücher. Zum 70. Geburtstag 1932 ehrten ihn Fachleute im In- und Ausland.
+
+            **Ausgeschlossen:** Ab 1933 wurde Aronstein verfolgt, nicht für eine Tat, sondern weil er jüdischer Herkunft war. Man schloss ihn aus Fachvereinigungen aus, und er durfte nicht mehr veröffentlichen. Von 1934 bis 1938 erschienen nur noch Lesehefte für jüdische Schulen.
+
+            **Deportiert:** Seine vier Kinder konnten auswandern. Er und seine Frau Luise schafften es nicht. Am 8. September 1942 wurden sie nach Theresienstadt deportiert, also mit Gewalt dorthin verschleppt. Er starb dort am 23. September 1942.
+
+            Eigene Zusammenfassung (2026) nach der Biografie in „Stolpersteine Berlin“. Es ist die einzige Quelle für diese Angaben. Mehr zur Verfolgung in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
           en: |
-            **Philipp Aronstein** (1862–1942) was a secondary school teacher in Berlin and an expert on teaching English. He wrote 14 books. For his 70th birthday in 1932 experts at home and abroad honoured him. He was of Jewish origin and no opponent of the government. From 1933 he was excluded from professional associations and was no longer allowed to publish. From 1934 to 1938 only reading booklets for Jewish schools appeared. His four children were able to emigrate. He and his wife Luise did not manage. On 8 September 1942 they were deported to Theresienstadt. He died there on 23 September 1942.
+            What did this time mean for one single person? The life of Philipp Aronstein shows it.
 
-            Account (2026), own summary after the biography in "Stolpersteine Berlin". It is the only source for these details. More on the persecution in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+            **Philipp Aronstein** (1862–1942) was a secondary school teacher in Berlin. He was an expert on teaching English and wrote 14 books. For his 70th birthday in 1932 experts at home and abroad honoured him.
+
+            **Shut out:** From 1933 Aronstein was persecuted, not for anything he had done, but because he was of Jewish origin. He was excluded from professional associations and was no longer allowed to publish. From 1934 to 1938 only reading booklets for Jewish schools appeared.
+
+            **Deported:** His four children were able to emigrate. He and his wife Luise did not manage. On 8 September 1942 they were deported, that is taken by force, to Theresienstadt. He died there on 23 September 1942.
+
+            Own summary (2026) after the biography in "Stolpersteine Berlin". It is the only source for these details. More on the persecution in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
       - type: figure
         image: images/aronstein-methodik-titelblatt-1921.jpg
         alt:
@@ -192,6 +228,10 @@ blocks:
         source: "https://nbn-resolving.de/urn:nbn:de:hebis:66:fuldig-10181392"
         author: Philipp Aronstein; Verlag B. G. Teubner; Digitalisat Hochschul- und Landesbibliothek Fulda
         licence: PD
+      - type: text
+        text:
+          de: In welchen Schritten wurde Aronstein ausgegrenzt und verfolgt? Ordne die Stationen.
+          en: In which steps was Aronstein shut out and persecuted? Put the stations in order.
       - type: ordering
         id: aronstein-weg
         text:
@@ -209,8 +249,8 @@ blocks:
             }
           - { de: Er wird nach Theresienstadt deportiert, en: He is deported to Theresienstadt }
         explanation:
-          de: "Die Ehrung war 1932. 1933 begann der Ausschluss, von 1934 bis 1938 erschienen nur Lesehefte, 1942 folgte die Deportation. Das zeigt Entrechtung in Stufen."
-          en: "The honour was in 1932. In 1933 the exclusion began, from 1934 to 1938 only reading booklets appeared, in 1942 came the deportation. That shows deprivation of rights in steps."
+          de: "Die Ehrung war 1932. 1933 begann der Ausschluss, von 1934 bis 1938 erschienen nur Lesehefte, 1942 folgte die Deportation. Das zeigt, wie ihm Schritt für Schritt Rechte genommen wurden."
+          en: "The honour was in 1932. In 1933 the exclusion began, from 1934 to 1938 only reading booklets appeared, in 1942 came the deportation. That shows how his rights were taken away step by step."
   - type: section
     id: urteil
     title:
@@ -219,8 +259,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Leitfrage: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?** Antworte jetzt mit dem, was du auf der Treppe gesehen hast."
-          en: "**Key question: How could democracy end in a few months in 1933 without anyone abolishing the constitution?** Answer now with what you have seen on the staircase."
+          de: "**Leitfrage: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?** Beantworte sie jetzt mit dem, was du über die Treppe in die Diktatur gelernt hast."
+          en: "**Key question: How could democracy end in a few months in 1933 without anyone abolishing the constitution?** Answer it now with what you have learned about the staircase into dictatorship."
   - type: section
     id: uebung
     title:
@@ -233,19 +273,19 @@ blocks:
           de: Bringe diese Schritte in die richtige Reihenfolge.
           en: Put these steps in the right order.
         items:
-          - { de: "Reichsstatthalter ersetzen Landesregierungen", en: "Reich governors replace state governments" }
+          - { de: "Reichsstatthalter beaufsichtigen die Länder", en: "Reich governors supervise the states" }
           - { de: "Gewerkschaftshäuser werden besetzt", en: "Union buildings are occupied" }
           - {
               de: "Ein Gesetz erlaubt nur noch die NSDAP als Partei",
               en: "A law allows only the Nazi Party as a party",
             }
           - {
-              de: "Hitler vereinigt die Ämter von Präsident und Kanzler",
-              en: "Hitler combines the offices of president and chancellor",
+              de: "Hitler vereinigt die Ämter von Reichspräsident und Reichskanzler",
+              en: "Hitler combines the offices of Reich President and Reich chancellor",
             }
         explanation:
-          de: "Die Schritte folgen dem Plan: erst die Länder (April 1933), dann die Gewerkschaften (2. Mai), die Parteien (14. Juli) und schließlich das Staatsoberhaupt (2. August 1934)."
-          en: "The steps follow a plan: first the states (April 1933), then the unions (2 May), the parties (14 July) and finally the head of state (2 August 1934)."
+          de: "Zuerst traf es die Länder (April 1933), dann die Gewerkschaften (2. Mai) und die Parteien (14. Juli). Zuletzt übernahm Hitler das Amt des Staatsoberhaupts (2. August 1934)."
+          en: "First it hit the states (April 1933), then the unions (2 May) and the parties (14 July). Last of all Hitler took over the office of head of state (2 August 1934)."
       - type: single-choice
         id: ley-schluss
         text:
@@ -268,44 +308,45 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Die Aktion war vorher von der NSDAP geplant, mit SA und SS und mit Haft für Funktionäre.
-              en: The action was planned beforehand by the Nazi Party, with SA and SS and with imprisonment of officials.
+              de: Die NSDAP plante die Besetzung vorher, mit SA und SS und mit Haft für Funktionäre.
+              en: The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials.
             correct: true
             info:
-              de: Das Datum des Schreibens liegt elf Tage vor der Aktion.
-              en: The date of the circular lies eleven days before the action.
+              de: Das Schreiben stammt vom 21. April, also elf Tage vor der Aktion.
+              en: The circular dates from 21 April, eleven days before the action.
           - text:
-              de: Die Aktion war eine spontane Wut von Mitgliedern auf ihre Gewerkschaft.
-              en: The action was a spontaneous outburst of members' anger at their union.
+              de: Die NSDAP antwortete mit der Besetzung auf Unruhen, die in den Gewerkschaften ausgebrochen waren.
+              en: The Nazi Party replied with the occupation to unrest that had broken out in the trade unions.
             correct: false
             info:
-              de: Das Schreiben legt Uhrzeit und Mittel fest. Das ist keine Spontanität.
-              en: The circular fixes the time and the means. That is not spontaneity.
+              de: Von Unruhen steht nichts darin. Die NSDAP legte den Termin Tage vorher fest.
+              en: It says nothing about unrest. The Nazi Party fixed the date days before.
           - text:
-              de: Die Gewerkschaften beschlossen die Aktion selbst, um ihre Mitglieder zu schützen.
-              en: The unions decided on the action themselves to protect their members.
+              de: Die NSDAP wollte die Gewerkschaften erhalten und sie nur vor Gegnern im eigenen Haus schützen.
+              en: The Nazi Party wanted to keep the trade unions and only protect them from opponents inside them.
             correct: false
             info:
-              de: Der Verfasser ist ein Parteifunktionär der NSDAP.
-              en: The author is a Nazi Party official.
+              de: Das Schreiben plant die Übernahme und die Haft von Funktionären.
+              en: The circular plans the takeover and the imprisonment of officials.
           - text:
-              de: Die Aktion war eine Antwort auf einen Streik der Arbeiter.
-              en: The action was a reply to a strike by the workers.
+              de: Die SA besetzte die Häuser auf eigene Faust, und die Parteiführung billigte das erst danach.
+              en: The SA occupied the buildings on its own, and the party leaders approved this only afterwards.
             correct: false
             info:
-              de: Von einem Streik steht nichts darin.
-              en: Nothing about a strike is in it.
+              de: Das Schreiben der Partei ordnet den Einsatz von SA und SS vorher an.
+              en: The party's circular orders the use of SA and SS beforehand.
         explanation:
-          de: Die Quelle zeigt Planung und die Absicht, die Mitglieder zu beruhigen. Wie die Aktion verlief, zeigen andere Quellen.
-          en: The source shows planning and the aim to reassure the members. How the action went, other sources show.
+          de: Die Quelle zeigt, dass die NSDAP die Aktion plante und die Mitglieder beruhigen wollte. Wie die Aktion verlief, zeigen andere Quellen.
+          en: The source shows that the Nazi Party planned the action and wanted to reassure the members. Other sources show how the action went.
       - type: matching
         id: bereiche
         text:
           de: Ordne jedem Bereich zu, wie er gleichgeschaltet wurde.
-          en: Match each area to how it was coordinated.
+          en: Match each area to how it was brought into line.
         pairs:
           - left: { de: "Länder", en: "States" }
-            right: { de: "Reichsstatthalter übernehmen die Leitung.", en: "Reich governors take over the leadership." }
+            right:
+              { de: "Reichsstatthalter stehen über der Regierung.", en: "Reich governors stand above the government." }
           - left: { de: "Gewerkschaften", en: "Trade unions" }
             right:
               {
@@ -317,8 +358,8 @@ blocks:
         distractors:
           - { de: "Sie werden durch freie Wahlen neu besetzt.", en: "They are re-formed by free elections." }
         explanation:
-          de: Jedes Mal wurde die Eigenständigkeit durch eine Stelle ersetzt, die die NSDAP kontrollierte.
-          en: Each time independence was replaced by a body that the Nazi Party controlled.
+          de: Jedes Mal verlor ein Bereich seine Eigenständigkeit, und die NSDAP übernahm die Kontrolle.
+          en: Each time an area lost its independence, and the Nazi Party took control.
       - type: multiple-choice
         id: pfeile-3
         text:
@@ -334,33 +375,33 @@ blocks:
             correct: true
             info:
               {
-                de: "Wahlen gab es nur noch mit einer Einheitsliste.",
-                en: "Elections took place only with a single list.",
+                de: "Seit es nur noch eine Partei gab, stand bei Wahlen nur noch eine Liste zur Wahl.",
+                en: "Once there was only one party, there was only one list to vote for.",
               }
           - text:
               {
                 de: "Der Reichspräsident ernennt den Reichskanzler.",
-                en: "The Reich President appoints the chancellor.",
+                en: "The Reich President appoints the Reich chancellor.",
               }
             correct: true
             info:
               {
-                de: "Hitler vereinigte beide Ämter. Es gab niemanden mehr zu ernennen.",
-                en: "Hitler combined both offices. There was no one left to appoint.",
+                de: "Hitler vereinigte beide Ämter. Deshalb gab es keinen Reichspräsidenten mehr, der den Reichskanzler ernennen konnte.",
+                en: "Hitler combined both offices. So there was no Reich President left who could appoint the Reich chancellor.",
               }
-          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the chancellor." }
+          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the Reich chancellor." }
             correct: false
             info:
               {
                 de: "Dieser Pfeil war schon am 24. März 1933 weggefallen.",
                 en: "This arrow had already gone on 24 March 1933.",
               }
-          - text: { de: "Das Volk stimmt über Hitlers Rücktritt ab.", en: "The people vote on Hitler's resignation." }
+          - text: { de: "Der Reichstag hebt Notverordnungen auf.", en: "The Reichstag cancels emergency decrees." }
             correct: false
             info:
               {
-                de: "So einen Pfeil gab es in der Verfassung nicht.",
-                en: "There was no such arrow in the constitution.",
+                de: "Auch dieser Pfeil war schon seit dem 24. März 1933 wirkungslos.",
+                en: "This arrow, too, had been without effect since 24 March 1933.",
               }
         explanation:
           de: Am Ende war kein Pfeil des Schaubilds mehr übrig.
@@ -381,8 +422,8 @@ blocks:
                 en: "From 30 January to 14 July it is not yet six full months.",
               }
         explanation:
-          de: Vom 30. Januar bis zum 30. Juni sind es fünf volle Monate, dann kommen noch zwei Wochen. Die Demokratie war in einem halben Jahr beseitigt.
-          en: From 30 January to 30 June are five full months, then two more weeks. Democracy was removed within half a year.
+          de: Vom 30. Januar bis zum 30. Juni sind es fünf volle Monate, dann kommen noch zwei Wochen. In einem halben Jahr war die Demokratie also beseitigt.
+          en: From 30 January to 30 June are five full months, then two more weeks. So democracy was removed within half a year.
       - type: single-choice
         id: urteil-frage
         text:
@@ -390,33 +431,74 @@ blocks:
           en: Which answer to the key question is best supported by what you have seen?
         options:
           - text:
-              de: Schritt für Schritt, mit Gesetzen, Druck und Gewalt, sodass vieles legal aussah.
+              de: Schritt für Schritt, mit Gesetzen, Druck und Gewalt, sodass vieles rechtmäßig aussah.
               en: Step by step, with laws, pressure and violence, so that much of it looked legal.
             correct: true
             info:
-              de: So zeigt es die Treppe. Ernennung, Verordnung und Gesetz hatten eine rechtliche Form.
-              en: That is what the staircase shows. Appointment, decree and law had a legal form.
+              de: So zeigt es die Treppe. Ernennung, Notverordnung und Gesetz sahen rechtmäßig aus.
+              en: That is what the staircase shows. Appointment, emergency decree and law looked legal.
           - text:
-              de: Durch einen Putsch in einer Nacht, bei dem die Verfassung gebrochen wurde.
-              en: By a coup in one night in which the constitution was broken.
+              de: Durch einen bewaffneten Umsturz, nach dem die neue Regierung die Verfassung aufhob.
+              en: By an armed coup, after which the new government repealed the constitution.
             correct: false
             info:
-              de: Der Putschversuch von 1923 war gescheitert. 1933 ging es anders.
-              en: The coup attempt of 1923 had failed. In 1933 it went differently.
+              de: Hitler wurde ernannt. Die Verfassung wurde auch nie offiziell aufgehoben.
+              en: Hitler was appointed. And the constitution was never officially repealed.
           - text:
-              de: Durch den Willen der Mehrheit, die die Abschaffung der Demokratie in freien Wahlen verlangte.
-              en: By the will of the majority, who demanded the abolition of democracy in free elections.
+              de: Durch Wahlen, in denen eine klare Mehrheit der Wähler für eine Diktatur stimmte.
+              en: By elections in which a clear majority of the voters chose a dictatorship.
             correct: false
             info:
               de: Die NSDAP hatte nie eine Mehrheit der Wähler, auch im März 1933 nicht.
               en: The Nazi Party never had a majority of the voters, not even in March 1933.
           - text:
-              de: Durch das Ausland, das Hitler eingesetzt hatte.
-              en: By foreign countries that had installed Hitler.
+              de: Durch die Ernennung selbst, weil Hitler als Reichskanzler schon allein regieren durfte.
+              en: By the appointment itself, because as Reich chancellor Hitler was already allowed to rule alone.
             correct: false
             info:
-              de: Die Entscheidungen fielen in Deutschland.
-              en: The decisions were made in Germany.
+              de: Am 30. Januar galt die Verfassung noch ganz. Der Reichstag konnte den Reichskanzler stürzen.
+              en: On 30 January the constitution still applied in full. The Reichstag could topple the Reich chancellor.
         explanation:
-          de: Dein Urteil ist begründet, wenn du die Stufen der Treppe nennen kannst.
+          de: Dein Urteil ist gut begründet, wenn du die Stufen der Treppe nennen kannst.
           en: Your verdict is well founded if you can name the steps of the staircase.
+      - type: open-task
+        id: mitmachen-erklaeren
+        task:
+          de: |
+            Beschreibe in eigenen Worten, wie die Lage in Deutschland 1933 war und was die Menschen dazu brachte, bei der Gleichschaltung mitzumachen oder sich zu fügen. Gemeint sind Menschen, die wählten, zusahen oder in Parteien, Vereinen und Ämtern saßen.
+
+            Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke an Wähler, Reichstag, Parteien und Reichspräsident.
+          en: |
+            Describe in your own words what the situation in Germany was like in 1933 and what made people join in with Gleichschaltung or give in to it. This means people who voted, looked on, or sat in parties, clubs and offices.
+
+            What would have had to change around them for people to act differently? Think of voters, the Reichstag, the parties and the Reich President.
+        points:
+          - text:
+              de: "Ich beschreibe die Lage: Grundrechte galten nicht mehr, Gegner wurden verhaftet, die Regierung machte allein Gesetze, und Gewerkschaften und Parteien wurden verboten oder lösten sich auf."
+              en: "I describe the situation: basic rights no longer applied, opponents were arrested, the government made laws alone, and trade unions and parties were banned or dissolved."
+            source: /machtuebernahme/ermaechtigung/#einstieg
+          - text:
+              de: "Ich nenne mehrere Gründe, warum Menschen mitmachten oder sich fügten, und sage, dass sie damit der Diktatur halfen."
+              en: I give several reasons why people joined in or gave in, and say that they helped the dictatorship by doing so.
+            source: /machtuebernahme/gleichschaltung/#beispiele
+          - text:
+              de: Ich nenne, was bei Wählern, Reichstag, Parteien oder Reichspräsident anders hätte sein müssen, und erkläre, warum das geholfen hätte.
+              en: I name what would have had to be different for voters, the Reichstag, the parties or the Reich President and explain why that would have helped.
+            source: /machtuebernahme/ermaechtigung/#einstieg
+          - text:
+              de: Ich verbinde meine Gedanken mit „weil“, „deshalb“ oder „trotzdem“.
+              en: I link my ideas with "because", "so" or "still".
+            kind: form
+        solution:
+          de: |
+            **Die Lage:** 1933 galten wichtige Grundrechte nicht mehr. Die Polizei konnte Menschen ohne Gerichtsbeschluss verhaften, und viele Gegner kamen in Haft. Seit dem Ermächtigungsgesetz machte die Regierung allein Gesetze. Gewerkschaften und Parteien wurden zerschlagen, verboten oder lösten sich auf.
+
+            **Die Gründe:** Manche machten mit, weil sie von den Nationalsozialisten überzeugt waren oder auf Arbeit und Ordnung hofften. Andere fügten sich, weil sie ihre Stelle behalten wollten oder Angst vor Gewalt und Haft hatten. So halfen sie, die Macht der Nationalsozialisten zu sichern.
+
+            **Was anders hätte sein müssen:** Zum Beispiel hätte der Reichspräsident die Grundrechte nicht außer Kraft setzen dürfen. Dann wäre Widerspruch weniger gefährlich gewesen. Hätten mehr Wähler und Parteien die Demokratie verteidigt, hätte die Regierung das Ermächtigungsgesetz schwerer durchsetzen können.
+          en: |
+            **The situation:** In 1933 important basic rights no longer applied. The police could arrest people without a court order, and many opponents were imprisoned. Since the Enabling Act the government had made laws alone. Trade unions and parties were crushed, banned or dissolved.
+
+            **The reasons:** Some joined in because they believed in the Nazis or hoped for work and order. Others gave in because they wanted to keep their jobs or were afraid of violence and prison. In this way they helped to secure the power of the Nazis.
+
+            **What would have had to be different:** For example, the Reich President should not have suspended the basic rights. Then objecting would have been less dangerous. If more voters and parties had defended democracy, the government would have found it harder to push through the Enabling Act.
