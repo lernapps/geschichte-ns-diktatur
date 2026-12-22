@@ -6,6 +6,19 @@ description:
   de: Woran man eine totalitäre Diktatur erkennt. Als Beispiel dient der NS-Staat, im Vergleich mit der Demokratie.
   en: How to recognise a totalitarian dictatorship. The Nazi state serves as the example, compared with democracy.
 competencies: [totalitaere-diktatur]
+scope:
+  de: |
+    Merkmale einer totalitären Diktatur am Beispiel des NS-Staats: In einer Diktatur lässt sich die Herrschaft nicht abwählen, totalitär ist sie, wenn sie darüber hinaus das gesamte Leben formen und überwachen will, von der Arbeit über die Schule bis zum Denken.
+    Der Vergleich mit der Weimarer Demokratie zeigt den Unterschied: freie Wahlen mit mehreren Parteien gegen eine Einheitspartei, geltende gegen aufgehobene Grundrechte, geteilte Macht gegen die unkontrollierte Macht des „Führers“ Hitler, vielfältige Zeitungen gegen Lenkung durch das Propagandaministerium, freie Jugendverbände gegen die Hitler-Jugend.
+    Fünf Merkmale werden genannt: eine Ideologie mit Anspruch auf alle (die „Volksgemeinschaft“, die viele ausschloss), eine Partei mit „Führer“ ohne Opposition, gelenkte Presse, Rundfunk und Kino, Terror durch Gestapo, SS und Lager sowie die Erfassung in HJ, BDM, Berufsverbänden und Arbeitsfront.
+    Der Grund für diesen Anspruch war, dass die Nationalsozialisten die Menschen nach ihren Vorstellungen prägen und ihre Macht sichern wollten.
+    Trotzdem gelang die Lenkung nicht lückenlos, sodass Menschen weiterhin Entscheidungen treffen konnten.
+  en: |
+    Features of a totalitarian dictatorship, using the Nazi state: in a dictatorship the rulers cannot be voted out, and it is totalitarian when it also wants to shape and watch the whole of life, from work and school to thinking.
+    The comparison with the Weimar democracy shows the difference: free elections with several parties against a single party, basic rights in force against suspended rights, divided power against the unchecked power of the "Führer" Hitler, many different newspapers against steering by the propaganda ministry, free youth associations against the Hitler Youth.
+    Five features are named: an ideology claiming everyone (the "people's community", which shut many out), one party with a "Führer" and no opposition, steered press, radio and cinema, terror by the Gestapo, SS and camps, and enrolment in the HJ, BDM, professional associations and Labour Front.
+    The reason for this claim was that the Nazis wanted to mould people according to their ideas and to secure their power.
+    Nevertheless the control was not complete, so people could still make decisions.
 blocks:
   - type: section
     id: einstieg
@@ -145,19 +158,19 @@ blocks:
               de: Bei den Wahlen nach 1933 konnte man nicht zwischen Parteien wählen.
               en: In elections after 1933 you could not choose between parties.
           - text:
-              de: Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein.
-              en: In the Nazi state people could be locked up without a court, in Weimar that was not meant to be.
-            correct: true
-            info:
-              de: Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
-              en: The Nazi state had suspended the basic rights meant to protect people from this.
-          - text:
               de: Im NS-Staat gab es keine Zeitungen, kein Radio und kein Kino mehr.
               en: In the Nazi state there were no newspapers, radio or cinema any more.
             correct: false
             info:
               de: Es gab Zeitungen, Radio und Kino, aber der Staat lenkte sie.
               en: There were newspapers, radio and cinema, but the state steered them.
+          - text:
+              de: Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein.
+              en: In the Nazi state people could be locked up without a court, in Weimar that was not meant to be.
+            correct: true
+            info:
+              de: Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
+              en: The Nazi state had suspended the basic rights meant to protect people from this.
           - text:
               de: Im NS-Staat teilte sich die Macht auf mehr Stellen als in Weimar.
               en: In the Nazi state power was divided among more bodies than in Weimar.
@@ -175,19 +188,19 @@ blocks:
           en: A country has only one party, steers all media, arrests opponents without a court and pushes children into a youth organisation run by the state. How do you classify it?
         options:
           - text:
-              de: Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will.
-              en: It is a totalitarian dictatorship, because the state wants to steer people's lives.
-            correct: true
-            info:
-              de: Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
-              en: One party, steered media, terror and capturing the young are among the features.
-          - text:
               de: Es ist eine Demokratie in Not, weil die Regierung Ordnung schaffen will.
               en: It is a democracy in trouble, because the government wants to restore order.
             correct: false
             info:
               de: Demokratien haben freie Wahlen, eine Opposition und Gerichte, die die Macht kontrollieren.
               en: Democracies have free elections, an opposition and courts that check power.
+          - text:
+              de: Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will.
+              en: It is a totalitarian dictatorship, because the state wants to steer people's lives.
+            correct: true
+            info:
+              de: Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
+              en: One party, steered media, terror and capturing the young are among the features.
           - text:
               de: Es ist eine Diktatur, aber keine totalitäre, weil es nur um Politik geht.
               en: It is a dictatorship, but not a totalitarian one, because it is only about politics.

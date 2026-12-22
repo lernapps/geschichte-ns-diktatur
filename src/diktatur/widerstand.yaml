@@ -6,6 +6,21 @@ description:
   de: Wie Menschen Widerstand leisteten, zum Beispiel die Weiße Rose und die Verschwörer vom 20. Juli 1944. Und was das für uns heute bedeutet.
   en: How people resisted, for example the White Rose and the plotters of 20 July 1944. And what this means for us today.
 competencies: [widerstand]
+scope:
+  de: |
+    Widerstand, also Handeln gegen den nationalsozialistischen Staat aus politischen, religiösen oder moralischen Gründen, in Formen wie Flugblättern, Hilfe für Verfolgte, Streiks, offener Kritik und Attentaten; er war lebensgefährlich, stürzte die Diktatur nicht, zeigt aber, dass es Handlungsspielräume gab.
+    Die Weiße Rose, Münchner Studierende um Hans und Sophie Scholl, wollte mit Flugblättern (1942/43) aufrütteln; die Geschwister wurden am 18. Februar 1943 entdeckt und am 22. Februar nach einem Urteil des Volksgerichtshofs hingerichtet, und das erste Flugblatt nennt Nichtstun gegenüber den Herrschenden eines Kulturvolks unwürdig.
+    Offiziere um Stauffenberg versuchten am 20. Juli 1944 erfolglos, Hitler mit einer Bombe zu töten und die Regierung zu stürzen, um Morde, Verbrechen und den aussichtslosen Krieg zu beenden.
+    Georg Elser handelte 1939 allein mit einer Bombe im Münchner Bürgerbräukeller, um weiteres Blutvergießen zu verhindern, verfehlte Hitler und wurde 1945 in Dachau ermordet; Bischof von Galen predigte am 3. August 1941 gegen die Tötung kranker Menschen durch den Staat; auch Gewerkschafter wie Leuschner, Sozialdemokraten und Kommunisten leisteten Widerstand.
+    Heute erinnern Gedenkstätten und Stolpersteine, und Artikel 1 des Grundgesetzes verpflichtet jede Staatsgewalt, die Menschenwürde zu achten, als Antwort auch auf die Diktatur.
+    Zur Leitfrage des Kapitels ergibt sich: Viele merkten, dass Gegner verfolgt wurden, und der Spielraum war klein, aber vorhanden.
+  en: |
+    Resistance, that is acting against the Nazi state for political, religious or moral reasons, in forms such as leaflets, help for the persecuted, strikes, open criticism and assassination attempts; it could cost your life and did not overthrow the dictatorship, but it shows that there was room for action.
+    The White Rose, Munich students around Hans and Sophie Scholl, wanted to rouse people with leaflets (1942/43); the siblings were discovered on 18 February 1943 and executed on 22 February after a verdict of the People's Court, and the first leaflet calls it unworthy of a civilised people to accept such rulers without resisting.
+    On 20 July 1944 officers around Stauffenberg tried without success to kill Hitler with a bomb and overthrow the government, in order to end murders, crimes and the hopeless war.
+    Georg Elser acted alone in 1939 with a bomb in Munich's Bürgerbräukeller to prevent further bloodshed, missed Hitler and was murdered in Dachau in 1945; Bishop von Galen preached on 3 August 1941 against the state's killing of sick people; trade unionists such as Leuschner, social democrats and communists also resisted.
+    Today memorials and stumbling stones remember them, and Article 1 of the Basic Law obliges all state power to respect human dignity, as a response to the dictatorship as well.
+    On the chapter's key question: many noticed that opponents were persecuted, and the room for action was small but real.
 blocks:
   - type: section
     id: einstieg
@@ -172,19 +187,19 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte.
-              en: A secretly circulated text meant to move educated people to resist.
-            correct: true
-            info:
-              de: Der Text wendet sich an seine Leser und will, dass sie nicht länger ohne Widerstand bleiben.
-              en: The text turns to its readers and wants them to stop putting up with the rulers without resistance.
-          - text:
               de: Eine öffentlich verkaufte Zeitung, die Gebildete über Politik informieren wollte.
               en: A newspaper sold openly that wanted to inform educated people about politics.
             correct: false
             info:
               de: Das Flugblatt wurde heimlich verschickt, und es will mehr als informieren.
               en: The leaflet was sent in secret, and it wants to do more than inform.
+          - text:
+              de: Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte.
+              en: A secretly circulated text meant to move educated people to resist.
+            correct: true
+            info:
+              de: Der Text wendet sich an seine Leser und will, dass sie nicht länger ohne Widerstand bleiben.
+              en: The text turns to its readers and wants them to stop putting up with the rulers without resistance.
           - text:
               de: Eine heimlich verbreitete Schrift, die Gebildeten zum Abwarten raten wollte.
               en: A secretly circulated text that wanted to advise educated people to wait.
@@ -264,6 +279,13 @@ blocks:
               de: Die Weiße Rose tat genau das.
               en: The White Rose did exactly that.
           - text:
+              de: In einem Verein weiter mitmachen und zu allem schweigen.
+              en: Carrying on in a club and saying nothing about anything.
+            correct: false
+            info:
+              de: Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
+              en: That is looking away. It does not turn against the state.
+          - text:
               de: Verfolgte verstecken oder warnen.
               en: Hiding or warning the persecuted.
             correct: true
@@ -277,13 +299,6 @@ blocks:
             info:
               de: Elser und die Offiziere um Stauffenberg wollten Hitler töten.
               en: Elser and the officers around Stauffenberg wanted to kill Hitler.
-          - text:
-              de: In einem Verein weiter mitmachen und zu allem schweigen.
-              en: Carrying on in a club and saying nothing about anything.
-            correct: false
-            info:
-              de: Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
-              en: That is looking away. It does not turn against the state.
         explanation:
           de: Widerstand hatte viele Formen. Gemeinsam war ihnen, dass Menschen gegen den Staat handelten.
           en: Resistance took many forms. What they shared was that people acted against the state.
@@ -293,13 +308,6 @@ blocks:
           de: Was wussten die Menschen im NS-Staat, und was konnten sie tun? Welches Urteil ist durch das Kapitel am besten gestützt?
           en: What did people in the Nazi state know, and what could they do? Which verdict is best supported by the chapter?
         options:
-          - text:
-              de: Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn.
-              en: Many noticed that opponents were persecuted. The room for action was small, but it existed.
-            correct: true
-            info:
-              de: Darauf weisen der Bericht der Sopade, der offene Terror und die Beispiele für Widerstand zusammen hin.
-              en: The Sopade report, the open terror and the examples of resistance point to this together.
           - text:
               de: Niemand merkte etwas von der Verfolgung. Deshalb konnte auch keiner etwas tun.
               en: Nobody noticed any persecution. So nobody could do anything about it.
@@ -314,6 +322,13 @@ blocks:
             info:
               de: Die Menschen verhielten sich sehr verschieden. Es gab Begeisterung, Angst, Hilfe und Widerstand.
               en: People behaved very differently. There was enthusiasm, fear, help and resistance.
+          - text:
+              de: Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn.
+              en: Many noticed that opponents were persecuted. The room for action was small, but it existed.
+            correct: true
+            info:
+              de: Darauf weisen der Bericht der Sopade, der offene Terror und die Beispiele für Widerstand zusammen hin.
+              en: The Sopade report, the open terror and the examples of resistance point to this together.
           - text:
               de: Der Staat kontrollierte alles lückenlos. Deshalb war jeder Widerstand unmöglich.
               en: The state controlled everything without gaps. So any resistance was impossible.

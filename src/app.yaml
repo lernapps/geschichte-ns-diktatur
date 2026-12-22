@@ -15,3 +15,17 @@ intro:
     The subject is serious. It is about the destruction of democracy and about violence against people. Victims appear by name. The language of the perpetrators is put in quotation marks and explained. The war and the genocide have apps of their own, which you find at the end of these pages.
 languages: [de, en]
 chapters: [machtuebernahme, weltbild, diktatur]
+scope:
+  text:
+    de: |
+      Die App erklärt, wie aus der Demokratie der Weimarer Republik 1933 die nationalsozialistische Diktatur wurde und wie diese Diktatur herrschte. Sie behandelt Hitlers Ernennung zum Reichskanzler, die Notverordnung nach dem Reichstagsbrand, das Ermächtigungsgesetz und die Gleichschaltung. Dazu kommen die Weltanschauung der Nationalsozialisten und ihre Propaganda sowie Terror, totalitäre Herrschaft, Alltag und Widerstand. Die Lernenden arbeiten mit Quellen und fragen, wer mit welcher Absicht spricht.
+    en: |
+      The app explains how the democracy of the Weimar Republic became the Nazi dictatorship in 1933 and how this dictatorship ruled. It covers Hitler's appointment as Reich chancellor, the emergency decree after the Reichstag fire, the Enabling Act and Gleichschaltung. It also covers the Nazi worldview and propaganda, as well as terror, totalitarian rule, daily life and resistance. Learners work with sources and ask who is speaking and with what intention.
+  out:
+    - { de: Der Verlauf des Zweiten Weltkriegs, en: The course of the Second World War }
+    - {
+        de: Der Völkermord an den europäischen Jüdinnen und Juden im Einzelnen,
+        en: The genocide of the European Jews in detail,
+      }
+    - { de: Die Geschichte der Weimarer Republik vor 1929, en: The history of the Weimar Republic before 1929 }
+    - { de: Heutige Parteipolitik, en: Party politics today }

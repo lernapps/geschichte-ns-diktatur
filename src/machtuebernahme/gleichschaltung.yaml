@@ -6,6 +6,11 @@ description:
   de: Wie Länder, Parteien, Gewerkschaften und Vereine 1933 und 1934 unter die Kontrolle der Nationalsozialisten kamen.
   en: How states, parties, trade unions and clubs came under Nazi control in 1933 and 1934.
 competencies: [gleichschaltung]
+scope:
+  de: |
+    „Gleichschaltung“ nannten die Nationalsozialisten selbst ihr Vorgehen, alles Eigenständige unter ihre Kontrolle zu bringen. Bei den Ländern wurden die Landtage nach dem Wahlergebnis neu besetzt und Reichsstatthalter über die Regierungen gestellt; die Gewerkschaften wurden nach dem 1. Mai am 2. Mai 1933 besetzt und in die Deutsche Arbeitsfront gezwungen, was ein Rundschreiben Robert Leys als vorab geplant zeigt, samt „Schutzhaft“ für Funktionäre und Beruhigung der Mitglieder. Die KPD wurde unterdrückt, die SPD verboten, die übrigen Parteien lösten sich unter Druck auf, und seit dem 14. Juli 1933 war nur noch die NSDAP erlaubt; außerdem konnten unerwünschte und jüdische Beamte entlassen werden, und jüdische Geschäfte wurden boykottiert. Nach Hindenburgs Tod am 2. August 1934 vereinte Hitler beide höchsten Ämter, ließ die Soldaten auf sich schwören, und damit war kein Pfeil des Verfassungsschaubilds mehr wirksam. Menschen machten aus Überzeugung oder Hoffnung auf Arbeit und Ordnung mit oder fügten sich aus Sorge um die Stelle und aus Angst, manche Vereine passten sich ohne Befehl an, und so wurde die Diktatur gefestigt. Am Lehrer Philipp Aronstein zeigt sich, was das für einen Einzelnen hieß: Wegen seiner jüdischen Herkunft wurde er ab 1933 ausgeschlossen und durfte nicht mehr veröffentlichen, 1942 wurde er nach Theresienstadt deportiert und starb dort. Das Urteil zur Leitfrage lautet, dass die Demokratie binnen Monaten Schritt für Schritt durch Gesetze, Druck und Gewalt beseitigt wurde, vieles dabei rechtmäßig aussah und die Verfassung nie förmlich aufgehoben wurde.
+  en: |
+    "Gleichschaltung" was the Nazis' own word for bringing everything independent under their control. In the states, the parliaments were re-formed according to the election result and Reich governors were placed above the governments; after 1 May the trade unions were occupied on 2 May 1933 and forced into the German Labour Front, which a circular by Robert Ley shows to have been planned in advance, including "protective custody" for officials and reassurance for members. The KPD was suppressed, the SPD banned and the other parties dissolved under pressure, and from 14 July 1933 only the Nazi Party was allowed; unwelcome and Jewish civil servants could also be dismissed, and Jewish shops were boycotted. After Hindenburg's death on 2 August 1934 Hitler combined the two highest offices and had the soldiers swear to him, so that no arrow of the constitution diagram worked any more. People joined in out of belief or hope for work and order, or gave in out of worry about their jobs and fear, some clubs adapted without orders, and so the dictatorship grew stronger. The teacher Philipp Aronstein shows what this meant for one person: because of his Jewish origin he was excluded from 1933 and could no longer publish, and in 1942 he was deported to Theresienstadt and died there. The verdict on the key question is that within months democracy was removed step by step through laws, pressure and violence, that much of this looked legal, and that the constitution was never formally repealed.
 blocks:
   - type: section
     id: einstieg
@@ -308,13 +313,6 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Die NSDAP plante die Besetzung vorher, mit SA und SS und mit Haft für Funktionäre.
-              en: The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials.
-            correct: true
-            info:
-              de: Das Schreiben stammt vom 21. April, also elf Tage vor der Aktion.
-              en: The circular dates from 21 April, eleven days before the action.
-          - text:
               de: Die NSDAP antwortete mit der Besetzung auf Unruhen, die in den Gewerkschaften ausgebrochen waren.
               en: The Nazi Party replied with the occupation to unrest that had broken out in the trade unions.
             correct: false
@@ -328,6 +326,13 @@ blocks:
             info:
               de: Das Schreiben plant die Übernahme und die Haft von Funktionären.
               en: The circular plans the takeover and the imprisonment of officials.
+          - text:
+              de: Die NSDAP plante die Besetzung vorher, mit SA und SS und mit Haft für Funktionäre.
+              en: The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials.
+            correct: true
+            info:
+              de: Das Schreiben stammt vom 21. April, also elf Tage vor der Aktion.
+              en: The circular dates from 21 April, eleven days before the action.
           - text:
               de: Die SA besetzte die Häuser auf eigene Faust, und die Parteiführung billigte das erst danach.
               en: The SA occupied the buildings on its own, and the party leaders approved this only afterwards.
@@ -371,6 +376,13 @@ blocks:
               de: "Die Pfeile des Schaubilds: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf."
               en: "The arrows of the diagram: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag topples the Reich chancellor and cancels emergency decrees."
         options:
+          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the Reich chancellor." }
+            correct: false
+            info:
+              {
+                de: "Dieser Pfeil war schon am 24. März 1933 weggefallen.",
+                en: "This arrow had already gone on 24 March 1933.",
+              }
           - text: { de: "Die Wahlberechtigten wählen den Reichstag.", en: "The voters elect the Reichstag." }
             correct: true
             info:
@@ -388,13 +400,6 @@ blocks:
               {
                 de: "Hitler vereinigte beide Ämter. Deshalb gab es keinen Reichspräsidenten mehr, der den Reichskanzler ernennen konnte.",
                 en: "Hitler combined both offices. So there was no Reich President left who could appoint the Reich chancellor.",
-              }
-          - text: { de: "Der Reichstag stürzt den Reichskanzler.", en: "The Reichstag topples the Reich chancellor." }
-            correct: false
-            info:
-              {
-                de: "Dieser Pfeil war schon am 24. März 1933 weggefallen.",
-                en: "This arrow had already gone on 24 March 1933.",
               }
           - text: { de: "Der Reichstag hebt Notverordnungen auf.", en: "The Reichstag cancels emergency decrees." }
             correct: false
@@ -431,19 +436,19 @@ blocks:
           en: Which answer to the key question is best supported by what you have seen?
         options:
           - text:
-              de: Schritt für Schritt, mit Gesetzen, Druck und Gewalt, sodass vieles rechtmäßig aussah.
-              en: Step by step, with laws, pressure and violence, so that much of it looked legal.
-            correct: true
-            info:
-              de: So zeigt es die Treppe. Ernennung, Notverordnung und Gesetz sahen rechtmäßig aus.
-              en: That is what the staircase shows. Appointment, emergency decree and law looked legal.
-          - text:
               de: Durch einen bewaffneten Umsturz, nach dem die neue Regierung die Verfassung aufhob.
               en: By an armed coup, after which the new government repealed the constitution.
             correct: false
             info:
               de: Hitler wurde ernannt. Die Verfassung wurde auch nie offiziell aufgehoben.
               en: Hitler was appointed. And the constitution was never officially repealed.
+          - text:
+              de: Schritt für Schritt, mit Gesetzen, Druck und Gewalt, sodass vieles rechtmäßig aussah.
+              en: Step by step, with laws, pressure and violence, so that much of it looked legal.
+            correct: true
+            info:
+              de: So zeigt es die Treppe. Ernennung, Notverordnung und Gesetz sahen rechtmäßig aus.
+              en: That is what the staircase shows. Appointment, emergency decree and law looked legal.
           - text:
               de: Durch Wahlen, in denen eine klare Mehrheit der Wähler für eine Diktatur stimmte.
               en: By elections in which a clear majority of the voters chose a dictatorship.

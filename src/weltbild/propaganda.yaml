@@ -6,6 +6,11 @@ description:
   de: Wie die Nationalsozialisten Menschen mit Propaganda beeinflussen wollten, und wie du eine Propagandaquelle prüfst.
   en: How the Nazis wanted to influence people with propaganda, and how you examine a propaganda source.
 competencies: [propaganda]
+scope:
+  de: >-
+    Die Seite erklärt Propaganda als gezielte Werbung für eine Meinung, die mit Gefühlen arbeitet und Gegenargumente verschweigt. Um Zustimmung zu gewinnen, gründeten die Nationalsozialisten im März 1933 unter Joseph Goebbels ein Propagandaministerium, das Presse, Rundfunk, Film und Kultur kontrollierte. Sie nutzten das Radio, etwa den billigen Volksempfänger der Firma IDEAL-Werke, dazu Zeitungen, Wochenschau, Plakate und Massenveranstaltungen, mit Feindbild, Schlagworten, Angst, Stolz und Wiederholung. Goebbels nannte den Rundfunk am 25. März 1933 vor Rundfunkleitern das wichtigste Mittel zur Beeinflussung der Massen. Beim Winterhilfswerk lenkte die Regierung Zeitungen und Radio und stellte Spenden als Dienst an der „Volksgemeinschaft“ dar, deren Ausgrenzung sie verschwieg; Menschen gaben, um zu helfen, um dazuzugehören oder aus Angst vor Ärger. Eine Postkarte von 1938/39 zeigt dazu Gemeinschaft und Fülle, aber weder Druck noch Ausgrenzung. Quellen prüft man als Überrest oder Tradition und fragt nach Absender, Empfänger, Absicht und Auslassungen, was auch bei heutigen Videos, Werbung und Gerüchten hilft.
+  en: >-
+    The page explains propaganda as targeted promotion of an opinion that works with feelings and keeps quiet about counter-arguments. To win agreement, the Nazis set up a propaganda ministry under Joseph Goebbels in March 1933, which controlled press, radio, film and culture. They used radio, for example the cheap Volksempfänger made by the firm IDEAL-Werke, as well as newspapers, newsreels, posters and mass events, with an enemy image, slogans, fear, pride and repetition. On 25 March 1933 Goebbels told heads of radio companies that radio was the most important means of influencing the masses. With the Winter Relief the government controlled newspapers and radio and presented giving as a service to the “people's community” while keeping quiet about its exclusion; people gave in order to help, to belong or out of fear of trouble. A postcard from 1938/39 shows community and plenty, but neither pressure nor exclusion. Sources are examined as remains or tradition by asking about sender, receiver, aim and omissions, which also helps with videos, advertising and rumours today.
 blocks:
   - type: section
     id: einstieg
@@ -258,13 +263,6 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Der Rundfunk sollte die Meinung der Menschen formen und sie für die Regierung gewinnen.
-              en: Radio was to shape people's opinions and win them over to the government.
-            correct: true
-            info:
-              de: Goebbels nennt den Rundfunk selbst ein Instrument zur „Massenbeeinflussung“, also um viele Menschen zu lenken.
-              en: Goebbels himself calls radio an instrument for influencing the masses, that is, for steering many people.
-          - text:
               de: Der Rundfunk sollte unabhängig berichten, damit sich die Menschen eine eigene Meinung bilden.
               en: Radio was to inform independently so that people could form their own opinions.
             correct: false
@@ -278,6 +276,13 @@ blocks:
             info:
               de: Dem Satz nach ist der Rundfunk zum Beeinflussen da, nicht vor allem zum Unterhalten.
               en: According to the sentence, radio is for influencing people, not mainly for entertaining them.
+          - text:
+              de: Der Rundfunk sollte die Meinung der Menschen formen und sie für die Regierung gewinnen.
+              en: Radio was to shape people's opinions and win them over to the government.
+            correct: true
+            info:
+              de: Goebbels nennt den Rundfunk selbst ein Instrument zur „Massenbeeinflussung“, also um viele Menschen zu lenken.
+              en: Goebbels himself calls radio an instrument for influencing the masses, that is, for steering many people.
           - text:
               de: Der Rundfunk sollte die Zeitungen nur ergänzen und weniger wichtig sein als sie.
               en: Radio was only to supplement the newspapers and be less important than they were.
@@ -314,6 +319,13 @@ blocks:
           en: How do you recognise propaganda in a source? Choose all matching features.
         options:
           - text:
+              de: Die Behauptungen darin sind frei erfunden.
+              en: The claims in it are made up.
+            correct: false
+            info:
+              de: Propaganda mischt Wahres mit Falschem und lässt Wichtiges weg.
+              en: Propaganda mixes true and false and leaves out important things.
+          - text:
               de: Ein Feindbild, dem die Schuld an allem gegeben wird.
               en: An enemy image that is blamed for everything.
             correct: true
@@ -334,13 +346,6 @@ blocks:
             info:
               de: Gefühle wirken schneller als Argumente. Deshalb prüft man weniger.
               en: Feelings work faster than arguments. So people check less.
-          - text:
-              de: Die Behauptungen darin sind frei erfunden.
-              en: The claims in it are made up.
-            correct: false
-            info:
-              de: Propaganda mischt Wahres mit Falschem und lässt Wichtiges weg.
-              en: Propaganda mixes true and false and leaves out important things.
         explanation:
           de: Die Merkmale zeigen dir nur, dass jemand dich lenken will. Ob etwas wahr ist, prüfst du mit anderen Quellen.
           en: The features only show you that someone wants to steer you. You check with other sources whether something is true.

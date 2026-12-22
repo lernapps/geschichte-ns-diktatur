@@ -6,6 +6,11 @@ description:
   de: Wie der Reichstag im März 1933 der Regierung erlaubte, allein Gesetze zu machen, und wer dagegen sprach.
   en: How in March 1933 the Reichstag allowed the government to make laws alone, and who spoke against it.
 competencies: [ermaechtigungsgesetz]
+scope:
+  de: |
+    Nach dem Reichstagsbrand vom 27. Februar 1933 behauptete die Regierung einen geplanten kommunistischen Aufstand, und Hindenburg setzte am nächsten Tag mit einer Notverordnung nach Artikel 48 wichtige Grundrechte wie die freie Meinungsäußerung außer Kraft, sodass Gegner ohne Gerichtsbeschluss verhaftet wurden. Trotz dieses Drucks und der Wahlwerbung mit dem Brand, deren Behauptung nicht belegt ist (die Täterschaft ist umstritten), erreichte die NSDAP am 5. März nur etwa 44 %. Um ohne Parlament Gesetze machen zu können, auch gegen die Verfassung, verlangte die Regierung das Ermächtigungsgesetz, das eine Zweidrittelmehrheit brauchte. Am 23. März stimmte der Reichstag in der Kroll-Oper ab, während SA und SS die Abgeordneten einschüchterten und die Kommunisten fehlten: Mit 444 zu 94 Stimmen wurde es angenommen, nur die SPD sagte Nein. Zentrum und andere stimmten auch wegen Hitlers Versprechen und aus Angst vor Gewalt zu und halfen so, die Demokratie zu zerstören. Otto Wels sprach für die SPD gegen das Gesetz, obwohl er keinen Erfolg erwarten konnte, um ihre Grundsätze öffentlich festzuhalten. Die Verfassung blieb auf dem Papier, doch Misstrauensvotum und Aufhebung von Notverordnungen durch den Reichstag wirkten praktisch nicht mehr. Plakat und Rede sind als Quellen danach zu befragen, wer sie mit welcher Absicht an wen richtete, und die Rede liegt hier nach einer Edition von 1935 vor, nicht nach dem Protokoll.
+  en: |
+    After the Reichstag fire of 27 February 1933 the government claimed that a communist uprising was planned, and the next day Hindenburg used an emergency decree under Article 48 to suspend important basic rights such as free expression, so that opponents were arrested without a court order. Despite this pressure and campaign advertising about the fire, whose claim is not proven (who started it is disputed), the Nazi Party won only about 44 % on 5 March. To make laws without parliament, even against the constitution, the government demanded the Enabling Act, which needed a two-thirds majority. On 23 March the Reichstag voted in the Kroll Opera House while SA and SS intimidated the deputies and the communists were absent: the act passed by 444 to 94, and only the SPD said No. The Centre and others agreed partly because of Hitler's promises and fear of violence, and so helped to destroy democracy. Otto Wels spoke against the act for the SPD although he could not expect success, in order to put its principles on public record. The constitution remained on paper, but the Reichstag's vote of no confidence and its power to cancel emergency decrees no longer worked in practice. The poster and the speech are sources to be asked who addressed whom with what aim, and the speech is given here after an edition of 1935, not after the minutes.
 blocks:
   - type: section
     id: einstieg
@@ -261,13 +266,6 @@ blocks:
           en: Why did Otto Wels speak although the vote was lost?
         options:
           - text:
-              de: Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten.
-              en: He wanted to put his party's No and its principles on record in public.
-            correct: true
-            info:
-              de: Die Rede konnte die Abstimmung nicht mehr ändern. Sie zeigte aber, wofür die SPD stand.
-              en: The speech could no longer change the vote. But it showed what the SPD stood for.
-          - text:
               de: Er wollte die Abgeordneten der anderen Parteien noch umstimmen, bevor sie abstimmten.
               en: He wanted to win round the deputies of the other parties before they voted.
             correct: false
@@ -281,6 +279,13 @@ blocks:
             info:
               de: Die SPD enthielt sich nicht. Sie stimmte als einzige Partei mit Nein.
               en: The SPD did not abstain. It was the only party to vote No.
+          - text:
+              de: Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten.
+              en: He wanted to put his party's No and its principles on record in public.
+            correct: true
+            info:
+              de: Die Rede konnte die Abstimmung nicht mehr ändern. Sie zeigte aber, wofür die SPD stand.
+              en: The speech could no longer change the vote. But it showed what the SPD stood for.
           - text:
               de: Er wollte die Regierung warnen, dass das Volk sie bei Misserfolg abwählt.
               en: He wanted to warn the government that the people would vote it out if it failed.
@@ -379,20 +384,6 @@ blocks:
           en: Which statements about the Enabling Act are true?
         options:
           - text:
-              de: Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen.
-              en: It was passed with the necessary two-thirds majority in the Reichstag.
-            correct: true
-            info:
-              de: Die nötige Mehrheit kam zustande. Frei war die Abstimmung aber nicht, denn Abgeordnete waren verhaftet und SA-Männer standen im Saal.
-              en: The necessary majority was reached. But the vote was not free, because deputies had been arrested and SA men stood in the hall.
-          - text:
-              de: Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung.
-              en: Afterwards the government could pass laws without the Reichstag, even against the constitution.
-            correct: true
-            info:
-              de: Genau das steht in Artikel 1 und 2.
-              en: That is exactly what Articles 1 and 2 say.
-          - text:
               de: Es hob die Weimarer Verfassung offiziell auf.
               en: It officially repealed the Weimar constitution.
             correct: false
@@ -400,12 +391,26 @@ blocks:
               de: Die Verfassung wurde nie offiziell abgeschafft. Die Regierung konnte sie aber nun umgehen.
               en: The constitution was never officially abolished. But the government could now bypass it.
           - text:
+              de: Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen.
+              en: It was passed with the necessary two-thirds majority in the Reichstag.
+            correct: true
+            info:
+              de: Die nötige Mehrheit kam zustande. Frei war die Abstimmung aber nicht, denn Abgeordnete waren verhaftet und SA-Männer standen im Saal.
+              en: The necessary majority was reached. But the vote was not free, because deputies had been arrested and SA men stood in the hall.
+          - text:
               de: Die SPD und die KPD stimmten im Saal gemeinsam mit Nein.
               en: The SPD and the KPD voted No together in the hall.
             correct: false
             info:
               de: Die SPD stimmte mit Nein. Die KPD fehlte.
               en: The SPD voted No. The KPD was missing.
+          - text:
+              de: Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung.
+              en: Afterwards the government could pass laws without the Reichstag, even against the constitution.
+            correct: true
+            info:
+              de: Genau das steht in Artikel 1 und 2.
+              en: That is exactly what Articles 1 and 2 say.
         explanation:
           de: Das Gesetz sah rechtmäßig aus. Trotzdem erlaubte es der Regierung, die Verfassung zu umgehen.
           en: The law looked legal. Still, it allowed the government to bypass the constitution.
@@ -427,19 +432,19 @@ blocks:
                 de: "Wer selbst Gesetze macht, braucht den Reichstag nicht mehr. Der Reichstag konnte die Regierung praktisch nicht mehr stürzen.",
                 en: "A government that makes its own laws no longer needs the Reichstag. The Reichstag could practically no longer topple it.",
               }
-          - text: { de: "Der Reichstag hebt Notverordnungen auf.", en: "The Reichstag cancels emergency decrees." }
-            correct: true
-            info:
-              {
-                de: "Die Regierung brauchte keine Notverordnungen mehr, weil sie nun selbst Gesetze machte.",
-                en: "The government no longer needed emergency decrees because it now made laws itself.",
-              }
           - text: { de: "Die Wahlberechtigten wählen den Reichstag.", en: "The voters elect the Reichstag." }
             correct: false
             info:
               {
                 de: "Dieser Pfeil fiel erst im Juli 1933 weg, als nur noch eine Partei bestand.",
                 en: "This arrow fell away only in July 1933, when only one party remained.",
+              }
+          - text: { de: "Der Reichstag hebt Notverordnungen auf.", en: "The Reichstag cancels emergency decrees." }
+            correct: true
+            info:
+              {
+                de: "Die Regierung brauchte keine Notverordnungen mehr, weil sie nun selbst Gesetze machte.",
+                en: "The government no longer needed emergency decrees because it now made laws itself.",
               }
           - text:
               {

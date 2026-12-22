@@ -6,6 +6,11 @@ description:
   de: "Vier Grundgedanken der NS-Ideologie: „Rassenlehre“, „Volksgemeinschaft“, „Führerprinzip“, „Lebensraum“."
   en: "Four basic ideas of Nazi ideology: “racial doctrine”, “people's community”, “leader principle”, “living space”."
 competencies: [ns-ideologie]
+scope:
+  de: >-
+    Die Seite erklärt, dass eine Ideologie ein Gedankengebäude darüber ist, wie die Welt ist und sein soll, und stellt vier Grundgedanken der Nationalsozialisten vor. Mit der „Rassenlehre“, die wissenschaftlich falsch ist, weil alle Menschen zu einer Art gehören, rechtfertigten sie Ausgrenzung, Gesetze und später Morde, vor allem an Jüdinnen und Juden. Die „Volksgemeinschaft“ versprach nach den Krisen der Weimarer Republik Zusammenhalt ohne Streit und Klassen, schloss aber etwa Jüdinnen und Juden, Sinti und Roma, politische Gegner und Menschen mit Behinderung aus und verfolgte sie. Nach dem „Führerprinzip“ entschied ein Anführer allein, sodass freie Wahlen, erlaubte Kritik und Gewaltenteilung wegfielen. „Lebensraum“ meinte, dass Deutschland mit der Behauptung von Platzmangel Land im Osten erobern sollte, was in den Krieg führte. Punkt 4 des NSDAP-Parteiprogramms von 1920 zeigt als Quelle, dass Juden schon damals wegen der Forderung nach „deutschem Blut“ nicht dazugehören und keine Staatsbürger sein sollten. Diese Quelle ist ein Überrest, der die Absicht der Partei zeigt, nicht ihr späteres Handeln.
+  en: >-
+    The page explains that an ideology is a system of ideas about how the world is and should be, and presents four basic ideas of the Nazis. With “racial doctrine”, which is scientifically false because all people belong to one species, they justified exclusion, laws and later murder, above all of Jewish people. The “people's community” promised unity without quarrels and classes after the crises of the Weimar Republic, but it excluded and persecuted for example Jews, Sinti and Roma, political opponents and people with disabilities. Under the “leader principle” one leader decided alone, so free elections, permitted criticism and separation of powers disappeared. “Living space” meant that Germany, claiming a lack of room, was to conquer land in the east, which led to war. Point 4 of the Nazi Party programme of 1920 shows as a source that Jews were already then not to belong or be citizens, because “German blood” was demanded. This source is remains that show the party's aim, not its later actions.
 blocks:
   - type: section
     id: einstieg
@@ -269,20 +274,6 @@ blocks:
           en: Which statements about “racial doctrine” are true?
         options:
           - text:
-              de: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.
-              en: It is scientifically untenable, because all people belong to one species.
-            correct: true
-            info:
-              de: Die Biologie kennt keine „Menschenrassen“ mit unterschiedlichem Wert.
-              en: Biology knows no human “races” of different value.
-          - text:
-              de: Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen.
-              en: The Nazis used it to justify persecuting groups of people.
-            correct: true
-            info:
-              de: Mit ihr rechtfertigten sie die Gesetze gegen Jüdinnen und Juden und später die Morde.
-              en: They used it to justify the laws against Jews and later the murders.
-          - text:
               de: Sie wurde 1933 von den Nationalsozialisten neu erfunden.
               en: It was newly invented by the Nazis in 1933.
             correct: false
@@ -296,6 +287,20 @@ blocks:
             info:
               de: Sie klang wissenschaftlich, weil sie solche Wörter benutzte. Einer Prüfung hielt sie aber nicht stand.
               en: It sounded scientific because it used such words. But it did not stand up to examination.
+          - text:
+              de: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.
+              en: It is scientifically untenable, because all people belong to one species.
+            correct: true
+            info:
+              de: Die Biologie kennt keine „Menschenrassen“ mit unterschiedlichem Wert.
+              en: Biology knows no human “races” of different value.
+          - text:
+              de: Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen.
+              en: The Nazis used it to justify persecuting groups of people.
+            correct: true
+            info:
+              de: Mit ihr rechtfertigten sie die Gesetze gegen Jüdinnen und Juden und später die Morde.
+              en: They used it to justify the laws against Jews and later the murders.
         explanation:
           de: "Der Gedanke war alt. Neu waren die Folgen, weil der NS-Staat ihn zur Grundlage seiner Gesetze machte."
           en: "The idea was old. The consequences were new because the Nazi state made it the basis of its laws."
@@ -315,19 +320,19 @@ blocks:
           en: The staircase in the first chapter shows the path into dictatorship. Why does the “leader principle” fit it?
         options:
           - text:
-              de: Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde.
-              en: Elections, Reichstag and parties lost their power, so that orders came from above.
-            correct: true
-            info:
-              de: Die durchgestrichenen Pfeile zeigen die Kontrollen, die wegfielen. Genau solche Kontrollen lehnte das Prinzip ab.
-              en: The crossed-out arrows show the controls that disappeared. The principle rejected exactly such controls.
-          - text:
               de: Der Reichspräsident bekam mehr Rechte, sodass er den Reichskanzler Hitler kontrollierte.
               en: The Reich President gained more rights, so that he controlled Reich chancellor Hitler.
             correct: false
             info:
               de: "Im Gegenteil: 1934 wurde das Amt des Reichspräsidenten mit dem des Reichskanzlers vereinigt."
               en: "On the contrary: in 1934 the office of Reich President was combined with that of Reich chancellor."
+          - text:
+              de: Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde.
+              en: Elections, Reichstag and parties lost their power, so that orders came from above.
+            correct: true
+            info:
+              de: Die durchgestrichenen Pfeile zeigen die Kontrollen, die wegfielen. Genau solche Kontrollen lehnte das Prinzip ab.
+              en: The crossed-out arrows show the controls that disappeared. The principle rejected exactly such controls.
           - text:
               de: Der Reichstag bekam das Recht, Hitler abzusetzen, sodass er die Befehle prüfte.
               en: The Reichstag gained the right to remove Hitler, so that it checked the orders.

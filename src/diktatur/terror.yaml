@@ -6,6 +6,19 @@ description:
   de: Wie der NS-Staat seine politischen Gegner mit SA, Gestapo und Konzentrationslagern verfolgte. Als Beispiel dient das Leben von Wilhelm Leuschner.
   en: How the Nazi state persecuted its political opponents with the SA, the Gestapo and concentration camps. The life of Wilhelm Leuschner serves as an example.
 competencies: [terror-und-verfolgung]
+scope:
+  de: |
+    Verfolgung politischer Gegner im nationalsozialistischen Staat: Gewalt sollte die Macht sichern, Gegner ausschalten und die übrige Bevölkerung einschüchtern, sodass viele aus Angst um sich und ihre Familie schwiegen.
+    Anfangs griff 1933 vor allem die SA, die Kampftruppe der NSDAP, Menschen auf der Straße an, wobei der Staat sie gewähren ließ; die dauerhafte Verfolgung lag später hauptsächlich bei SS und Gestapo (Geheime Staatspolizei, ab April 1933).
+    Weil die Verordnung zum Schutz von Volk und Staat vom 28. Februar 1933 Grundrechte aufgehoben hatte, konnte die Polizei Menschen ohne Gerichtsurteil und unbefristet in „Schutzhaft“ nehmen, ein irreführender Name, denn die Haft schützte niemanden.
+    Ab dem 22. März 1933 bestand das Konzentrationslager Dachau bei München, zuerst für Kommunisten, Sozialdemokraten und Gewerkschafter; bis Ende 1933 waren nach Schätzungen bis zu rund 100 000 Menschen inhaftiert, und später wurden Konzentrationslager auch Orte des Massenmords.
+    Als Beispiel dient Wilhelm Leuschner, 1890 geboren, Holzbildhauer, Gewerkschafter, Sozialdemokrat und hessischer Innenminister: 1933 verhaftet und in Börgermoor und Lichtenburg gefangen, 1934 entlassen, dann im Widerstandskreis hinter dem Anschlag vom 20. Juli 1944 und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
+  en: |
+    Persecution of political opponents in the Nazi state: violence was meant to secure power, remove opponents and frighten everyone else, so that many kept quiet out of fear for themselves and their families.
+    At first, in 1933, it was mainly the SA, the Nazi Party's fighting force, that attacked people on the street while the state let it happen; later lasting persecution lay chiefly with the SS and the Gestapo (secret state police, from April 1933).
+    Because the decree for the protection of people and state of 28 February 1933 had suspended basic rights, the police could hold people without a court verdict and without a time limit in "protective custody", a misleading name, since the imprisonment protected nobody.
+    From 22 March 1933 there was the Dachau concentration camp near Munich, at first for communists, social democrats and trade unionists; by the end of 1933 an estimated up to 100,000 or so people had been imprisoned, and later concentration camps also became places of mass murder.
+    The example is Wilhelm Leuschner, born in 1890, a wood carver, trade unionist, social democrat and interior minister of Hesse: arrested in 1933 and held in Börgermoor and Lichtenburg, released in 1934, then part of the resistance circle behind the attack of 20 July 1944, and executed in Berlin-Plötzensee on 29 September 1944.
 blocks:
   - type: section
     id: einstieg
@@ -173,13 +186,6 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Sie erlaubte, die persönliche Freiheit stärker einzuschränken, als die Gesetze es sonst zuließen.
-              en: It allowed personal liberty to be restricted further than the law otherwise permitted.
-            correct: true
-            info:
-              de: Deshalb konnte die Polizei Menschen einsperren, ohne dass ein Gericht darüber entschied.
-              en: So the police could lock people up without a court deciding on it.
-          - text:
               de: Sie verlangte, dass ein Richter jede Verhaftung vorher genehmigen musste.
               en: It required that a judge approve every arrest beforehand.
             correct: false
@@ -193,6 +199,13 @@ blocks:
             info:
               de: Die „Schutzhaft“ traf gerade Menschen, die kein Gericht verurteilt hatte.
               en: “Protective custody” hit precisely people whom no court had convicted.
+          - text:
+              de: Sie erlaubte, die persönliche Freiheit stärker einzuschränken, als die Gesetze es sonst zuließen.
+              en: It allowed personal liberty to be restricted further than the law otherwise permitted.
+            correct: true
+            info:
+              de: Deshalb konnte die Polizei Menschen einsperren, ohne dass ein Gericht darüber entschied.
+              en: So the police could lock people up without a court deciding on it.
           - text:
               de: Sie beschränkte die Rechte der Polizei und stärkte die Gerichte.
               en: It limited the rights of the police and strengthened the courts.
@@ -242,20 +255,6 @@ blocks:
           en: What did the Nazis want to achieve with the terror against political opponents? Choose all correct aims.
         options:
           - text:
-              de: Gegner auszuschalten, bevor sie sich organisieren konnten.
-              en: To eliminate opponents before they could organise.
-            correct: true
-            info:
-              de: Kommunisten, Sozialdemokraten und Gewerkschafter wurden zuerst verhaftet.
-              en: Communists, social democrats and trade unionists were arrested first.
-          - text:
-              de: Alle anderen einzuschüchtern, damit sie schwiegen.
-              en: To intimidate everyone else so that they kept quiet.
-            correct: true
-            info:
-              de: Auch wer nicht verhaftet wurde, hatte Angst vor der Haft und schwieg deshalb eher.
-              en: Even people who were not arrested feared prison and so were more likely to keep quiet.
-          - text:
               de: Die Bevölkerung vor der Gefahr durch Verbrecher zu schützen.
               en: To protect the population from a danger from criminals.
             correct: false
@@ -263,12 +262,26 @@ blocks:
               de: Vom Schutz sprach nur das Wort „Schutzhaft“. Verfolgt wurden diese Menschen wegen ihrer politischen Überzeugung.
               en: Only the words “protective custody” spoke of protection. These people were persecuted for their political beliefs.
           - text:
+              de: Gegner auszuschalten, bevor sie sich organisieren konnten.
+              en: To eliminate opponents before they could organise.
+            correct: true
+            info:
+              de: Kommunisten, Sozialdemokraten und Gewerkschafter wurden zuerst verhaftet.
+              en: Communists, social democrats and trade unionists were arrested first.
+          - text:
               de: Nach einem Gerichtsurteil Strafen zu vollziehen.
               en: To carry out sentences after a court verdict.
             correct: false
             info:
               de: Die „Schutzhaft“ kam gerade ohne Urteil aus.
               en: “Protective custody” worked precisely without a verdict.
+          - text:
+              de: Alle anderen einzuschüchtern, damit sie schwiegen.
+              en: To intimidate everyone else so that they kept quiet.
+            correct: true
+            info:
+              de: Auch wer nicht verhaftet wurde, hatte Angst vor der Haft und schwieg deshalb eher.
+              en: Even people who were not arrested feared prison and so were more likely to keep quiet.
         explanation:
           de: "Terror wirkt doppelt: Er trifft die Verfolgten, und er macht allen Angst, die zusehen."
           en: "Terror works twice: it hits the persecuted, and it frightens everyone who watches."

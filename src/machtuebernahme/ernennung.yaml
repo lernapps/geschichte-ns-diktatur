@@ -6,6 +6,11 @@ description:
   de: Wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Er stürzte niemanden, sondern wurde ernannt.
   en: How Adolf Hitler became Reich chancellor on 30 January 1933. He did not overthrow anyone, he was appointed.
 competencies: [machtuebernahme-1933]
+scope:
+  de: |
+    Am 30. Januar 1933 machte Reichspräsident Hindenburg Adolf Hitler, den Chef der demokratiefeindlichen NSDAP, zum Reichskanzler; Artikel 53 der Reichsverfassung erlaubte das, ein Umsturz war es nicht, weshalb man von Machtübernahme oder Machtübertragung spricht und das Täterwort „Machtergreifung“ kritisch sieht. Zur Vorgeschichte gehören die Wirtschaftskrise, der Wahlerfolg der NSDAP im Juli 1932 (etwa 37 %), ihre Verluste im November 1932 (etwa 33 %) und das Scheitern der Regierungen Papen und Schleicher, die keine Mehrheit hatten. Hindenburg hatte Hitler lange abgelehnt, wünschte sich aber eine stabile rechte Regierung ohne SPD und KPD. Berater wie Papen, der selbst wieder mitregieren wollte, drängten ihn, und die Konservativen wollten Hitlers Wählerschaft für ihre Ziele nutzen. Weil im Kabinett nur drei Nationalsozialisten saßen (darunter Innenminister Frick), während Papen als Vizekanzler und Hugenberg als Wirtschaftsminister zu den Konservativen zählten, glaubten diese, Hitler „einrahmen“, also lenken zu können, was ein schwerer Irrtum war. Die Ernennung gilt als erste Stufe der Treppe in die Diktatur, obwohl die Verfassung an diesem Tag noch vollständig galt. Die Quelle Artikel 53 wird als Überrest eingeordnet, im Unterschied zur Tradition, die für die spätere Erinnerung verfasst wird.
+  en: |
+    On 30 January 1933 Reich President Hindenburg made Adolf Hitler, leader of the anti-democratic Nazi Party, Reich chancellor; Article 53 of the Reich constitution allowed this and it was not a coup, so people speak of a takeover or transfer of power and treat the perpetrators' word "Machtergreifung" critically. The background includes the economic crisis, the Nazi election success of July 1932 (about 37 %), its losses in November 1932 (about 33 %) and the failure of the Papen and Schleicher governments, which had no majority. Hindenburg had long rejected Hitler but wanted a stable right-wing government without the SPD and KPD. Advisers such as Papen, who wanted to govern again, pushed him, and the conservatives wanted to use Hitler's voters for their own aims. Because only three Nazis sat in the cabinet (among them interior minister Frick), while Vice-chancellor Papen and economics minister Hugenberg were conservatives, these men believed they could "box Hitler in", that is steer him, which was a grave mistake. The appointment counts as the first step of the staircase into dictatorship, although the constitution still applied in full that day. Article 53 as a source is classed as remains, unlike tradition, which is written for later memory.
 blocks:
   - type: section
     id: einstieg
@@ -230,19 +235,19 @@ blocks:
             licence: gemeinfrei
         options:
           - text:
-              de: Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
-              en: The Reich President could appoint the Reich chancellor, and a vote of the Reichstag was not required for it.
-            correct: true
-            info:
-              de: Der Artikel nennt nur den Reichspräsidenten. Der Reichstag konnte einen Reichskanzler erst danach stürzen.
-              en: The article names only the Reich President. The Reichstag could topple a Reich chancellor only afterwards.
-          - text:
               de: Der Reichspräsident durfte nur einen Reichskanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte.
               en: The Reich President could only appoint a Reich chancellor whom the Reichstag had first elected by a majority.
             correct: false
             info:
               de: Davon steht nichts im Artikel. Der Reichstag wählte den Reichskanzler nicht.
               en: The article says nothing of the kind. The Reich chancellor was not elected by the Reichstag.
+          - text:
+              de: Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
+              en: The Reich President could appoint the Reich chancellor, and a vote of the Reichstag was not required for it.
+            correct: true
+            info:
+              de: Der Artikel nennt nur den Reichspräsidenten. Der Reichstag konnte einen Reichskanzler erst danach stürzen.
+              en: The article names only the Reich President. The Reichstag could topple a Reich chancellor only afterwards.
           - text:
               de: Der Reichspräsident durfte nur einen Reichskanzler ernennen, der Mitglied der stärksten Partei war.
               en: The Reich President could only appoint a Reich chancellor who belonged to the strongest party.
@@ -297,13 +302,6 @@ blocks:
               de: Dieser Plan („Einrahmung“) erklärt, warum im Kabinett so viele Konservative saßen.
               en: This plan ("boxing in") explains why there were so many conservatives in the cabinet.
           - text:
-              de: Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung.
-              en: No other government found a majority in the Reichstag, and emergency decrees alone were no solution.
-            correct: true
-            info:
-              de: Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
-              en: The presidential cabinets of Franz von Papen and his successor Kurt von Schleicher had failed.
-          - text:
               de: Die NSDAP hatte im November 1932 die absolute Mehrheit der Sitze im Reichstag gewonnen.
               en: The Nazi Party had won an absolute majority of the seats in the Reichstag in November 1932.
             correct: false
@@ -317,6 +315,13 @@ blocks:
             info:
               de: Hindenburg lehnte Hitler lange ab. Erst der Druck seiner Berater Ende Januar 1933 änderte das.
               en: Hindenburg rejected Hitler for a long time. Only the pressure of his advisers in late January 1933 changed that.
+          - text:
+              de: Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung.
+              en: No other government found a majority in the Reichstag, and emergency decrees alone were no solution.
+            correct: true
+            info:
+              de: Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
+              en: The presidential cabinets of Franz von Papen and his successor Kurt von Schleicher had failed.
         explanation:
           de: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer Hitler für kontrollierbar hielten.
           en: The appointment had several causes. What mattered was that influential men thought Hitler could be controlled.
