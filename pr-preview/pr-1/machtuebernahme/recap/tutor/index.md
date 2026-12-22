@@ -39,17 +39,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/scheitern-von-weimar/
 
-Was du aus der Weimarer Republik brauchst, bevor die Demokratie 1933 endet.
+Was du über die Weimarer Republik wissen musst, um das Ende der Demokratie 1933 zu verstehen.
 
-Kannst du das schon? **Ich kann mehrere Ursachen für das Scheitern der Weimarer Republik nennen und gewichten.** Wenn nicht, schau in die App zur [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/). Hier kurz, was du für 1933 brauchst:
+Kannst du das schon? **Ich kann mehrere Ursachen für das Scheitern der Weimarer Republik nennen und gewichten.** Wenn nicht, schau in die App zur [Weimarer Republik](https://lernapps.net/geschichte-weimarer-republik/). Hier steht kurz, was du für 1933 brauchst:
 
-- Die Verfassung von 1919 verteilte die Macht. Das Volk wählte den **Reichstag** und den **Reichspräsidenten**. Der Präsident ernannte den Reichskanzler und konnte ihn entlassen. Der Reichstag konnte den Kanzler stürzen.
-- Artikel 48 erlaubte dem Präsidenten **Notverordnungen**. Der Reichstag konnte sie aufheben.
-- Ab 1930 regierten Kanzler ohne Mehrheit im Reichstag mit solchen Notverordnungen. Das nennt man **Präsidialkabinette**.
-- Dazu kamen die Weltwirtschaftskrise mit etwa sechs Millionen Arbeitslosen und viele Menschen, die die Demokratie ablehnten.
+- **Geteilte Macht:** Die Verfassung von 1919 verteilte die Macht, damit niemand allein bestimmen konnte. Das Volk wählte den **Reichstag** (das Parlament) und den **Reichspräsidenten**. Der Reichspräsident ernannte den Reichskanzler und konnte ihn entlassen. Der Reichstag konnte den Reichskanzler stürzen.
+- **Notverordnungen:** Artikel 48 erlaubte dem Reichspräsidenten, in einer Notlage Regeln ohne den Reichstag zu erlassen. Der Reichstag konnte diese **Notverordnungen** aber aufheben.
+- **Präsidialkabinette:** Ab 1930 fanden die Regierungen keine Mehrheit mehr im Reichstag. Deshalb regierten die Reichskanzler mit Notverordnungen des Reichspräsidenten.
+- **Krise:** In der Weltwirtschaftskrise waren etwa sechs Millionen Menschen arbeitslos. Viele Menschen lehnten die Demokratie ab.
 
-Interaktiv: Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben.
+Wer konnte nach der Verfassung wen wählen, ernennen oder stürzen? Darauf antwortet das Schaubild.
+
+Interaktiv: Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Reichskanzler stürzen und Notverordnungen aufheben.
 
 Kurztest: Wer konnte nach der Verfassung von 1919 einen Reichskanzler entlassen?
-- Der Reichspräsident, und der Reichstag konnte ihn stürzen. ✓: Beide hatten ein Mittel gegen den Kanzler. Das schützte vor zu viel Macht an einer Stelle.
-- Nur das Volk in einer Volksabstimmung.: Das Volk wählte, entließ aber keinen Kanzler direkt.
+- Der Reichspräsident, und der Reichstag konnte ihn stürzen. ✓: Beide hatten ein Mittel gegen den Reichskanzler. So sollte niemand zu viel Macht bekommen.
+- Das Volk, und zwar durch eine Volksabstimmung über den Reichskanzler.: Das Volk wählte den Reichstag und den Reichspräsidenten. Einen Reichskanzler konnte es aber nicht selbst entlassen.

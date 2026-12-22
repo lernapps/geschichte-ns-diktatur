@@ -39,42 +39,50 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Alltag im NS-Staat“
 
-Wie Menschen im Alltag der NS-Diktatur lebten, zwischen Begeisterung, Mitmachen, Wegsehen, Angst und Verfolgung.
+Wie Menschen im Alltag der NS-Diktatur lebten. Manche waren begeistert, machten mit oder sahen weg, andere hatten Angst und wurden verfolgt.
 
 ### Ein Alltag mit vielen Gesichtern
 
-Auf dieser Seite kannst du beschreiben, wie Menschen im Alltag der NS-Diktatur lebten, zwischen Begeisterung, Mitmachen, Angst und Verfolgung. Du weißt schon, dass der Staat alles lenken wollte, aber nicht jedes Leben vollständig lenkte.
+Auf dieser Seite lernst du zu beschreiben, wie Menschen im Alltag der NS-Diktatur lebten. NS ist die Abkürzung für „nationalsozialistisch“. Du weißt schon, dass der Staat alles lenken wollte, aber nicht jedes Leben vollständig lenkte.
 
-Es gab nicht einen NS-Alltag. Für die einen war es eine Zeit mit Arbeit und Gemeinschaft. Die amtlich gezählte Arbeitslosigkeit sank von etwa sechs Millionen im Januar 1933 auf unter eine Million 1938. Die Zahlen sind beschönigt, denn viele wurden nicht mitgezählt. Es gab Freizeitangebote wie „Kraft durch Freude“ (Freizeit- und Reiseangebote der Arbeitsfront). Kinder und Jugendliche kamen in die Hitler-Jugend (HJ) und den Bund Deutscher Mädel (BDM). Für andere war es eine Zeit der Angst, der Ausgrenzung und der Verfolgung, etwa für Jüdinnen und Juden (mehr in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/)) und für politische Gegner.
+Den einen Alltag gab es nicht. Für die einen war es eine Zeit mit Arbeit und Gemeinschaft. Diese Gemeinschaft schloss aber andere Menschen aus. Die amtlich gezählte Arbeitslosigkeit sank von etwa sechs Millionen im Januar 1933 auf unter eine Million 1938. Die Zahlen sind aber beschönigt, denn viele Arbeitslose wurden nicht mitgezählt. Wer wieder Arbeit hatte, war oft zufrieden. Manche unterstützten deshalb den Staat, obwohl er zugleich Menschen verfolgte.
+
+Der Staat warb auch mit Freizeit. „Kraft durch Freude“ bot Freizeit und Reisen an. Dahinter stand die Arbeitsfront, der NS-Verband anstelle der Gewerkschaften. Kinder und Jugendliche kamen in die Hitler-Jugend (HJ) und den Bund Deutscher Mädel (BDM). Viele gingen gern hin, weil es dort Fahrten, Lieder und Gemeinschaft gab.
+
+Für andere war es eine Zeit der Angst, der Ausgrenzung und der Verfolgung. Das galt besonders für Jüdinnen und Juden (mehr in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/)) und für politische Gegner.
+
+Wie fühlten sich Menschen bei der Arbeit? Darüber berichtete die Sopade. So hieß die Leitung der SPD, die ins Ausland geflohen war.
 
 > Die Stimmung in den Betrieben ist gedrückt. [...] Jetzt geht man schon deshalb schweren Herzens in die Fabrik, weil man immer fürchten muss, ein Wort zuviel zu sagen und sich in die Nesseln zu setzen. Auf dem ganzen Leben lastet ein Druck.
 >
 > – Sopade, Deutschland-Bericht, Mitteldeutschland, 1938
 
+Wer schrieb diesen Bericht, und wozu? Das zeigt das Quellenkärtchen.
+
 Quellenkärtchen: Sopade-Bericht von 1938:
-- Was? | Ein Stimmungsbericht aus einem Betrieb.
-- Wer? | Vertrauensleute der Sozialdemokraten im Exil, ohne Namen.
+- Was? | Ein Bericht über die Stimmung in Betrieben.
+- Wer? | Vertrauensleute der Sozialdemokraten im Exil. Ihre Namen fehlen.
 - Wann? | September 1938.
 - Für wen? | Für die Parteiführung im Ausland und die Öffentlichkeit dort.
-- Warum? | Sie sollten über die Lage in Deutschland informieren und betonten Unzufriedenheit.
-- Überrest oder Tradition? | Überrest, ein Bericht der Zeit. Er ist keine Umfrage unter allen Deutschen.
+- Warum? | Die Sopade wollte über die Lage in Deutschland informieren. Als Gegnerin des NS-Staats betonte sie die Unzufriedenheit.
+- Überrest oder Tradition? | Überrest, denn der Bericht stammt aus der Zeit selbst. Er ist aber keine Umfrage unter allen Deutschen.
 
-Ein Gesetz von 1936 machte die Hitler-Jugend zur Staatsjugend:
+Der NS-Staat wollte die Jugend in seinem Sinne erziehen. Deshalb machte ein Gesetz von 1936 die Hitler-Jugend zur Jugendorganisation des Staates:
 
 > Die gesamte deutsche Jugend innerhalb des Reichsgebietes ist in der Hitler-Jugend zusammengefaßt.
 >
 > – Reichsregierung, Gesetz über die Hitler-Jugend, § 1, 1936
 
-### Vier Möglichkeiten, sich zu verhalten
+### Vier Arten, sich zu verhalten
 
-Historikerinnen und Historiker unterscheiden, wie Menschen sich verhielten:
+Wie verhielten sich die Menschen, und warum? Historikerinnen und Historiker unterscheiden vier Haltungen:
 
-- **Mitmachen:** in eine Organisation eintreten, Begeisterung zeigen, Befehle ausführen.
-- **Wegsehen:** nicht hinsehen und nicht fragen, wenn Nachbarn verschwanden.
-- **Helfen:** Verfolgte unterstützen, verstecken, warnen. Das kann zugleich Widerstand sein.
-- **Widerstehen:** gegen den Staat handeln, zum Beispiel mit Flugblättern.
+- **Mitmachen:** in eine Organisation eintreten, Begeisterung zeigen, Befehle ausführen. Manche waren überzeugt, andere wollten dazugehören oder Nachteile vermeiden. So stützten sie den NS-Staat.
+- **Wegsehen:** nicht hinsehen und nicht fragen, wenn Nachbarn verschwanden. Viele hatten Angst, selbst verfolgt zu werden. Ihr Schweigen half aber den Verfolgern.
+- **Helfen:** Verfolgte unterstützen, verstecken oder warnen. Wer half, tat es zum Beispiel aus Mitgefühl oder Überzeugung, trotz der Gefahr. Helfen kann zugleich Widerstand sein.
+- **Widerstehen:** gegen den Staat handeln, zum Beispiel mit Flugblättern, weil man sein Unrecht nicht hinnehmen wollte.
 
-Die Spielräume waren sehr verschieden. Für Verfolgte waren sie klein. Wer nicht verfolgt wurde, konnte öfter wählen, trug aber auch Verantwortung für seine Wahl. Die Haltungen gingen ineinander über, und viele wechselten sie im Lauf der Zeit.
+Nicht alle konnten gleich frei wählen. Für Verfolgte war der Spielraum klein. Wer nicht verfolgt wurde, konnte öfter wählen und trug deshalb auch Verantwortung für seine Wahl. Die Haltungen gingen ineinander über, und viele Menschen wechselten sie im Lauf der Zeit.
 
 ### Übung
 
@@ -92,68 +100,68 @@ Die Spielräume waren sehr verschieden. Für Verfolgte waren sie klein. Wer nich
 
 ### Aufgabe sopade-schluss
 
-- Aufgabe: Was kannst du aus dem Sopade-Bericht am ehesten schließen?
+- Aufgabe: Was kannst du aus dem Bericht der Sopade am ehesten schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des Regimes. – Das Kärtchen nennt den Absender und seine Absicht. Beides gehört zur Einordnung.
-  - ✗ Fast alle Menschen in Deutschland waren 1938 mit dem Regime unzufrieden. – Der Bericht betont Unzufriedenheit. Viele Menschen waren zugleich zufrieden oder begeistert.
-  - ✗ Der Bericht sagt nichts Verlässliches, weil Gegner ihn geschrieben haben. – Auch eine parteiliche Quelle zeigt etwas, hier die Angst vor dem freien Wort.
-  - ✗ Die Menschen standen hinter dem Regime, denn offen beschwerte sich niemand. – Der Bericht sagt gerade, dass Beschweren gefährlich war.
-- Lösung: Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des Regimes.
-- Erklärung: Quellenkritik heißt, den Bericht ernst zu nehmen und seine Grenzen zu kennen.
+  - ✓ Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des NS-Staats. – Das Quellenkärtchen nennt, wer berichtete und wozu. Beides musst du beim Urteil bedenken.
+  - ✗ Die Mehrheit der Arbeiter lehnte den NS-Staat ab, denn der Bericht kommt aus Betrieben. – Der Bericht ist keine Umfrage, und die Gegner des NS-Staats betonten die Unzufriedenheit.
+  - ✗ Die Angst war wohl erfunden, denn der Bericht kommt von Gegnern des NS-Staats. – Parteiisch heißt nicht erfunden. Auch eine parteiische Quelle kann etwas Wahres zeigen.
+  - ✗ Die Arbeiter planten Widerstand, denn sie gingen nur noch ungern in die Fabrik. – Der Bericht nennt Angst und Druck, aber keinen Plan für Widerstand.
+- Lösung: Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des NS-Staats.
+- Erklärung: Eine Quelle zu prüfen heißt, den Bericht ernst zu nehmen und zugleich seine Grenzen zu kennen.
 - Link: [../?via=tutor#sopade-schluss](../?via=tutor#sopade-schluss)
 
 ### Aufgabe haltungen-beispiele
 
 - Aufgabe: Ordne jeder Haltung ein Beispiel zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Mitmachen – Man tritt in die HJ ein und fährt mit auf Fahrt.; Wegsehen – Man fragt nicht, wohin die Nachbarn verschwunden sind.; Helfen – Man versteckt einen Verfolgten.; Widerstehen – Man verteilt heimlich Flugblätter gegen das Regime.
-- Erklärung: Die Haltungen unterscheiden sich in dem, was Menschen taten oder ließen.
+- Lösung: Mitmachen – Man tritt in die HJ ein und macht ihre Ausflüge mit.; Wegsehen – Man fragt nicht, wohin die Nachbarn verschwunden sind.; Helfen – Man versteckt einen Verfolgten.; Widerstehen – Man verteilt heimlich Flugblätter gegen den NS-Staat.
+- Erklärung: Die Haltungen unterscheiden sich darin, was Menschen taten oder nicht taten.
 - Link: [../?via=tutor#haltungen-beispiele](../?via=tutor#haltungen-beispiele)
 
 ### Aufgabe spielraeume
 
-- Aufgabe: Welche Aussagen über die Handlungsspielräume sind gut begründet?
+- Aufgabe: Wie viel Spielraum hatten die Menschen? Welche Aussagen sind gut begründet?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Spielräume waren sehr verschieden, für Verfolgte waren sie am kleinsten. – Wer verfolgt wurde, hatte oft keine Wahl, wie er lebte.
-  - ✓ Mitmachen und Wegsehen waren oft Entscheidungen und nicht nur Zwang. – Viele hätten anders handeln können, auch wenn es Mut kostete.
-  - ✗ Wer nicht mitmachte, wurde immer sofort getötet. – Die Folgen reichten von Nachteilen bis zu Haft. Sie waren nicht immer gleich.
-  - ✗ Alle Menschen hatten gleich große Handlungsspielräume. – Alter, Herkunft und Verfolgung machten einen großen Unterschied.
-- Lösung: Die Spielräume waren sehr verschieden, für Verfolgte waren sie am kleinsten.; Mitmachen und Wegsehen waren oft Entscheidungen und nicht nur Zwang.
+  - ✓ Die Spielräume waren sehr verschieden, und Verfolgte hatten den kleinsten. – Wer verfolgt wurde, hatte oft keine Wahl, wie er lebte.
+  - ✓ Mitmachen und Wegsehen waren oft eigene Entscheidungen und nicht nur Zwang. – Viele hätten anders handeln können, auch wenn es Mut kostete.
+  - ✗ Wer nicht verfolgt wurde, musste mitmachen und konnte sich nicht entziehen. – Viele konnten wählen, auch wenn eine Wahl Nachteile bringen konnte.
+  - ✗ Wer Verfolgten half, ging kaum ein Risiko ein, solange er nicht öffentlich sprach. – Auch heimliche Hilfe war gefährlich.
+- Lösung: Die Spielräume waren sehr verschieden, und Verfolgte hatten den kleinsten.; Mitmachen und Wegsehen waren oft eigene Entscheidungen und nicht nur Zwang.
 - Erklärung: Ein Urteil über Verhalten braucht beides: Wie groß war der Spielraum, und was tat der Mensch damit?
 - Link: [../?via=tutor#spielraeume](../?via=tutor#spielraeume)
 
 ### Aufgabe wissen
 
-- Aufgabe: Nach dem Krieg sagten viele Menschen, sie hätten von allem nichts wissen können. Welche Beobachtung aus dem Sopade-Bericht spricht dagegen, dass man von der Gewalt des Staates nichts merkte?
+- Aufgabe: Nach dem Krieg sagten viele: „Wir haben nichts gewusst.“ Welche Beobachtung zeigt, dass Menschen den Druck des Staates bemerkten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen fürchteten, durch ein falsches Wort Ärger zu bekommen. Sie spürten den Druck. – Wer Angst vor Folgen hat, weiß, dass es sie gibt. Das ist noch kein Wissen über Lager und Morde.
-  - ✗ Die Arbeitslosigkeit sank von sechs Millionen auf unter eine Million. – Das sagt nichts über Gewalt, nur über Arbeit.
-  - ✗ Der Volksempfänger war billig und weit verbreitet. – Er zeigt Propaganda, nicht Wissen über Gewalt.
-  - ✗ Die HJ organisierte Ausflüge und Lieder. – Das gehört zur Anziehungskraft des Staates, nicht zum Wissen über Terror.
-- Lösung: Menschen fürchteten, durch ein falsches Wort Ärger zu bekommen. Sie spürten den Druck.
-- Erklärung: Wie viel Einzelne wussten, war verschieden. Viele wussten genug, um zu merken, dass Widerspruch gefährlich war.
+  - ✓ Menschen fürchteten, durch ein Wort zu viel Ärger zu bekommen. – Wer Angst vor Folgen hat, weiß, dass es sie gibt. Das heißt aber noch nicht, dass er von Lagern und Morden wusste.
+  - ✗ Die gezählte Arbeitslosigkeit sank bis 1938 auf unter eine Million. – Das sagt nichts über Gewalt, nur über Arbeit.
+  - ✗ Den Volksempfänger, ein billiges Radio, hatten viele zu Hause. – Das Radio diente der Propaganda. Über Wissen von Gewalt sagt es nichts.
+  - ✗ Die HJ lockte viele Jugendliche mit Ausflügen und Liedern. – Das zeigt, warum der Staat viele anzog. Über Wissen vom Terror sagt es nichts.
+- Lösung: Menschen fürchteten, durch ein Wort zu viel Ärger zu bekommen.
+- Erklärung: Nicht alle wussten gleich viel. Aber viele wussten genug, um zu merken, dass Widerspruch gefährlich war.
 - Link: [../?via=tutor#wissen](../?via=tutor#wissen)
 
 ### Aufgabe hj-gesetz
 
-- Aufgabe: Was zeigt § 1 des Gesetzes über die Hitler-Jugend über den Anspruch des Staates?
+- Aufgabe: Was verrät § 1 des Gesetzes über die Hitler-Jugend darüber, was der Staat wollte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige. – Das Wort „gesamte“ zeigt den totalen Anspruch. Wie er durchgesetzt wurde, zeigen andere Quellen.
-  - ✗ Der Staat überließ die Entscheidung allein den Eltern. – Von Eltern ist im Paragrafen keine Rede.
-  - ✗ Der Staat wollte nur Jungen erfassen. – Er sagt „gesamte deutsche Jugend“. Für Mädchen gab es den BDM.
+  - ✓ Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige. – Das Wort „gesamte“ zeigt, dass der Staat alle erfassen wollte. Ob ihm das gelang, müssen andere Quellen zeigen.
+  - ✗ Der Staat überließ die Entscheidung allein den Eltern. – Von den Eltern steht in diesem Paragrafen nichts.
+  - ✗ Der Staat wollte nur Jungen erfassen. – Im Paragrafen steht „gesamte deutsche Jugend“, also auch die Mädchen. Für sie gab es den BDM.
   - ✗ Der Staat wollte, dass Jugendliche selbst über ihre Gruppe bestimmen. – Der Text sagt, dass alle in der HJ zusammengefasst werden.
 - Lösung: Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige.
-- Erklärung: Der Anspruch war total. Wie viele Jugendliche sich begeistern ließen und wie viele auswichen, ist eine andere Frage.
+- Erklärung: Der Staat wollte die ganze Jugend. Wie viele Jugendliche begeistert waren und wie viele sich entzogen, ist eine andere Frage.
 - Link: [../?via=tutor#hj-gesetz](../?via=tutor#hj-gesetz)
 
 ### Aufgabe einheit
 
-- Aufgabe: Alle Menschen im NS-Staat erlebten den Alltag auf dieselbe Weise.
+- Aufgabe: Wer 1938 wieder Arbeit hatte, lebte im NS-Staat ohne Druck.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Für manche brachte die Zeit Arbeit und Gemeinschaft, für andere Angst und Verfolgung. Deshalb braucht jede Quelle ihr Kärtchen.
+- Erklärung: Die Sopade berichtete 1938 aus Betrieben von gedrückter Stimmung, also von Menschen mit Arbeit. Weil die Sopade den NS-Staat ablehnte, musst du auch fragen, wer berichtet und wozu.
 - Link: [../?via=tutor#einheit](../?via=tutor#einheit)

@@ -39,17 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/scheitern-von-weimar/
 
-What you need from the Weimar Republic before democracy ends in 1933.
+What you need to know about the Weimar Republic to understand how democracy ended in 1933.
 
 Can you do this already? **I can name several causes of the collapse of the Weimar Republic and weigh them.** If not, look at the app on the [Weimar Republic](https://lernapps.net/geschichte-weimarer-republik/). Here is what you need for 1933 in short:
 
-- The constitution of 1919 divided power. The people elected the **Reichstag** and the **Reich President**. The president appointed the chancellor and could dismiss him. The Reichstag could topple the chancellor.
-- Article 48 allowed the president to issue **emergency decrees**. The Reichstag could cancel them.
-- From 1930 chancellors governed without a majority in the Reichstag with such decrees. These governments are called **presidential cabinets**.
-- On top came the Great Depression with about six million unemployed and many people who rejected democracy.
+- **Divided power:** The constitution of 1919 divided power so that no one could decide alone. The people elected the **Reichstag** (the parliament) and the **Reich President**. The Reich President appointed the Reich chancellor and could dismiss him. The Reichstag could topple the Reich chancellor.
+- **Emergency decrees:** Article 48 allowed the Reich President to make rules without the Reichstag in an emergency. But the Reichstag could cancel these **emergency decrees**.
+- **Presidential cabinets:** From 1930 governments no longer found a majority in the Reichstag. So the Reich chancellors governed with emergency decrees of the Reich President.
+- **Crisis:** In the Great Depression about six million people were unemployed. Many people rejected democracy.
 
-Interactive: Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the chancellor and cancel emergency decrees.
+Under the constitution, who could elect, appoint or topple whom? The diagram answers this question.
 
-Short test: Who could dismiss a chancellor under the constitution of 1919?
-- The Reich President, and the Reichstag could topple him. ✓: Both had a means against the chancellor. That protected against too much power in one place.
-- Only the people in a referendum.: The people elected but did not dismiss a chancellor directly.
+Interactive: Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Reich chancellor and cancel emergency decrees.
+
+Short test: Who could dismiss a Reich chancellor under the constitution of 1919?
+- The Reich President, and the Reichstag could topple him. ✓: Both had a means against the Reich chancellor. This was meant to stop anyone from getting too much power.
+- The people, by voting on the Reich chancellor in a referendum.: The people elected the Reichstag and the Reich President. But they could not dismiss a Reich chancellor themselves.

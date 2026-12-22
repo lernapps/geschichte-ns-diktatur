@@ -39,33 +39,37 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Terror against political opponents”
 
-How the Nazi state persecuted political opponents with the SA, the Gestapo and concentration camps, using Wilhelm Leuschner as an example.
+How the Nazi state persecuted its political opponents with the SA, the Gestapo and concentration camps. The life of Wilhelm Leuschner serves as an example.
 
-### Those who resisted
+### How the Nazi state persecuted opponents
 
 **Key question of the chapter: What did people in the Nazi state know, and what could they do?**
 
 This chapter is about violence and murder against people. The pages describe it soberly and show no pictures of the dead or the abused.
 
-On this page you can explain how the Nazi state persecuted opponents with terror, secret police and concentration camps. You already know the decree of 28 February 1933 that suspended basic rights.
+On this page you learn to explain how the Nazi state persecuted its opponents. It used terror, a secret police and concentration camps. Terror means violence that is meant to frighten people.
 
-Interactive: Timeline: terror, daily life and resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944.
+You already know the decree of 28 February 1933. It suspended basic rights. So hardly anyone could defend themselves in court against an arrest.
 
-### Terror as a means of rule
+When did the events of this chapter happen? The timeline shows it.
 
-**Who?** The **SA** ("Sturmabteilung", storm detachment) of the Nazi Party beat up and abducted opponents on the street in 1933. The **SS** ("Schutzstaffel") and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
+Interactive: Timeline: terror, daily life, resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944.
 
-**How?** The police arrested people in "protective custody". That meant imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. At first communists, social democrats and trade unionists were sent there. By the end of 1933, according to estimates by historians, up to about 100,000 people had been taken into custody, fewer depending on the count.
+### Ruling through fear
 
-**Why?** The violence was meant to eliminate opponents and to intimidate everyone else. Those who saw what happened to opponents were more likely to keep quiet.
+**Who used violence?** In 1933 the **SA** ("Sturmabteilung", storm detachment, the fighting force of the Nazi Party) beat up and abducted opponents on the street. Many SA men had already fought political opponents on the street before 1933. Now their party was in power, and the state allowed their violence. Later, mainly the **SS** ("Schutzstaffel", protection squad) and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
 
-**A life story: Wilhelm Leuschner.** He was born in 1890, was a wood carver, a trade unionist and interior minister in Hesse. In 1933 he was arrested. He was held in the camps Börgermoor and Lichtenburg. In 1934 he was released. Afterwards he helped build up the resistance. After the assassination attempt of 20 July 1944 he was arrested and executed on 29 September 1944 in Berlin-Plötzensee.
+**How were opponents locked up?** The police took people into "protective custody". This was what the Nazis called imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. The first to be sent there were communists, social democrats and trade unionists. Historians estimate that up to about 100,000 people had been locked up by the end of 1933. The exact number is not known.
 
-- **Concentration camp**: A camp into which the Nazi state locked people without a court verdict. In the early period they were mainly political opponents. Later they also became places of mass murder.
+**What was the violence for?** The Nazis wanted to secure their power. So the violence was meant to eliminate opponents and to intimidate everyone else. People who saw what happened to opponents were more likely to keep quiet, because they feared for themselves and their families.
 
-**Remember: How to classify this**
+**A life story: Wilhelm Leuschner.** Leuschner was born in 1890. He was a wood carver, a trade unionist and interior minister in Hesse. As a social democrat and trade unionist he rejected the dictatorship. In 1933 he was arrested and held in the camps Börgermoor and Lichtenburg. In 1934 he was released. In spite of the imprisonment he then helped to build up the resistance. He belonged to the resistance circle behind the attack of 20 July 1944. On that day conspirators tried to kill Hitler. Afterwards Leuschner was arrested and executed on 29 September 1944 in Berlin-Plötzensee.
 
-Account (2026): The life story rests on the German Resistance Memorial Centre (Berlin) and the Federal Agency for Civic Education. It is a retelling, not a quotation of Leuschner himself. Where you can see more: the German Resistance Memorial Centre in Berlin and the Dachau concentration camp memorial in Bavaria.
+- **Concentration camp**: A camp where the Nazi state locked people up without a court verdict. At first the prisoners were mainly political opponents. Later concentration camps also became places of mass murder.
+
+**Remember: Where the life story comes from**
+
+The life story rests on the German Resistance Memorial Centre (Berlin) and the Federal Agency for Civic Education. It retells Leuschner's life, so it is not Leuschner speaking. You can see more at the German Resistance Memorial Centre in Berlin and at the Dachau concentration camp memorial in Bavaria.
 
 ### Practice
 
@@ -82,33 +86,33 @@ Account (2026): The life story rests on the German Resistance Memorial Centre (B
 - Task: How did the decree of 28 February 1933 make “protective custody” possible?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It allowed personal liberty to be restricted even without the legal limits otherwise required. – With that the police could arrest people without a court deciding.
+  - ✓ It allowed personal liberty to be restricted further than the law otherwise permitted. – So the police could lock people up without a court deciding on it.
   - ✗ It required that a judge approve every arrest beforehand. – That was not in it. This very safeguard fell away.
-  - ✗ It allowed imprisonment only for people who had been convicted beforehand. – The imprisonment hit above all people who had never been convicted.
+  - ✗ It allowed imprisonment only for people who had been convicted beforehand. – “Protective custody” hit precisely people whom no court had convicted.
   - ✗ It limited the rights of the police and strengthened the courts. – The opposite was the case.
-- Solution: It allowed personal liberty to be restricted even without the legal limits otherwise required.
-- Explanation: The decree took away people's legal protection. That is what the word “protective custody” stood for.
+- Solution: It allowed personal liberty to be restricted further than the law otherwise permitted.
+- Explanation: The decree took away people's protection by law. So “protective custody” did not protect those arrested but put them at the mercy of the police.
 - Link: [../?via=tutor#schutzhaft](../?via=tutor#schutzhaft)
 
 ### Exercise akteure
 
-- Task: Match each body to its role in the terror.
+- Task: What role did the SA, the Gestapo and the concentration camps play in the terror? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: SA – Violence on the street in 1933.; Gestapo – Secret state police that watched and arrested opponents.; Concentration camp – Imprisonment without a court for political opponents.
-- Explanation: The bodies worked together. The police arrested, the camps held, the SA and SS used violence.
+- Solution: SA – Thugs who attacked people on the street in 1933.; Gestapo – Secret police that watched and arrested opponents.; Concentration camp – Places where opponents were locked up without a verdict.
+- Explanation: They all worked together. The Gestapo made arrests, the camps held people, and the SA and SS used violence.
 - Link: [../?via=tutor#akteure](../?via=tutor#akteure)
 
 ### Exercise ziele
 
-- Task: What was the terror against political opponents for? Choose all matching aims.
+- Task: What did the Nazis want to achieve with the terror against political opponents? Choose all correct aims.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ To eliminate opponents before they could organise. – Communists, social democrats and trade unionists were arrested first.
-  - ✓ To intimidate everyone else so that they kept quiet. – The fear of arrest also worked on people who were never arrested.
-  - ✗ To protect the population from a danger from criminals. – “Protection” was only the word. People were persecuted for their political convictions.
-  - ✗ To carry out sentences after a court verdict. – The imprisonment took place precisely without a verdict.
+  - ✓ To intimidate everyone else so that they kept quiet. – Even people who were not arrested feared prison and so were more likely to keep quiet.
+  - ✗ To protect the population from a danger from criminals. – Only the words “protective custody” spoke of protection. These people were persecuted for their political beliefs.
+  - ✗ To carry out sentences after a court verdict. – “Protective custody” worked precisely without a verdict.
 - Solution: To eliminate opponents before they could organise.; To intimidate everyone else so that they kept quiet.
-- Explanation: Terror works twice: on those affected and on everyone who watches.
+- Explanation: Terror works twice: it hits the persecuted, and it frightens everyone who watches.
 - Link: [../?via=tutor#ziele](../?via=tutor#ziele)
 
 ### Exercise leuschner-weg
@@ -116,5 +120,5 @@ Account (2026): The life story rests on the German Resistance Memorial Centre (B
 - Task: Put the stations in the life of Wilhelm Leuschner in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. He is a trade unionist and interior minister in Hesse, 2. He is arrested and locked in camps, 3. He is released and helps build up the resistance, 4. He is arrested after the failed assassination attempt on Hitler and executed
-- Explanation: First the political responsibility before 1933, then the imprisonment in 1933 and 1934, afterwards the resistance until 1944 and the execution on 29 September 1944.
+- Explanation: Before 1933 Leuschner held political office. In 1933 he was imprisoned. After his release in 1934 he nevertheless helped the resistance. He was executed on 29 September 1944.
 - Link: [../?via=tutor#leuschner-weg](../?via=tutor#leuschner-weg)

@@ -42,9 +42,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - self-assessment of the chapter
 - “What you need here”
-- “Hitler becomes chancellor” · Tasks A1, A2, A3
+- “Hitler becomes Reich chancellor” · Tasks A1, A2, A3
 - “The Enabling Act” · Tasks A4, A5, A6
-- “Gleichschaltung” · Tasks A7, A8, A9
+- “Gleichschaltung (bringing into line)” · Tasks A7, A8, A9
 
 ### Chapter “Worldview and propaganda”
 
@@ -63,12 +63,12 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## The tasks of this self-assessment
 
-- A1: exercise rechtmaessig of the page “Hitler becomes chancellor” (always the same task, on its page too: right may be remembered)
-- A2: exercise weg-zur-kanzlerschaft of the page “Hitler becomes chancellor” (always the same task, on its page too: right may be remembered)
-- A3: exercise kabinett-personen of the page “Hitler becomes chancellor” (always the same task, on its page too: right may be remembered)
+- A1: exercise rechtmaessig of the page “Hitler becomes Reich chancellor” (always the same task, on its page too: right may be remembered)
+- A2: exercise weg-zur-kanzlerschaft of the page “Hitler becomes Reich chancellor” (always the same task, on its page too: right may be remembered)
+- A3: exercise kabinett-personen of the page “Hitler becomes Reich chancellor” (always the same task, on its page too: right may be remembered)
 - A4: exercise wels-absicht of the page “The Enabling Act” (always the same task, on its page too: right may be remembered)
 - A5: exercise gesetz-aussagen of the page “The Enabling Act” (always the same task, on its page too: right may be remembered)
 - A6: exercise stufen of the page “The Enabling Act” (always the same task, on its page too: right may be remembered)
-- A7: exercise reihenfolge of the page “Gleichschaltung” (always the same task, on its page too: right may be remembered)
-- A8: exercise monate of the page “Gleichschaltung” (always the same task, on its page too: right may be remembered)
-- A9: exercise bereiche of the page “Gleichschaltung” (always the same task, on its page too: right may be remembered)
+- A7: exercise reihenfolge of the page “Gleichschaltung (bringing into line)” (always the same task, on its page too: right may be remembered)
+- A8: exercise monate of the page “Gleichschaltung (bringing into line)” (always the same task, on its page too: right may be remembered)
+- A9: exercise bereiche of the page “Gleichschaltung (bringing into line)” (always the same task, on its page too: right may be remembered)

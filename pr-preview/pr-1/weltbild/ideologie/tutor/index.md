@@ -39,43 +39,49 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das Weltbild der Nationalsozialisten“
 
-Die Grundgedanken der NS-Ideologie: „Rassenlehre“, „Volksgemeinschaft“, „Führerprinzip“, „Lebensraum“.
+Vier Grundgedanken der NS-Ideologie: „Rassenlehre“, „Volksgemeinschaft“, „Führerprinzip“, „Lebensraum“.
 
 ### Was glaubten sie?
 
 **Leitfrage des Kapitels: Wie wollten die Nationalsozialisten Menschen überzeugen und lenken?**
 
-Dieses Kapitel handelt auch von der Ausgrenzung und Verfolgung von Menschen. Es beschreibt sie sachlich und zeigt keine Bilder von Opfern.
+In diesem Kapitel geht es auch darum, wie Menschen ausgegrenzt und verfolgt wurden. Die Texte beschreiben das sachlich. Bilder von Opfern siehst du nicht.
 
-Auf dieser Seite kannst du die Grundgedanken der NS-Ideologie erklären. Eine **Ideologie** ist ein Gedankengebäude, das erklären will, wie die Welt ist und wie sie sein soll. Die Propaganda auf der nächsten Seite baut darauf auf.
+Dein Ziel auf dieser Seite: Du kannst die Grundgedanken der NS-Ideologie erklären. „NS“ ist die Abkürzung für „nationalsozialistisch“. Eine **Ideologie** ist ein Gebäude aus Gedanken. Es will erklären, wie die Welt ist und wie sie sein soll. Auf der nächsten Seite siehst du, wie die Nationalsozialisten solche Gedanken mit Propaganda verbreiteten.
+
+Wann regierten die Nationalsozialisten, und was war davor? Das zeigt der Zeitstrahl.
 
 Interaktiv: Zeitstrahl: die NS-Diktatur von 1933 bis 1945, nach dem Imperialismus und der Weimarer Verfassung.
 
 ### Vier Grundgedanken
 
-Die NS-Ideologie war kein geordnetes Lehrbuch. Vier Gedanken trugen sie. Die Wörter stammen von den Nationalsozialisten. Deshalb stehen sie in Anführungszeichen.
+Die NS-Ideologie war kein geordnetes Lehrbuch. Vier Gedanken trugen sie. Die Namen dafür stammen von den Nationalsozialisten. Deshalb stehen sie in Anführungszeichen.
 
-**„Rassenlehre“:** Sie behauptete, Menschen gehörten verschiedenen „Rassen“ an, und diese seien unterschiedlich viel wert. Das ist wissenschaftlich falsch. Alle Menschen gehören zu einer Art. Die Lehre diente dazu, Gruppen auszugrenzen, vor allem Jüdinnen und Juden. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+**„Rassenlehre“:** Die Nationalsozialisten behaupteten, Menschen gehörten zu verschiedenen „Rassen“, und diese seien unterschiedlich viel wert. Das ist wissenschaftlich falsch, denn alle Menschen gehören zu einer Art. Mit dieser Lehre rechtfertigten sie, dass sie Gruppen ausgrenzten, vor allem Jüdinnen und Juden. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
 
-**„Volksgemeinschaft“:** Sie versprach eine Gemeinschaft aller „Volksgenossen“ ohne Streit und Klassen. Wer nicht dazugehören sollte, wurde ausgegrenzt und verfolgt, zum Beispiel Jüdinnen und Juden, Sinti und Roma, politische Gegner und Menschen mit Behinderung.
+**„Volksgemeinschaft“:** Nach den Krisen der Weimarer Republik sehnten sich viele Menschen nach Zusammenhalt. Die Nationalsozialisten nutzten das und versprachen eine Gemeinschaft aller „Volksgenossen“ (so nannten sie, wer dazugehören durfte) ohne Streit und Klassen. Wer nicht dazugehören sollte, wurde ausgegrenzt und verfolgt, zum Beispiel Jüdinnen und Juden, Sinti und Roma, politische Gegner und Menschen mit Behinderung.
 
-**„Führerprinzip“:** Ein „Führer“ entscheidet, alle anderen gehorchen. Es gab keine Wahl, keine Kritik und keine Gewaltenteilung mehr.
+**„Führerprinzip“:** Die Nationalsozialisten lehnten die Demokratie ab. Ein „Führer“ (Anführer) sollte allein entscheiden, alle anderen sollten gehorchen. Deshalb gab es keine freien Wahlen, keine erlaubte Kritik und keine Gewaltenteilung mehr. Das heißt: Die Macht war nicht mehr auf Parlament, Regierung und Gerichte verteilt.
 
-**„Lebensraum“:** Deutschland sollte Land im Osten erobern. Das führte in den Krieg. Mehr dazu in der App zum [Zweiten Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+**„Lebensraum“:** Die Nationalsozialisten behaupteten, die Deutschen hätten zu wenig Platz zum Leben. Damit begründeten sie, dass Deutschland Land im Osten erobern sollte. Dieses Ziel führte in den Krieg. Mehr dazu in der App zum [Zweiten Weltkrieg](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
-- **Ideologie**: Ein Gedankengebäude, das erklären will, wie die Welt ist und wie sie sein soll.
+- **Ideologie**: Ein Gebäude aus Gedanken, das erklären will, wie die Welt ist und wie sie sein soll.
+
+Die Partei der Nationalsozialisten hieß NSDAP. Wen wollte sie schon 1920 aus der „Volksgemeinschaft“ ausschließen? Lies Punkt 4 ihres Programms. „Staatsbürger“ ist, wer zu einem Staat gehört und dort Rechte hat. „Konfession“ ist die Religionsgemeinschaft, zu der jemand gehört.
 
 > Staatsbürger kann nur sein, wer Volksgenosse ist. Volksgenosse kann nur sein, wer deutschen Blutes ist, ohne Rücksichtnahme auf Konfession. Kein Jude kann daher Volksgenosse sein.
 >
 > – NSDAP, Parteiprogramm, Punkt 4, 1920
 
+Wer schrieb diesen Punkt, für wen und warum? Darauf antwortet das Quellenkärtchen. Es fragt auch, ob die Quelle Überrest oder Tradition ist. Ein Überrest ist für die eigene Zeit entstanden, zum Beispiel ein Gesetz. Eine Tradition wurde aufgeschrieben, damit man sich später erinnert.
+
 Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Was? | Ein Punkt aus dem Programm einer Partei.
 - Wer? | Die Führung der noch kleinen NSDAP in München.
 - Wann? | 24. Februar 1920, lange vor der Machtübernahme.
-- Für wen? | Für Anhänger und Versammlungsgäste.
+- Für wen? | Für Anhänger und für Gäste ihrer Versammlungen.
 - Warum? | Die Partei wollte ihre Ziele bekannt machen und Anhänger gewinnen.
-- Überrest oder Tradition? | Überrest, ein Programm der Zeit. Es zeigt, was die Partei wollte, nicht, wie sie später handelte.
+- Überrest oder Tradition? | Überrest, also ein Text aus der Zeit selbst. Er zeigt, was die Partei wollte, aber nicht, wie sie später handelte.
 
 ### Übung
 
@@ -91,10 +97,10 @@ Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 
 ### Aufgabe begriffe
 
-- Aufgabe: Ordne jedem Begriff der Nationalsozialisten zu, was er bedeutete.
+- Aufgabe: Was bedeuteten die Begriffe der Nationalsozialisten? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Rassenlehre“ – Menschen seien angeblich unterschiedlich viel wert.; „Volksgemeinschaft“ – Eine Gemeinschaft, die andere ausschloss.; „Führerprinzip“ – Befehle kommen von oben, Kritik ist nicht erlaubt.; „Lebensraum“ – Anspruch auf Land im Osten.
-- Erklärung: Jeder Begriff gehört zu einem Ziel. Zusammen ergaben sie das Weltbild, auf dem Terror und Krieg aufbauten.
+- Lösung: „Rassenlehre“ – Menschen seien unterschiedlich viel wert.; „Volksgemeinschaft“ – Eine Gemeinschaft, die andere ausschloss.; „Führerprinzip“ – Befehle kommen von oben, Kritik ist verboten.; „Lebensraum“ – Deutschland soll Land im Osten erobern.
+- Erklärung: Jeder Begriff steht für ein Ziel. Zusammen bildeten sie das Weltbild, mit dem die Nationalsozialisten Terror und Krieg rechtfertigten.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Aufgabe programm-punkt
@@ -102,12 +108,12 @@ Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Aufgabe: Was zeigt Punkt 4 des Parteiprogramms über die „Volksgemeinschaft“?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer dazugehört, sollte von angeblicher Abstammung abhängen, und Juden wurden ausdrücklich ausgeschlossen. – Schon 1920 stand der Ausschluss im Programm. Später wurde er Politik des Staates.
-  - ✗ Wer dazugehört, sollte vom Wohnort und vom Pass abhängen, die Religion war gleichgültig. – Der Text nennt „Blut“ als Bedingung, nicht Wohnort oder Pass. Die Religion wird nur genannt, um Juden auszuschließen.
-  - ✗ Wer dazugehört, sollte sich durch Leistung für den Staat verdienen können. – Von Leistung ist nicht die Rede. Es geht um Abstammung.
-  - ✗ Wer dazugehört, sollte in freien Wahlen bestimmt werden. – Der Text legt die Bedingung fest und lässt niemanden entscheiden.
-- Lösung: Wer dazugehört, sollte von angeblicher Abstammung abhängen, und Juden wurden ausdrücklich ausgeschlossen.
-- Erklärung: Das Programm zeigt, was die Partei 1920 wollte. Ob sie es später tat, zeigen erst andere Quellen.
+  - ✓ Dazugehören sollte, wer „deutschen Blutes“ war. Juden sollten deshalb nicht dazugehören. – Schon 1920 stand der Ausschluss im Programm. Ab 1933 machte der Staat ihn zu seiner Politik.
+  - ✗ Dazugehören sollte, wer in Deutschland wohnte. Die Konfession sollte deshalb keine Rolle spielen. – Der Text nennt „Blut“ als Bedingung, nicht den Wohnort. Er schließt Juden ausdrücklich aus.
+  - ✗ Dazugehören sollte, wer viel für den Staat leistete. Untätige sollten deshalb nicht dazugehören. – Von Leistung steht dort nichts. Es geht um die Abstammung.
+  - ✗ Dazugehören sollte, wer schon Staatsbürger war. Zugezogene sollten deshalb noch warten. – Im Text ist es umgekehrt: Staatsbürger kann nur sein, wer „Volksgenosse“ ist.
+- Lösung: Dazugehören sollte, wer „deutschen Blutes“ war. Juden sollten deshalb nicht dazugehören.
+- Erklärung: Das Programm zeigt, was die Partei 1920 wollte. Ob sie es später auch tat, erfährst du nur aus anderen Quellen.
 - Link: [../?via=tutor#programm-punkt](../?via=tutor#programm-punkt)
 
 ### Aufgabe rassenlehre
@@ -115,31 +121,31 @@ Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Aufgabe: Welche Aussagen über die „Rassenlehre“ stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art. – Biologisch gibt es keine „Menschenrassen“ mit unterschiedlichem Wert.
-  - ✓ Sie diente als Begründung, um Gruppen auszugrenzen und zu verfolgen. – Auf ihr bauten die Gesetze gegen Jüdinnen und Juden und später die Morde auf.
-  - ✗ Sie wurde erst 1933 von den Nationalsozialisten erfunden. – Ähnliche Gedanken gab es seit dem 19. Jahrhundert, auch im Imperialismus. Neu war, dass ein Staat sie zur Politik machte.
-  - ✗ Sie stützte sich auf genaue Messungen der Wissenschaft. – Sie benutzte wissenschaftlich klingende Wörter, hielt einer Prüfung aber nicht stand.
-- Lösung: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.; Sie diente als Begründung, um Gruppen auszugrenzen und zu verfolgen.
-- Erklärung: Der Gedanke war alt, die Folgen waren neu: Ein Staat machte ihn zur Grundlage seiner Gesetze.
+  - ✓ Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art. – Die Biologie kennt keine „Menschenrassen“ mit unterschiedlichem Wert.
+  - ✓ Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen. – Mit ihr rechtfertigten sie die Gesetze gegen Jüdinnen und Juden und später die Morde.
+  - ✗ Sie wurde 1933 von den Nationalsozialisten neu erfunden. – Ähnliche Gedanken gab es schon seit dem 19. Jahrhundert, auch im Imperialismus. Neu war, wie der NS-Staat sie zu seiner Politik machte.
+  - ✗ Sie beruhte auf genauen Messungen der Wissenschaft. – Sie klang wissenschaftlich, weil sie solche Wörter benutzte. Einer Prüfung hielt sie aber nicht stand.
+- Lösung: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.; Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen.
+- Erklärung: Der Gedanke war alt. Neu waren die Folgen, weil der NS-Staat ihn zur Grundlage seiner Gesetze machte.
 - Link: [../?via=tutor#rassenlehre](../?via=tutor#rassenlehre)
 
 ### Aufgabe fuehrer
 
-- Aufgabe: Nach dem „Führerprinzip“ durften Beamte die Entscheidungen des „Führers“ nicht in Frage stellen.
+- Aufgabe: Nach dem „Führerprinzip“ durften Beamte nicht an den Entscheidungen des „Führers“ zweifeln.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Das Prinzip bedeutete Befehl von oben und Gehorsam von unten. Kontrolle durch Parlament und Gerichte entfiel.
+- Erklärung: Das Prinzip verlangte: Oben wird befohlen, unten wird gehorcht. Deshalb sollten weder Parlament noch Gerichte den „Führer“ kontrollieren.
 - Link: [../?via=tutor#fuehrer](../?via=tutor#fuehrer)
 
 ### Aufgabe treppe-verbindung
 
-- Aufgabe: Warum passte das „Führerprinzip“ zu dem, was auf der Treppe in die Diktatur geschah?
+- Aufgabe: Die Treppe im ersten Kapitel zeigt den Weg in die Diktatur. Warum passt das „Führerprinzip“ dazu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wahlen, Reichstag und Parteien fielen weg, sodass nur noch Befehle von oben galten. – Die durchgestrichenen Pfeile sind genau die Kontrollen, die das Prinzip nicht duldete.
-  - ✗ Der Reichspräsident bekam mehr Rechte und kontrollierte Hitler. – Das Amt des Präsidenten wurde 1934 mit dem des Kanzlers vereinigt.
-  - ✗ Der Reichstag bekam das Recht, Hitler abzusetzen. – Der Reichstag verlor Rechte und wurde zum Zuschauer.
-  - ✗ Die Länder bekamen mehr Selbstständigkeit. – Die Länder wurden gleichgeschaltet.
-- Lösung: Wahlen, Reichstag und Parteien fielen weg, sodass nur noch Befehle von oben galten.
-- Erklärung: Die Ideologie rechtfertigte, was die Gesetze schufen: eine Macht ohne Kontrolle.
+  - ✓ Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde. – Die durchgestrichenen Pfeile zeigen die Kontrollen, die wegfielen. Genau solche Kontrollen lehnte das Prinzip ab.
+  - ✗ Der Reichspräsident bekam mehr Rechte, sodass er den Reichskanzler Hitler kontrollierte. – Im Gegenteil: 1934 wurde das Amt des Reichspräsidenten mit dem des Reichskanzlers vereinigt.
+  - ✗ Der Reichstag bekam das Recht, Hitler abzusetzen, sodass er die Befehle prüfte. – Der Reichstag verlor seine Rechte und konnte nur noch zuschauen.
+  - ✗ Die Länder bekamen mehr Selbstständigkeit, sodass sie eigene Befehle erteilen konnten. – Die Länder wurden „gleichgeschaltet“, also gezwungen, der Regierung zu folgen.
+- Lösung: Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde.
+- Erklärung: Die neuen Gesetze schufen eine Macht ohne Kontrolle. Die Ideologie sollte diese Macht rechtfertigen.
 - Link: [../?via=tutor#treppe-verbindung](../?via=tutor#treppe-verbindung)

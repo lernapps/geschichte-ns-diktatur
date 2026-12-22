@@ -39,33 +39,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Terror gegen politische Gegner“
 
-Wie der NS-Staat politische Gegner mit SA, Gestapo und Konzentrationslagern verfolgte, am Beispiel von Wilhelm Leuschner.
+Wie der NS-Staat seine politischen Gegner mit SA, Gestapo und Konzentrationslagern verfolgte. Als Beispiel dient das Leben von Wilhelm Leuschner.
 
-### Wer sich widersetzte
+### Wie der NS-Staat Gegner verfolgte
 
 **Leitfrage des Kapitels: Was wussten die Menschen im NS-Staat, und was konnten sie tun?**
 
 Dieses Kapitel handelt von Gewalt und Mord an Menschen. Die Seiten beschreiben sie sachlich und zeigen keine Bilder von Toten oder Misshandelten.
 
-Auf dieser Seite kannst du erklären, wie der NS-Staat Gegner mit Terror, Geheimpolizei und Konzentrationslagern verfolgte. Du kennst schon die Verordnung vom 28. Februar 1933, die Grundrechte außer Kraft setzte.
+Auf dieser Seite lernst du zu erklären, wie der NS-Staat seine Gegner verfolgte. NS ist die Abkürzung für „nationalsozialistisch“. Dafür nutzte er Terror, eine Geheimpolizei und Konzentrationslager. Terror heißt: Gewalt, die den Menschen Angst machen soll.
 
-Interaktiv: Zeitstrahl: Terror, Alltag und Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944.
+Du kennst schon die Verordnung vom 28. Februar 1933. Sie setzte Grundrechte außer Kraft. Deshalb konnte sich kaum jemand vor Gericht gegen eine Verhaftung wehren.
 
-### Terror als Mittel der Herrschaft
+Wann geschah das, worum es in diesem Kapitel geht? Das zeigt der Zeitstrahl.
 
-**Wer?** Die **SA** („Sturmabteilung“) der NSDAP verprügelte und verschleppte 1933 Gegner auf der Straße. Die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) übernahmen die dauerhafte Verfolgung.
+Interaktiv: Zeitstrahl: Terror, Alltag, Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944.
 
-**Wie?** Die Polizei verhaftete Menschen in „Schutzhaft“. Das war Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es ein **Konzentrationslager** in Dachau bei München. Dort kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter hin. Bis Ende 1933 waren es nach Schätzungen der Forschung bis zu etwa 100 000 Menschen, je nach Zählung weniger.
+### Herrschen durch Angst
 
-**Wozu?** Die Gewalt sollte Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher.
+**Wer übte Gewalt aus?** 1933 verprügelte und verschleppte die **SA** („Sturmabteilung“, die Kampftruppe der NSDAP) Gegner auf der Straße. Viele SA-Männer hatten schon vor 1933 auf der Straße gegen politische Gegner gekämpft. Jetzt war ihre Partei an der Macht, und der Staat ließ ihre Gewalt zu. Später übernahmen vor allem die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) die dauerhafte Verfolgung.
 
-**Ein Lebenslauf: Wilhelm Leuschner.** Er wurde 1890 geboren, war Holzbildhauer, Gewerkschafter und Innenminister in Hessen. 1933 verhaftete man ihn. Er war in den Lagern Börgermoor und Lichtenburg. 1934 kam er frei. Danach half er, den Widerstand aufzubauen. Nach dem Attentat vom 20. Juli 1944 wurde er verhaftet und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
+**Wie wurden Gegner eingesperrt?** Die Polizei nahm Menschen in „Schutzhaft“. So nannten die Nationalsozialisten eine Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es in Dachau bei München ein **Konzentrationslager**. Dorthin kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter. Die Forschung schätzt: Bis Ende 1933 wurden bis zu etwa 100 000 Menschen eingesperrt. Genau weiß man die Zahl nicht.
 
-- **Konzentrationslager**: Ein Lager, in das der NS-Staat Menschen ohne Gerichtsurteil sperrte. In der Anfangszeit waren es vor allem politische Gegner. Später wurden daraus auch Orte des Massenmords.
+**Wozu diente die Gewalt?** Die Nationalsozialisten wollten ihre Macht sichern. Deshalb sollte die Gewalt Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher, weil er Angst um sich und seine Familie hatte.
 
-**Merke: Wie du das einordnest**
+**Ein Lebenslauf: Wilhelm Leuschner.** Leuschner wurde 1890 geboren. Er war Holzbildhauer, Gewerkschafter und Innenminister in Hessen. Als Sozialdemokrat und Gewerkschafter lehnte er die Diktatur ab. 1933 wurde er verhaftet und kam in die Lager Börgermoor und Lichtenburg. 1934 kam er frei. Trotz der Haft half er danach, den Widerstand aufzubauen. Er gehörte zu dem Widerstandskreis, aus dem der Anschlag vom 20. Juli 1944 kam. An diesem Tag versuchten Verschwörer, Hitler zu töten. Danach wurde Leuschner verhaftet und am 29. September 1944 in Berlin-Plötzensee hingerichtet.
 
-Darstellung (2026): Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher Widerstand (Berlin) und die Bundeszentrale für politische Bildung. Er ist eine Nacherzählung, kein Zitat von Leuschner selbst. Wo du mehr sehen kannst: die Gedenkstätte Deutscher Widerstand in Berlin und die KZ-Gedenkstätte Dachau in Bayern.
+- **Konzentrationslager**: Ein Lager, in das der NS-Staat Menschen ohne Gerichtsurteil sperrte. Am Anfang waren dort vor allem politische Gegner eingesperrt. Später wurden Konzentrationslager auch zu Orten des Massenmords.
+
+**Merke: Woher der Lebenslauf stammt**
+
+Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher Widerstand (Berlin) und die Bundeszentrale für politische Bildung. Er erzählt Leuschners Leben nach, es spricht also nicht Leuschner selbst. Mehr sehen kannst du in der Gedenkstätte Deutscher Widerstand in Berlin und in der KZ-Gedenkstätte Dachau in Bayern.
 
 ### Übung
 
@@ -82,39 +86,39 @@ Darstellung (2026): Der Lebenslauf stützt sich auf die Gedenkstätte Deutscher 
 - Aufgabe: Wie machte die Verordnung vom 28. Februar 1933 „Schutzhaft“ möglich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie erlaubte, die persönliche Freiheit auch ohne die sonst nötigen gesetzlichen Grenzen einzuschränken. – Damit konnte die Polizei Menschen festnehmen, ohne dass ein Gericht entschied.
-  - ✗ Sie verlangte, dass jede Verhaftung ein Richter vorher genehmigen musste. – Das stand nicht darin. Gerade diese Schranke fiel weg.
-  - ✗ Sie erlaubte nur Haft für Menschen, die vorher verurteilt worden waren. – Die Haft traf vor allem Menschen, die nie verurteilt waren.
+  - ✓ Sie erlaubte, die persönliche Freiheit stärker einzuschränken, als die Gesetze es sonst zuließen. – Deshalb konnte die Polizei Menschen einsperren, ohne dass ein Gericht darüber entschied.
+  - ✗ Sie verlangte, dass ein Richter jede Verhaftung vorher genehmigen musste. – Das stand nicht darin. Gerade dieser Schutz fiel weg.
+  - ✗ Sie erlaubte nur Haft für Menschen, die vorher verurteilt worden waren. – Die „Schutzhaft“ traf gerade Menschen, die kein Gericht verurteilt hatte.
   - ✗ Sie beschränkte die Rechte der Polizei und stärkte die Gerichte. – Das Gegenteil war der Fall.
-- Lösung: Sie erlaubte, die persönliche Freiheit auch ohne die sonst nötigen gesetzlichen Grenzen einzuschränken.
-- Erklärung: Die Verordnung nahm den Menschen den rechtlichen Schutz. Dafür stand das Wort „Schutzhaft“.
+- Lösung: Sie erlaubte, die persönliche Freiheit stärker einzuschränken, als die Gesetze es sonst zuließen.
+- Erklärung: Die Verordnung nahm den Menschen den Schutz durch das Recht. Deshalb schützte die „Schutzhaft“ die Verhafteten nicht, sondern lieferte sie der Polizei aus.
 - Link: [../?via=tutor#schutzhaft](../?via=tutor#schutzhaft)
 
 ### Aufgabe akteure
 
-- Aufgabe: Ordne jede Stelle ihrer Rolle im Terror zu.
+- Aufgabe: Welche Aufgabe hatten SA, Gestapo und Konzentrationslager beim Terror? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: SA – Gewalt auf der Straße im Jahr 1933.; Gestapo – Geheime Staatspolizei, überwachte und verhaftete Gegner.; Konzentrationslager – Haft ohne Gericht für politische Gegner.
-- Erklärung: Die Stellen arbeiteten zusammen. Die Polizei verhaftete, die Lager hielten fest, die SA und SS übten Gewalt aus.
+- Lösung: SA – Schläger, die 1933 auf der Straße angriffen.; Gestapo – Geheimpolizei, die Gegner überwachte und verhaftete.; Konzentrationslager – Orte, an denen Gegner ohne Urteil eingesperrt waren.
+- Erklärung: Alle wirkten zusammen. Die Gestapo verhaftete, in den Lagern hielt man die Menschen fest, und SA und SS übten Gewalt aus.
 - Link: [../?via=tutor#akteure](../?via=tutor#akteure)
 
 ### Aufgabe ziele
 
-- Aufgabe: Wozu diente der Terror gegen politische Gegner? Wähle alle zutreffenden Ziele.
+- Aufgabe: Welche Ziele verfolgten die Nationalsozialisten mit dem Terror gegen politische Gegner? Wähle alle richtigen aus.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Gegner auszuschalten, bevor sie sich organisieren konnten. – Kommunisten, Sozialdemokraten und Gewerkschafter wurden zuerst verhaftet.
-  - ✓ Alle anderen einzuschüchtern, damit sie schwiegen. – Die Angst vor Haft wirkte auch auf Menschen, die gar nicht verhaftet wurden.
-  - ✗ Die Bevölkerung vor einer Gefahr durch Kriminelle zu schützen. – „Schutz“ war nur das Wort. Verfolgt wurden Menschen wegen ihrer politischen Überzeugung.
-  - ✗ Nach einem Gerichtsurteil Strafen zu vollziehen. – Die Haft erfolgte gerade ohne Urteil.
+  - ✓ Alle anderen einzuschüchtern, damit sie schwiegen. – Auch wer nicht verhaftet wurde, hatte Angst vor der Haft und schwieg deshalb eher.
+  - ✗ Die Bevölkerung vor der Gefahr durch Verbrecher zu schützen. – Vom Schutz sprach nur das Wort „Schutzhaft“. Verfolgt wurden diese Menschen wegen ihrer politischen Überzeugung.
+  - ✗ Nach einem Gerichtsurteil Strafen zu vollziehen. – Die „Schutzhaft“ kam gerade ohne Urteil aus.
 - Lösung: Gegner auszuschalten, bevor sie sich organisieren konnten.; Alle anderen einzuschüchtern, damit sie schwiegen.
-- Erklärung: Terror wirkt doppelt: auf die Betroffenen und auf alle, die zusehen.
+- Erklärung: Terror wirkt doppelt: Er trifft die Verfolgten, und er macht allen Angst, die zusehen.
 - Link: [../?via=tutor#ziele](../?via=tutor#ziele)
 
 ### Aufgabe leuschner-weg
 
-- Aufgabe: Ordne die Stationen im Leben von Wilhelm Leuschner.
+- Aufgabe: Bringe die Stationen im Leben von Wilhelm Leuschner in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Er ist Gewerkschafter und Innenminister in Hessen, 2. Er wird verhaftet und in Lager gesperrt, 3. Er kommt frei und hilft, den Widerstand aufzubauen, 4. Er wird nach dem gescheiterten Attentat auf Hitler verhaftet und hingerichtet
-- Erklärung: Zuerst die politische Verantwortung vor 1933, dann die Haft 1933 und 1934, danach der Widerstand bis 1944 und die Hinrichtung am 29. September 1944.
+- Erklärung: Vor 1933 trug Leuschner politische Verantwortung. 1933 kam er in Haft. Nach der Freilassung 1934 half er trotzdem beim Widerstand. Am 29. September 1944 wurde er hingerichtet.
 - Link: [../?via=tutor#leuschner-weg](../?via=tutor#leuschner-weg)

@@ -39,27 +39,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das Ermächtigungsgesetz“
 
-Wie der Reichstag der Regierung im März 1933 die Gesetzgebung überließ, und wer dagegen sprach.
+Wie der Reichstag im März 1933 der Regierung erlaubte, allein Gesetze zu machen, und wer dagegen sprach.
 
 ### Stufe zwei und drei
 
-Auf dieser Seite kannst du erklären, wie die Nationalsozialisten 1933 mit dem **Ermächtigungsgesetz** die Demokratie und den Rechtsstaat abschafften. Davor stand die Ernennung Hitlers. Jetzt streichst du die ersten Pfeile der Verfassung durch.
+Auf dieser Seite lernst du zu erklären, wie die Nationalsozialisten 1933 die Demokratie und den Rechtsstaat abschafften. Im Rechtsstaat muss sich auch die Regierung an die Gesetze halten. Die erste Stufe der Treppe war Hitlers Ernennung. Stufe zwei ist eine Notverordnung gegen die Grundrechte, Stufe drei das Ermächtigungsgesetz.
 
-Am 27. Februar 1933 brannte das Reichstagsgebäude. Schon am nächsten Tag erließ Reichspräsident Hindenburg auf Wunsch der Regierung die Verordnung zum Schutz von Volk und Staat. Sie setzte wichtige Grundrechte „bis auf weiteres“ außer Kraft:
+**Der Brand:** Am 27. Februar 1933 brannte das Reichstagsgebäude. Die Regierung behauptete, die Kommunisten wollten einen Aufstand beginnen. Schon am nächsten Tag erließ Reichspräsident Hindenburg auf Wunsch der Regierung eine Notverordnung nach Artikel 48: die „Verordnung zum Schutz von Volk und Staat“. Sie setzte wichtige Grundrechte „bis auf weiteres“ außer Kraft. Grundrechte sind Rechte, die Menschen auch gegenüber dem Staat haben, zum Beispiel ihre Meinung frei zu sagen. In der Notverordnung stand:
 
 > Es sind daher Beschränkungen der persönlichen Freiheit, des Rechts der freien Meinungsäußerung, einschließlich der Pressefreiheit, des Vereins- und Versammlungsrechts, Eingriffe in das Brief-, Post-, Telegraphen- und Fernsprechgeheimnis, Anordnungen von Haussuchungen und von Beschlagnahmen sowie Beschränkungen des Eigentums auch außerhalb der sonst hierfür bestimmten gesetzlichen Grenzen zulässig.
 >
 > – Reichspräsident Paul von Hindenburg, Verordnung zum Schutz von Volk und Staat, § 1, 1933
 
-Die Polizei konnte nun Menschen ohne Gerichtsbeschluss verhaften. Viele Tausend Kommunisten und andere Gegner kamen in Haft. Bei der Reichstagswahl am 5. März 1933 wurde die NSDAP mit etwa 44 % stärkste Partei, aber sie hatte keine eigene Mehrheit.
+**Verhaftungen:** Die Polizei konnte nun Menschen ohne Gerichtsbeschluss verhaften. Viele Tausend Kommunisten und andere Gegner kamen in Haft. Trotz dieses Drucks bekam die NSDAP bei der Reichstagswahl am 5. März 1933 keine eigene Mehrheit, sondern etwa 44 %.
 
-Am 23. März 1933 sollte der Reichstag über das Ermächtigungsgesetz abstimmen. Er tagte in der Berliner Kroll-Oper, weil sein Haus ausgebrannt war. Vor dem Saal standen SA- und SS-Männer, Kampftruppen der NSDAP. Die Abgeordneten der KPD (Kommunistische Partei) fehlten, viele waren verhaftet oder geflohen. Das Gesetz brauchte eine Zweidrittelmehrheit. Es wurde mit 444 zu 94 Stimmen angenommen und trat am 24. März in Kraft. Nur die SPD stimmte mit Nein.
+**Das Ziel:** Hitlers Regierung wollte Gesetze allein beschließen, ohne den Reichstag fragen zu müssen. Dafür brauchte sie das **Ermächtigungsgesetz**. Weil dieses Gesetz die Verfassung änderte, mussten zwei Drittel im Reichstag zustimmen.
+
+**Die Abstimmung:** Am 23. März 1933 tagte der Reichstag in der Berliner Kroll-Oper, weil sein Haus ausgebrannt war. SA- und SS-Männer, Kampftruppen der NSDAP, standen vor und in dem Saal, um die Abgeordneten einzuschüchtern. Die Abgeordneten der KPD (Kommunistische Partei) fehlten, viele waren verhaftet oder geflohen.
+
+**Ja und Nein:** Das Gesetz wurde mit 444 zu 94 Stimmen angenommen und trat am 24. März in Kraft. Nur die SPD stimmte mit Nein. Die anderen anwesenden Parteien, auch das Zentrum (die katholische Partei), stimmten mit Ja. Dabei spielten Versprechen Hitlers und die Angst vor Gewalt eine Rolle. Mit ihrem Ja halfen diese Parteien, die Demokratie zu beseitigen.
+
+Was durfte die Regierung nun? Das steht im Gesetz selbst:
 
 > Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden. [...] Die von der Reichsregierung beschlossenen Reichsgesetze können von der Reichsverfassung abweichen, soweit sie nicht die Einrichtung des Reichstags und des Reichsrats als solche zum Gegenstand haben.
 >
 > – Reichstag und Reichsrat, Gesetz zur Behebung der Not von Volk und Reich (Ermächtigungsgesetz), Artikel 1 und 2, 1933
 
+Wie nutzte die NSDAP den Brand im Wahlkampf? Das zeigt ihr Plakat.
+
 Bild: Orangefarbenes Plakat in Frakturschrift. Die große Schlagzeile lautet „Der Reichstag in Flammen!“, darunter steht „Von Kommunisten in Brand gesteckt!“ und unten „Wählt Hitler Liste 1“. Bildunterschrift: Propaganda als Quelle: NSDAP-Wahlplakat zur Reichstagswahl vom 5. März 1933. Es behauptet, Kommunisten hätten den Reichstag angezündet, und fordert: „Zerstampft den Kommunismus! Zerschmettert die Sozialdemokratie!“ Wer den Brand legte, ist unter Fachleuten bis heute umstritten. Sicher ist: Die Regierung nutzte ihn, um Gegner zu beschuldigen und Grundrechte aufzuheben.
+
+Wer gab das Plakat heraus, und was sollte es erreichen? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert.
 
 Quellenkärtchen: Wahlplakat der NSDAP:
 - Was? | Ein Wahlplakat.
@@ -71,13 +81,13 @@ Quellenkärtchen: Wahlplakat der NSDAP:
 
 ### Die Treppe: zwei Pfeile fallen weg
 
-Auf dem Papier galt die Verfassung weiter. In Wirklichkeit konnte die Regierung nun allein Gesetze machen. Das Schaubild streicht durch, was der Reichstag danach nicht mehr kontrollierte.
+Auf dem Papier galt die Verfassung weiter. Trotzdem konnte die Regierung nun allein Gesetze machen. Welche Rechte verlor der Reichstag damit praktisch? Das Schaubild streicht die Pfeile durch, die nichts mehr bewirkten.
 
-Interaktiv: Schaubild der Weimarer Verfassung. Durchgestrichen seit dem 24. März 1933: Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf. Alle anderen Pfeile bestehen noch.
+Interaktiv: Schaubild der Weimarer Verfassung. Praktisch wirkungslos und deshalb durchgestrichen seit dem 24. März 1933: Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf. Alle anderen Pfeile bestehen noch.
 
 ### Eine Gegenstimme
 
-Der SPD-Fraktionsvorsitzende **Otto Wels** sprach am 23. März 1933 als Einziger gegen das Gesetz. Seine Partei war schon verfolgt worden. Er sprach vor den Abgeordneten und vor der Öffentlichkeit. Er wusste, dass die Abstimmung verloren war.
+**Otto Wels**, der Chef der SPD-Abgeordneten, sprach am 23. März 1933 als Einziger gegen das Gesetz. Seine Partei wurde schon verfolgt, und im Saal standen SA-Männer. Wels wusste, dass die Abstimmung verloren war. Trotzdem sprach er, denn alle sollten hören, wofür die SPD stand:
 
 > Wir deutschen Sozialdemokraten bekennen uns in dieser geschichtlichen Stunde feierlich zu den Grundsätzen der Menschlichkeit und der Gerechtigkeit, der Freiheit und des Sozialismus. Kein Ermächtigungsgesetz gibt Ihnen die Macht, Ideen, die ewig und unzerstörbar sind, zu vernichten.
 >
@@ -85,17 +95,21 @@ Der SPD-Fraktionsvorsitzende **Otto Wels** sprach am 23. März 1933 als Einziger
 
 Bild: Schwarzweiß-Porträt eines Mannes mit dunklem Haar und Schnurrbart in Anzug und Krawatte, der ernst in die Kamera blickt. Bildunterschrift: Otto Wels (1873–1939), Vorsitzender der SPD. Pressefoto aus der Zeit zwischen etwa 1915 und 1920, vor seiner Rede 1933 entstanden.
 
+Die Verfolgung änderte die Haltung der SPD nicht. Das machte Wels mit einem weiteren Satz deutlich.
+
 > Freiheit und Leben kann man uns nehmen, die Ehre nicht.
 >
 > – Otto Wels, Rede im Reichstag, 1933
 
+Wer sprach, zu wem und warum? Darauf antwortet das Quellenkärtchen.
+
 Quellenkärtchen: Rede von Otto Wels:
-- Was? | Eine Rede im Parlament, gedruckt im Protokoll.
+- Was? | Eine Rede im Parlament.
 - Wer? | Otto Wels, Vorsitzender der SPD.
 - Wann? | 23. März 1933, vor der Abstimmung.
 - Für wen? | Für die Abgeordneten und die Öffentlichkeit.
 - Warum? | Er wollte Nein sagen und die Grundsätze der SPD festhalten.
-- Überrest oder Tradition? | Überrest: Wortlaut nach einer Edition von 1935, nicht nach dem Protokoll.
+- Überrest oder Tradition? | Überrest, eine Rede von damals. Der Wortlaut hier stammt aus einer Edition von 1935, nicht aus dem Protokoll.
 
 ### Übung
 
@@ -115,36 +129,36 @@ Quellenkärtchen: Rede von Otto Wels:
 
 ### Aufgabe wels-absicht
 
-- Aufgabe: Mit welcher Absicht sprach Otto Wels, obwohl die Abstimmung verloren war?
+- Aufgabe: Warum sprach Otto Wels, obwohl die Abstimmung verloren war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er wollte das Nein seiner Partei und ihre Grundsätze vor aller Welt festhalten. – Die Rede war ein Zeichen der Haltung. Sie konnte die Abstimmung nicht mehr ändern.
-  - ✗ Er wollte die Abgeordneten der anderen Parteien noch umstimmen, bevor sie abstimmten. – Er wusste, dass die Mehrheit feststand. Die Rede sagt, dass die SPD nicht zustimmen kann.
-  - ✗ Er wollte erklären, dass seine Partei sich enthält, um Schlimmeres zu verhindern. – Die SPD stimmte mit Nein. Sie war die einzige Fraktion, die das tat.
-  - ✗ Er wollte die Regierung warnen, dass das Volk sie bei Misserfolg abwählt. – Davon steht nichts in dem Satz. Er spricht von Ideen, die man nicht vernichten kann.
-- Lösung: Er wollte das Nein seiner Partei und ihre Grundsätze vor aller Welt festhalten.
-- Erklärung: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Hier ist es Haltung, nicht Hoffnung auf Erfolg.
+  - ✓ Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten. – Die Rede konnte die Abstimmung nicht mehr ändern. Sie zeigte aber, wofür die SPD stand.
+  - ✗ Er wollte die Abgeordneten der anderen Parteien noch umstimmen, bevor sie abstimmten. – Er wusste, dass die Mehrheit feststand. Deshalb konnte er nicht hoffen, andere umzustimmen.
+  - ✗ Er wollte erklären, dass seine Partei sich enthält, um Schlimmeres zu verhindern. – Die SPD enthielt sich nicht. Sie stimmte als einzige Partei mit Nein.
+  - ✗ Er wollte die Regierung warnen, dass das Volk sie bei Misserfolg abwählt. – Davon steht nichts in dem Satz. Er handelt von Ideen, die man nicht vernichten kann.
+- Lösung: Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten.
+- Erklärung: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Wels wollte zu seinen Grundsätzen stehen, obwohl er keinen Erfolg erwarten konnte.
 - Link: [../?via=tutor#wels-absicht](../?via=tutor#wels-absicht)
 
 ### Aufgabe plakat-absicht
 
-- Aufgabe: Wie ordnest du die Behauptung des Wahlplakats über den Reichstagsbrand richtig ein?
+- Aufgabe: Das Wahlplakat behauptet, Kommunisten hätten den Reichstag angezündet. Was ist davon zu halten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es ist Wahlwerbung der NSDAP. Die Behauptung soll Angst machen und gilt nicht als gesicherte Tatsache. – Eine Quelle zeigt, was ihr Herausgeber will. Das Kärtchen nennt die Absicht.
-  - ✗ Es ist ein Fahndungsaufruf der Polizei, die einen Brandstifter sucht. – Ein Fahndungsaufruf ruft nicht dazu auf, eine Partei zu wählen.
-  - ✗ Es ist eine Darstellung der Regierung, die nach Beweisen den Täter nennt. – Das Plakat nennt keine Beweise und ist Wahlwerbung der Partei.
-  - ✗ Es ist eine Information der Wahlbehörde, die über die Wahl aufklärt. – Es fordert offen auf, Liste 1 zu wählen. Eine Wahlbehörde würde das nicht tun.
-- Lösung: Es ist Wahlwerbung der NSDAP. Die Behauptung soll Angst machen und gilt nicht als gesicherte Tatsache.
-- Erklärung: Propaganda ist als Quelle wertvoll, weil sie zeigt, wie die Nationalsozialisten Stimmung machten. Die Behauptung selbst belegt sie nicht.
+  - ✓ Es ist Wahlwerbung der NSDAP, die Angst machen soll. Dass Kommunisten den Brand legten, belegt sie nicht. – Die NSDAP wollte mit dem Plakat Angst machen und Stimmen gewinnen.
+  - ✗ Es ist Wahlwerbung der NSDAP, die auf Ermittlungen beruht. Die Schuld der Kommunisten ist damit belegt. – Das Plakat nennt keine Ermittlungen und keine Beweise.
+  - ✗ Es ist ein Zeugnis aus der Zeit selbst, kurz nach dem Brand entstanden. Deshalb ist seine Angabe verlässlich. – Nah am Geschehen heißt nicht wahr. Wer wirbt, will vor allem überzeugen.
+  - ✗ Es ist Wahlwerbung der NSDAP und deshalb als Quelle unbrauchbar. Über die Zeit sagt es wenig aus. – Auch Propaganda ist eine Quelle. Sie zeigt, welche Angst die NSDAP schüren wollte.
+- Lösung: Es ist Wahlwerbung der NSDAP, die Angst machen soll. Dass Kommunisten den Brand legten, belegt sie nicht.
+- Erklärung: Propaganda ist als Quelle wertvoll, weil sie zeigt, wie die Nationalsozialisten Stimmung machten. Ob ihre Behauptung stimmt, beweist sie aber nicht.
 - Link: [../?via=tutor#plakat-absicht](../?via=tutor#plakat-absicht)
 
 ### Aufgabe stufen
 
-- Aufgabe: Ordne diese vier Stufen der Treppe in die Diktatur.
+- Aufgabe: Ordne diese vier Ereignisse.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Reichstag brennt, 2. Eine Verordnung setzt Grundrechte außer Kraft, 3. Die Reichstagswahl macht die NSDAP zur stärksten Partei, 4. Der Reichstag beschließt das Ermächtigungsgesetz
-- Erklärung: Vom Brand am 27. Februar über die Verordnung am 28. Februar und die Wahl am 5. März bis zum Gesetz am 23. März vergingen keine vier Wochen.
+- Lösung: 1. Der Reichstag brennt, 2. Eine Notverordnung setzt Grundrechte außer Kraft, 3. Die Reichstagswahl bringt der NSDAP viele Stimmen, aber keine eigene Mehrheit, 4. Der Reichstag beschließt das Ermächtigungsgesetz
+- Erklärung: Der Brand (27. Februar) diente als Begründung für die Verordnung (28. Februar). Danach folgten die Wahl (5. März) und die Abstimmung über das Gesetz (23. März). Das alles dauerte keine vier Wochen.
 - Link: [../?via=tutor#stufen](../?via=tutor#stufen)
 
 ### Aufgabe gesetz-aussagen
@@ -152,12 +166,12 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Welche Aussagen über das Ermächtigungsgesetz stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen. – Die Form war eingehalten. Die Umstände (Verhaftungen, SA vor dem Saal) waren es nicht.
-  - ✓ Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung. – Das ist der Kern von Artikel 1 und 2.
-  - ✗ Es hob die Weimarer Verfassung offiziell auf. – Die Verfassung blieb dem Namen nach in Kraft. Sie galt aber nicht mehr.
-  - ✗ Alle Parteien im Reichstag stimmten zu. – Die SPD stimmte mit Nein. Die KPD fehlte.
+  - ✓ Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen. – Die nötige Mehrheit kam zustande. Frei war die Abstimmung aber nicht, denn Abgeordnete waren verhaftet und SA-Männer standen im Saal.
+  - ✓ Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung. – Genau das steht in Artikel 1 und 2.
+  - ✗ Es hob die Weimarer Verfassung offiziell auf. – Die Verfassung wurde nie offiziell abgeschafft. Die Regierung konnte sie aber nun umgehen.
+  - ✗ Die SPD und die KPD stimmten im Saal gemeinsam mit Nein. – Die SPD stimmte mit Nein. Die KPD fehlte.
 - Lösung: Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen.; Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung.
-- Erklärung: Das Gesetz war formal ein Gesetz. Es erlaubte der Regierung, die Verfassung zu umgehen.
+- Erklärung: Das Gesetz sah rechtmäßig aus. Trotzdem erlaubte es der Regierung, die Verfassung zu umgehen.
 - Link: [../?via=tutor#gesetz-aussagen](../?via=tutor#gesetz-aussagen)
 
 ### Aufgabe pfeile-weg
@@ -165,12 +179,12 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Die Regierung konnte nun allein Gesetze machen. Welche Pfeile des Schaubilds verlieren damit ihre Wirkung?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Reichstag stürzt den Reichskanzler. – Ein Kanzler mit eigenen Gesetzen ist vom Reichstag kaum noch abhängig.
-  - ✓ Der Reichstag hebt Notverordnungen auf. – Die Regierung brauchte keine Notverordnung mehr, sie machte Gesetze.
+  - ✓ Der Reichstag stürzt den Reichskanzler. – Wer selbst Gesetze macht, braucht den Reichstag nicht mehr. Der Reichstag konnte die Regierung praktisch nicht mehr stürzen.
+  - ✓ Der Reichstag hebt Notverordnungen auf. – Die Regierung brauchte keine Notverordnungen mehr, weil sie nun selbst Gesetze machte.
   - ✗ Die Wahlberechtigten wählen den Reichstag. – Dieser Pfeil fiel erst im Juli 1933 weg, als nur noch eine Partei bestand.
   - ✗ Der Reichspräsident ernennt den Reichskanzler. – Dieses Amt bestand bis zu Hindenburgs Tod im August 1934.
 - Lösung: Der Reichstag stürzt den Reichskanzler.; Der Reichstag hebt Notverordnungen auf.
-- Erklärung: Zuerst fiel die Kontrolle der Regierung weg, dann die Wahl, dann das Amt des Präsidenten.
+- Erklärung: Zuerst verlor der Reichstag praktisch die Kontrolle über die Regierung. Später fielen die freie Wahl und das Amt des Reichspräsidenten weg.
 - Link: [../?via=tutor#pfeile-weg](../?via=tutor#pfeile-weg)
 
 ### Aufgabe kroll
@@ -178,7 +192,7 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Der Reichstag stimmte im März 1933 in seinem eigenen Gebäude über das Gesetz ab.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Gebäude war ausgebrannt. Die Sitzung fand in der Kroll-Oper statt.
+- Erklärung: Das Gebäude war ausgebrannt. Deshalb fand die Sitzung in der Kroll-Oper statt.
 - Link: [../?via=tutor#kroll](../?via=tutor#kroll)
 
 ### Aufgabe texte-zuordnen
@@ -186,5 +200,5 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Ordne jeden Text seiner Wirkung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Verordnung vom 28. Februar 1933 – Grundrechte werden außer Kraft gesetzt, Verhaftungen ohne Gericht sind möglich.; Ermächtigungsgesetz vom 24. März 1933 – Die Regierung beschließt Gesetze, auch gegen die Verfassung.; Rede von Otto Wels vom 23. März 1933 – Ein öffentliches Nein aus der Opposition.
-- Erklärung: Verordnung und Gesetz sind Rechtstexte der Macht, die Rede ist die Stimme gegen sie.
+- Erklärung: Mit der Verordnung und dem Gesetz sicherte sich die Regierung Macht. Die Rede von Wels widersprach.
 - Link: [../?via=tutor#texte-zuordnen](../?via=tutor#texte-zuordnen)

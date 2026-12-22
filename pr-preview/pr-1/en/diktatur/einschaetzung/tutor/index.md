@@ -42,9 +42,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - self-assessment of the chapter
 - “What you need here”
-- “Hitler becomes chancellor”
+- “Hitler becomes Reich chancellor”
 - “The Enabling Act”
-- “Gleichschaltung”
+- “Gleichschaltung (bringing into line)”
 
 ### Chapter “Worldview and propaganda”
 

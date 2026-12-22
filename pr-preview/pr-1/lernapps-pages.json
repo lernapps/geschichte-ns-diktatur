@@ -14,8 +14,8 @@
     {
       "path": "machtuebernahme/ernennung/",
       "title": {
-        "de": "Hitler wird Kanzler",
-        "en": "Hitler becomes chancellor"
+        "de": "Hitler wird Reichskanzler",
+        "en": "Hitler becomes Reich chancellor"
       },
       "competencies": [
         "machtuebernahme-1933"
@@ -35,7 +35,7 @@
       "path": "machtuebernahme/gleichschaltung/",
       "title": {
         "de": "Gleichschaltung",
-        "en": "Gleichschaltung"
+        "en": "Gleichschaltung (bringing into line)"
       },
       "competencies": [
         "gleichschaltung"

@@ -39,43 +39,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Widerstand gegen den Nationalsozialismus“
 
-Formen und Gruppen des Widerstands, zum Beispiel die Weiße Rose und das Attentat vom 20. Juli 1944, und was sie uns heute bedeuten.
+Wie Menschen Widerstand leisteten, zum Beispiel die Weiße Rose und die Verschwörer vom 20. Juli 1944. Und was das für uns heute bedeutet.
 
 ### Nein sagen
 
-Auf dieser Seite kannst du Formen und Gruppen des Widerstands nennen, zum Beispiel die Weiße Rose und das Attentat vom 20. Juli 1944. Du kannst beurteilen, was sie bewirkten.
+Auf dieser Seite lernst du, Formen und Gruppen des Widerstands zu nennen, zum Beispiel die Weiße Rose und das Attentat vom 20. Juli 1944. Du lernst auch zu beurteilen, was der Widerstand bewirkte.
 
-**Widerstand** heißt, gegen den NS-Staat zu handeln. Er hatte viele Formen: Flugblätter, Hilfe für Verfolgte, Streiks, offene Kritik, Attentate. Wer Widerstand leistete, riskierte Haft und Tod. Er konnte die Diktatur nicht stürzen. Er zeigt, dass es Handlungsspielräume gab.
+**Widerstand** heißt, gegen den NS-Staat zu handeln. NS ist die Abkürzung für „nationalsozialistisch“. Er hatte viele Formen: Flugblätter, Hilfe für Verfolgte, Streiks, offene Kritik und Attentate. Wer Widerstand leistete, riskierte Haft und Tod. Trotzdem taten es Menschen.
+
+Der Widerstand konnte die Diktatur nicht stürzen, und der Staat verfolgte ihn hart. Er zeigt aber, dass Menschen Handlungsspielräume hatten.
 
 - **Widerstand**: Handeln gegen den NS-Staat, aus politischen, religiösen oder moralischen Gründen, trotz der Gefahr.
 
 ### Menschen und Gruppen
 
-**Die Weiße Rose:** Studierende in München um Sophie und Hans Scholl, Christoph Probst, Alexander Schmorell und Willi Graf schrieben 1942 und 1943 Flugblätter. Sophie Scholl war als Jugendliche selbst im BDM (Bund Deutscher Mädel, der Mädchenverband der Hitler-Jugend) gewesen. Am 18. Februar 1943 verteilten Hans und Sophie Scholl Flugblätter in der Münchner Universität und wurden entdeckt. Der Volksgerichtshof, ein NS-Sondergericht, verurteilte sie am 22. Februar 1943 zum Tode, am selben Tag wurden sie hingerichtet. Sophie war 21, Hans 24 Jahre alt.
+Wer leistete Widerstand, und warum?
 
-**Der 20. Juli 1944:** Offiziere um Claus Schenk Graf von Stauffenberg versuchten, Hitler mit einer Bombe zu töten und die Regierung zu stürzen. Das Attentat scheiterte. Viele Beteiligte wurden hingerichtet.
+**Die Weiße Rose:** Studierende in München um Sophie und Hans Scholl, Christoph Probst, Alexander Schmorell und Willi Graf schrieben 1942 und 1943 Flugblätter. Sie wollten nicht schweigen und andere Menschen aufrütteln. Sophie Scholl hatte als Jugendliche selbst im BDM (Bund Deutscher Mädel, dem Mädchenverband der Hitler-Jugend) mitgemacht. Später wandte sie sich vom NS-Staat ab. Am 18. Februar 1943 verteilten Hans und Sophie Scholl Flugblätter in der Münchner Universität und wurden entdeckt. Der Volksgerichtshof, ein NS-Sondergericht, verurteilte sie am 22. Februar 1943 zum Tode. Am selben Tag wurden sie hingerichtet. Sophie war 21, Hans 24 Jahre alt.
 
-**Georg Elser:** Der Schreiner baute 1939 allein eine Bombe im Münchner Bürgerbräukeller. Hitler hatte den Saal früher verlassen. Elser wurde 1945 in Dachau ermordet.
+**Der 20. Juli 1944:** Offiziere um Claus Schenk Graf von Stauffenberg wollten die Morde und anderen Verbrechen des NS-Staats und den aussichtslosen Krieg beenden. Deshalb versuchten sie, Hitler mit einer Bombe zu töten und die Regierung zu stürzen. Das Attentat scheiterte. Viele Beteiligte wurden hingerichtet.
 
-**Bischof von Galen:** Er predigte am 3. August 1941 gegen die Ermordung kranker Menschen.
+**Georg Elser:** Der Schreiner wollte noch mehr Blutvergießen im Krieg verhindern. Deshalb baute er 1939 allein eine Bombe in den Münchner Bürgerbräukeller ein, um Hitler zu töten. Doch Hitler hatte den Saal früher verlassen. Elser wurde 1945 in Dachau ermordet.
 
-Daneben gab es Hilfe für Verfolgte und den Widerstand von Gewerkschaftern, Sozialdemokraten und Kommunisten. Einen von ihnen kennst du schon: Wilhelm Leuschner.
+**Bischof von Galen:** Der NS-Staat ließ kranke Menschen töten, weil er ihr Leben für wertlos erklärte. Der katholische Bischof hielt das für Mord. Deshalb predigte er am 3. August 1941 öffentlich dagegen.
+
+**Weitere Menschen:** Manche halfen Verfolgten. Auch Gewerkschafter, Sozialdemokraten und Kommunisten leisteten Widerstand. Ihre Organisationen hatten die Nationalsozialisten verboten oder zerschlagen. Einen dieser Menschen kennst du schon: Wilhelm Leuschner.
+
+Wozu rief die Weiße Rose auf? So beginnt ihr erstes Flugblatt:
 
 > Nichts ist eines Kulturvolkes unwürdiger, als sich ohne Widerstand von einer verantwortungslosen und dunklen Trieben ergebenen Herrscherclique »regieren« zu lassen.
 >
 > – Weiße Rose, Flugblatt I, Beginn, 1942
 
+Wer schrieb das Flugblatt, für wen und wozu? Das zeigt das Quellenkärtchen.
+
 Quellenkärtchen: Flugblatt I der Weißen Rose:
 - Was? | Ein Flugblatt.
 - Wer? | Hans Scholl und Alexander Schmorell, Studenten.
 - Wann? | Juni oder Juli 1942.
-- Für wen? | Für Gebildete in Deutschland, heimlich verschickt.
+- Für wen? | Für gebildete Menschen in Deutschland. Es wurde heimlich verschickt.
 - Warum? | Sie wollten Menschen aufrütteln und zum Widerstand bewegen.
-- Überrest oder Tradition? | Überrest. Der Wortlaut stammt aus einer späteren Ausgabe.
+- Überrest oder Tradition? | Überrest, denn das Flugblatt stammt aus der Zeit selbst. Der Wortlaut hier folgt aber einer späteren Ausgabe.
 
 ### Was das heute bedeutet
 
-Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet so. Gedenkorte wie die Gedenkstätte Deutscher Widerstand in Berlin und die Gedenkstätte Dachau erinnern an die Verfolgten und an die, die widerstanden. Auch Stolpersteine vor Häusern erinnern an einzelne Menschen.
+**Erinnern:** Die Gedenkstätte Deutscher Widerstand in Berlin und die Gedenkstätte Dachau erinnern an die Verfolgten und an die Menschen, die Widerstand leisteten. Auch Stolpersteine vor Häusern erinnern an einzelne Menschen.
+
+**Schützen:** Das Grundgesetz von 1949 antwortet auch auf die NS-Diktatur. Das Grundgesetz ist unsere Verfassung. Artikel 1, Absatz 1 lautet:
 
 > Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.
 >
@@ -95,30 +105,32 @@ Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet 
 
 - Aufgabe `grundgesetz` (unten)
 
+- Aufgabe `handeln-erklaeren` (unten)
+
 ### Aufgabe flugblatt-absicht
 
-- Aufgabe: Wie ordnest du den Anfang des Flugblatts I der Weißen Rose ein?
+- Aufgabe: Was für eine Schrift ist das erste Flugblatt der Weißen Rose, und was wollte sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte. – Der Text spricht die Leserinnen und Leser an und fordert sie zum Handeln auf.
-  - ✗ Ein Wahlaufruf einer Partei vor einer Wahl. – Es gab 1942 keine freien Wahlen mehr.
-  - ✗ Ein Bericht der Regierung über die Lage im Land. – Die Regierung wird darin scharf kritisiert.
-  - ✗ Ein Brief der Verfasser an Freunde, nur für private Zwecke. – Es wurde verteilt, damit viele es lesen.
+  - ✓ Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte. – Der Text wendet sich an seine Leser und will, dass sie nicht länger ohne Widerstand bleiben.
+  - ✗ Eine öffentlich verkaufte Zeitung, die Gebildete über Politik informieren wollte. – Das Flugblatt wurde heimlich verschickt, und es will mehr als informieren.
+  - ✗ Eine heimlich verbreitete Schrift, die Gebildeten zum Abwarten raten wollte. – Der Anfang nennt es unwürdig, ohne Widerstand zu bleiben.
+  - ✗ Ein vertraulicher Brief, der die Regierung um mildere Gesetze bitten wollte. – Der Text greift die Herrschenden scharf an und bittet sie um nichts.
 - Lösung: Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte.
-- Erklärung: Der Text zeigt, was die Verfasser wollten. Ob er wirkte, zeigen andere Quellen.
+- Erklärung: Der Text zeigt, was die Verfasser wollten. Ob er auch wirkte, müssen andere Quellen zeigen.
 - Link: [../?via=tutor#flugblatt-absicht](../?via=tutor#flugblatt-absicht)
 
 ### Aufgabe formen
 
-- Aufgabe: Ordne jedem Namen die Form des Widerstands zu.
+- Aufgabe: Wie leisteten diese Menschen Widerstand? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Weiße Rose – Flugblätter gegen das Regime.; Georg Elser – Bombenanschlag auf Hitler 1939, allein geplant.; Claus Schenk Graf von Stauffenberg – Attentat und Umsturzversuch am 20. Juli 1944.; Bischof von Galen – Predigt gegen die Ermordung kranker Menschen.
-- Erklärung: Der Widerstand kam aus Universität, Armee, Kirche und aus einzelnen Menschen.
+- Lösung: Weiße Rose – Flugblätter gegen den NS-Staat.; Georg Elser – Bombenanschlag auf Hitler 1939, allein geplant.; Claus Schenk Graf von Stauffenberg – Attentat und Umsturzversuch am 20. Juli 1944.; Bischof von Galen – Öffentliche Predigt gegen die Ermordung Kranker.
+- Erklärung: Widerstand kam aus der Universität, der Armee und der Kirche und von einzelnen Menschen.
 - Link: [../?via=tutor#formen](../?via=tutor#formen)
 
 ### Aufgabe weisse-rose
 
-- Aufgabe: Ordne die Schritte der Weißen Rose.
+- Aufgabe: Bringe die Schritte der Weißen Rose in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Die Gruppe schreibt und verschickt Flugblätter, 2. Hans und Sophie Scholl verteilen Flugblätter in der Universität, 3. Sie werden entdeckt und verhaftet, 4. Der Volksgerichtshof verurteilt sie, und sie werden hingerichtet
 - Erklärung: Die Flugblätter erschienen 1942 und 1943. Entdeckt wurden die Geschwister am 18. Februar 1943, hingerichtet am 22. Februar.
@@ -130,11 +142,11 @@ Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Flugblätter schreiben und heimlich verteilen. – Die Weiße Rose tat genau das.
-  - ✓ Verfolgte verstecken oder warnen. – Hilfe für Verfolgte war eine Form des Widerstands, weil sie dem Staat widersprach.
-  - ✓ Ein Attentat auf Hitler planen. – Das taten Elser und die Gruppe um Stauffenberg.
+  - ✓ Verfolgte verstecken oder warnen. – Wer Verfolgten half, handelte gegen den Staat, denn dieser wollte sie verfolgen.
+  - ✓ Ein Attentat auf Hitler planen. – Elser und die Offiziere um Stauffenberg wollten Hitler töten.
   - ✗ In einem Verein weiter mitmachen und zu allem schweigen. – Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
 - Lösung: Flugblätter schreiben und heimlich verteilen.; Verfolgte verstecken oder warnen.; Ein Attentat auf Hitler planen.
-- Erklärung: Widerstand hat viele Formen. Entscheidend ist, dass Menschen gegen den Staat handelten.
+- Erklärung: Widerstand hatte viele Formen. Gemeinsam war ihnen, dass Menschen gegen den Staat handelten.
 - Link: [../?via=tutor#widerstand-formen](../?via=tutor#widerstand-formen)
 
 ### Aufgabe urteil-widerstand
@@ -142,23 +154,37 @@ Das Grundgesetz von 1949 antwortet auch auf diese Zeit. Sein erster Satz lautet 
 - Aufgabe: Was wussten die Menschen im NS-Staat, und was konnten sie tun? Welches Urteil ist durch das Kapitel am besten gestützt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele wussten genug, um zu merken, dass Gegner verfolgt wurden. Die Spielräume waren klein, aber es gab sie. – Sopade-Bericht, Terror und Widerstand zeigen das zusammen.
-  - ✗ Niemand wusste etwas, deshalb konnte niemand etwas tun. – Das widerspricht dem Bericht über die Angst und den Beispielen des Widerstands.
-  - ✗ Alle wussten alles und stimmten allem zu. – Die Menschen verhielten sich sehr verschieden. Es gab Begeisterung, Angst, Hilfe und Widerstand.
-  - ✗ Widerstand war unmöglich, weil der Staat alles lückenlos kontrollierte. – Er war gefährlich, aber er geschah.
-- Lösung: Viele wussten genug, um zu merken, dass Gegner verfolgt wurden. Die Spielräume waren klein, aber es gab sie.
-- Erklärung: Dein Urteil ist gut, wenn es Wissen, Spielraum und Handeln zugleich berücksichtigt.
+  - ✓ Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn. – Darauf weisen der Bericht der Sopade, der offene Terror und die Beispiele für Widerstand zusammen hin.
+  - ✗ Niemand merkte etwas von der Verfolgung. Deshalb konnte auch keiner etwas tun. – Das widerspricht dem Bericht über die Angst und den Beispielen des Widerstands.
+  - ✗ Alle wussten über alles Bescheid. Trotzdem stimmten sie dem Staat in allem zu. – Die Menschen verhielten sich sehr verschieden. Es gab Begeisterung, Angst, Hilfe und Widerstand.
+  - ✗ Der Staat kontrollierte alles lückenlos. Deshalb war jeder Widerstand unmöglich. – Widerstand war gefährlich, trotzdem gab es ihn.
+- Lösung: Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn.
+- Erklärung: Ein gutes Urteil fragt zugleich, was Menschen wussten, welchen Spielraum sie hatten und was sie taten.
 - Link: [../?via=tutor#urteil-widerstand](../?via=tutor#urteil-widerstand)
 
 ### Aufgabe grundgesetz
 
-- Aufgabe: Welcher Erfahrung antwortet Artikel 1 des Grundgesetzes unter anderem?
+- Aufgabe: Auf welche Erfahrung antwortet Artikel 1 des Grundgesetzes unter anderem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dem NS-Staat, in dem die Staatsgewalt keine Grenzen hatte. – Der Artikel bindet jede staatliche Gewalt an die Menschenwürde.
-  - ✗ Der Wirtschaftskrise vor der Machtübernahme. – Der Artikel regelt keine Wirtschaft, sondern die Pflicht des Staates.
-  - ✗ Dem Kaiserreich vor dem Ersten Weltkrieg. – Der Bezug ist die Zeit der NS-Diktatur, die dem Grundgesetz unmittelbar vorausging.
-  - ✗ Dem ständigen Streit der Parteien in Weimar. – Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen.
-- Lösung: Dem NS-Staat, in dem die Staatsgewalt keine Grenzen hatte.
-- Erklärung: Menschenwürde und Grenzen der Staatsgewalt sind die Lehre aus der Diktatur.
+  - ✓ Auf den NS-Staat, in dem die Staatsgewalt keine Grenzen kannte. – Der Artikel verpflichtet jede staatliche Gewalt, die Würde des Menschen zu achten.
+  - ✗ Auf die Wirtschaftskrise, in der viele Menschen ihre Arbeit verloren. – Der Artikel regelt nicht die Wirtschaft, sondern die Pflicht des Staates gegenüber den Menschen.
+  - ✗ Auf das Kaiserreich, in dem Frauen noch kein Wahlrecht hatten. – Der Artikel spricht von der Würde jedes Menschen, nicht vom Wahlrecht.
+  - ✗ Auf den Streit der Parteien, der die Weimarer Regierungen lähmte. – Der Artikel verpflichtet den Staat gegenüber dem einzelnen Menschen. Er regelt keinen Parteienstreit.
+- Lösung: Auf den NS-Staat, in dem die Staatsgewalt keine Grenzen kannte.
+- Erklärung: Aus der Diktatur folgt die Lehre, dass die Staatsgewalt Grenzen braucht und jeden Menschen achten muss.
 - Link: [../?via=tutor#grundgesetz](../?via=tutor#grundgesetz)
+
+### Aufgabe handeln-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Menschen in der NS-Diktatur war und was sie dazu brachte, mitzumachen, wegzusehen oder Widerstand zu leisten. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke an Zuschauer, Wähler und Einrichtungen wie Gerichte oder Zeitungen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du beschreibst die Lage, also den Terror und die Angst vor Haft ohne Gericht. Quelle: [/diktatur/terror/#terror](../../../diktatur/terror/#terror)
+  - P2 (Inhalt) Du nennst Gründe, warum Menschen mitmachten oder wegsahen, ohne sie damit zu entschuldigen. Quelle: [/diktatur/alltag/#haltungen](../../../diktatur/alltag/#haltungen)
+  - P3 (Inhalt) Du nennst Gründe, warum Menschen trotz der Gefahr Widerstand leisteten. Quelle: [/diktatur/widerstand/#beispiele](../../../diktatur/widerstand/#beispiele)
+  - P4 (Inhalt) Du nennst, was Zuschauern, Wählern oder Einrichtungen ein anderes Handeln ermöglicht hätte, zum Beispiel unabhängige Gerichte und freie Wahlen. Quelle: [/diktatur/totalitaer/#merkmale](../../../diktatur/totalitaer/#merkmale)
+  - P5 (Form) Du verbindest deine Sätze mit „weil“, „deshalb“ oder „trotzdem“.
+- Musterantwort: Die Lage war von Angst geprägt. Die Gestapo verhaftete Gegner, und ohne Gericht konnten sie in ein Konzentrationslager kommen. Zugleich hatten viele wieder Arbeit, und die HJ bot Gemeinschaft. Manche machten mit, weil sie überzeugt oder zufrieden waren, dazugehören oder Nachteile vermeiden wollten. Damit stützten sie den NS-Staat. Andere sahen aus Angst weg und halfen so den Verfolgern. Trotzdem leisteten manche Widerstand. Die Weiße Rose wollte nicht schweigen und andere aufrütteln. Elser wollte noch mehr Blutvergießen verhindern. Bischof von Galen hielt die Tötung Kranker für Mord. Von außen hätte sich viel ändern müssen. Unabhängige Gerichte hätten jede Haft prüfen müssen. Freie Zeitungen hätten über das Unrecht berichten müssen, damit Zuschauer offen darüber sprechen und gemeinsam widersprechen konnten. Und es hätte freie Wahlen geben müssen, in denen man die Regierung abwählen kann.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#handeln-erklaeren](../?via=tutor#handeln-erklaeren)

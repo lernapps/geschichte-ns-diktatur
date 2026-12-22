@@ -42,7 +42,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Hitler wird Kanzler“ · Aufgaben A1, A2, A3
+- „Hitler wird Reichskanzler“ · Aufgaben A1, A2, A3
 - „Das Ermächtigungsgesetz“ · Aufgaben A4, A5, A6
 - „Gleichschaltung“ · Aufgaben A7, A8, A9
 
@@ -63,9 +63,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe rechtmaessig der Seite „Hitler wird Kanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe weg-zur-kanzlerschaft der Seite „Hitler wird Kanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe kabinett-personen der Seite „Hitler wird Kanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe rechtmaessig der Seite „Hitler wird Reichskanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe weg-zur-kanzlerschaft der Seite „Hitler wird Reichskanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe kabinett-personen der Seite „Hitler wird Reichskanzler“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe wels-absicht der Seite „Das Ermächtigungsgesetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe gesetz-aussagen der Seite „Das Ermächtigungsgesetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe stufen der Seite „Das Ermächtigungsgesetz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

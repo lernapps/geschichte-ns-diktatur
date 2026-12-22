@@ -1,6 +1,6 @@
-# Hitler wird Kanzler – für deinen KI-Tutor
+# Hitler wird Reichskanzler – für deinen KI-Tutor
 
-Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatur“ von lernapps.net, gerade auf der Seite „Hitler wird Kanzler“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
+Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatur“ von lernapps.net, gerade auf der Seite „Hitler wird Reichskanzler“, und steckt dort in einer Aufgabe. Gelöst wird in der App, sie prüft die Antworten. Du erklärst.
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
@@ -37,27 +37,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - `klar-und-woertlich`: Schreib wörtlich: keine Ironie, keine Redewendungen. Im Gegensatz zu oben fragst du am Anfang mit zwei oder drei Antworten zur Auswahl und nennst immer „Abschnitt x von y“.
 - `rechnen-anschaulich`: Zeig Zahlen der Seite als Menge, z. B. „37 sind 3 Zehner und 7 Einer“, aber nie das Ergebnis einer Aufgabe. Ein Schritt pro Nachricht, nie Zeitdruck.
 
-## Kontext: die Seite „Hitler wird Kanzler“
+## Kontext: die Seite „Hitler wird Reichskanzler“
 
-Wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde – durch eine Ernennung, nicht durch einen Umsturz.
+Wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Er stürzte niemanden, sondern wurde ernannt.
 
 ### Eine Demokratie endet
 
 **Leitfrage des Kapitels: Wie konnte die Demokratie 1933 in wenigen Monaten enden, ohne dass jemand die Verfassung abschaffte?**
 
-Dieses Kapitel handelt auch von Gewalt gegen politische Gegner. Es beschreibt sie sachlich und zeigt keine Bilder von Opfern.
+In diesem Kapitel geht es auch um Gewalt gegen politische Gegner. Der Text beschreibt sie sachlich und zeigt keine Bilder von Opfern.
 
-Auf dieser Seite kannst du erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Du baust auf der Weimarer Verfassung auf.
+Auf dieser Seite lernst du zu erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Dafür brauchst du die Weimarer Verfassung.
+
+Wann geschah das, und was war davor? Darauf antwortet der Zeitstrahl.
 
 Interaktiv: Zeitstrahl: die Jahre 1933 und 1934, nach der Weimarer Verfassung 1919 und der Weltwirtschaftskrise 1929.
 
 ### Eine Ernennung, kein Umsturz
 
-Am 30. Januar 1933 ernannte Reichspräsident Paul von Hindenburg Adolf Hitler zum **Reichskanzler**. Hitler führte die **NSDAP** (Nationalsozialistische Deutsche Arbeiterpartei). Die Verfassung erlaubte diese Ernennung ausdrücklich:
+Am 30. Januar 1933 ernannte Reichspräsident Paul von Hindenburg Adolf Hitler zum **Reichskanzler**. Hitler führte die **NSDAP** (Nationalsozialistische Deutsche Arbeiterpartei). Er lehnte die Demokratie ab und wollte die Macht für sich und seine Partei. Trotzdem war seine Ernennung erlaubt, denn in der Verfassung stand:
 
 > Der Reichskanzler und auf seinen Vorschlag die Reichsminister werden vom Reichspräsidenten ernannt und entlassen.
 >
 > – Weimarer Reichsverfassung, Artikel 53, 1919
+
+Wer schrieb diesen Satz, wann und wozu? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert.
 
 Quellenkärtchen: Artikel 53 der Reichsverfassung:
 - Was? | Ein Verfassungsartikel.
@@ -67,9 +71,15 @@ Quellenkärtchen: Artikel 53 der Reichsverfassung:
 - Warum? | Er regelt, wer die Regierung bildet.
 - Überrest oder Tradition? | Überrest, ein Rechtstext der Zeit.
 
-Die Nationalsozialisten nannten ihren Aufstieg später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht: Er bekam sie übertragen. Heute sagt man **Machtübernahme** oder Machtübertragung.
+**Ein Wort der Täter:** Die Nationalsozialisten nannten den 30. Januar später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht, denn er bekam sie übertragen. Heute sagt man deshalb **Machtübernahme** oder Machtübertragung.
 
-Warum ernannte Hindenburg ihn? Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Keine Regierung hatte eine Mehrheit. Berater Hindenburgs wie Franz von Papen wollten Hitler „einrahmen“: Im Kabinett saßen nur drei Nationalsozialisten, die übrigen Minister waren Konservative. Sie dachten, sie könnten ihn kontrollieren. Das war ein Irrtum.
+**Die Lage 1932:** Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
+
+**Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD und KPD. Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
+
+**Der Irrtum:** Im Kabinett, also in der Regierung, saßen nur drei Nationalsozialisten. Die übrigen Minister waren Konservative. Papen wurde Vizekanzler, also Hitlers Stellvertreter. Alfred Hugenberg, Chef einer konservativen Partei, wurde Wirtschaftsminister. Der Nationalsozialist Wilhelm Frick wurde Innenminister. Deshalb glaubten die Berater, sie könnten Hitler „einrahmen“, also kontrollieren. Das war ein folgenschwerer Irrtum.
+
+Wie stark war die NSDAP bei den Wählern? Darauf antwortet die Tabelle.
 
 Stimmenanteil der NSDAP bei Reichstagswahlen (gerundet, nach den amtlichen Ergebnissen):
 - Wahl | Stimmenanteil
@@ -83,7 +93,7 @@ Stimmenanteil der NSDAP bei Reichstagswahlen (gerundet, nach den amtlichen Ergeb
 
 **Merke: Die Treppe beginnt**
 
-Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten streichst du Stück für Stück durch, was die Demokratie schützte. Das ist die Treppe in die Diktatur.
+Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten siehst du, wie Stück für Stück wegfällt, was die Demokratie schützte. Diese Schritte nennen wir die Treppe in die Diktatur. Die Ernennung ist die erste Stufe.
 
 ### Übung
 
@@ -102,12 +112,12 @@ Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten strei
 - Aufgabe: Hindenburg ernannte Hitler am 30. Januar 1933. Was sagt Artikel 53 dazu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Präsident durfte den Kanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen. – Der Artikel nennt nur den Präsidenten. Der Reichstag konnte einen Kanzler erst danach stürzen.
-  - ✗ Der Präsident durfte nur einen Kanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte. – Davon steht nichts im Artikel. Die Wahl durch den Reichstag gab es für den Kanzler nicht.
-  - ✗ Der Präsident durfte nur einen Kanzler ernennen, der Mitglied der stärksten Partei war. – Auch das steht nicht im Artikel. Papen war 1932 Kanzler ohne Mehrheit im Reichstag.
-  - ✗ Der Präsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war. – Hitler war seit 1932 deutscher Staatsbürger. Der Artikel stellt keine Bedingung an die Person.
-- Lösung: Der Präsident durfte den Kanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
-- Erklärung: Die Ernennung war rechtlich in Ordnung. Das Problem war, wofür Hitler das Amt später nutzte.
+  - ✓ Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen. – Der Artikel nennt nur den Reichspräsidenten. Der Reichstag konnte einen Reichskanzler erst danach stürzen.
+  - ✗ Der Reichspräsident durfte nur einen Reichskanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte. – Davon steht nichts im Artikel. Der Reichstag wählte den Reichskanzler nicht.
+  - ✗ Der Reichspräsident durfte nur einen Reichskanzler ernennen, der Mitglied der stärksten Partei war. – Auch das steht nicht im Artikel. Papen war 1932 sogar Reichskanzler ohne eine Mehrheit im Reichstag.
+  - ✗ Der Reichspräsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war. – Hitler war seit 1932 deutscher Staatsbürger. Außerdem stellt der Artikel keine Bedingung an die Person.
+- Lösung: Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
+- Erklärung: Die Ernennung war rechtlich in Ordnung. Das Problem war, dass Hitler das Amt später nutzte, um die Demokratie zu beseitigen.
 - Link: [../?via=tutor#rechtmaessig](../?via=tutor#rechtmaessig)
 
 ### Aufgabe weg-zur-kanzlerschaft
@@ -120,15 +130,15 @@ Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten strei
 
 ### Aufgabe gruende
 
-- Aufgabe: Die NSDAP hatte im November 1932 Stimmen verloren. Welche Gründe erklären, dass Hitler trotzdem Kanzler wurde?
+- Aufgabe: Die NSDAP hatte im November 1932 Stimmen verloren. Welche Gründe erklären, dass Hitler trotzdem Reichskanzler wurde?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren. – Diese Rechnung („Einrahmung“) erklärt die Zusammensetzung des Kabinetts.
-  - ✓ Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung. – Die Präsidialkabinette von Papen und Schleicher waren gescheitert.
+  - ✓ Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren. – Dieser Plan („Einrahmung“) erklärt, warum im Kabinett so viele Konservative saßen.
+  - ✓ Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung. – Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
   - ✗ Die NSDAP hatte im November 1932 die absolute Mehrheit der Sitze im Reichstag gewonnen. – Sie blieb mit etwa 33 % klar darunter.
-  - ✗ Hindenburg hatte Hitler schon lange geschätzt und ihn seit 1930 als Kanzler gewollt. – Hindenburg lehnte Hitler lange ab. Erst der Druck seiner Berater Ende Januar 1933 änderte das.
+  - ✗ Hindenburg hatte Hitler schon lange geschätzt und ihn seit 1930 als Reichskanzler gewollt. – Hindenburg lehnte Hitler lange ab. Erst der Druck seiner Berater Ende Januar 1933 änderte das.
 - Lösung: Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren.; Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung.
-- Erklärung: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer glaubten, Hitler zähmen zu können.
+- Erklärung: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer Hitler für kontrollierbar hielten.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)
 
 ### Aufgabe mehrheit-kabinett
@@ -136,13 +146,13 @@ Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten strei
 - Aufgabe: Im Kabinett vom 30. Januar 1933 stellte die NSDAP die Mehrheit der Minister.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Nur drei Mitglieder waren Nationalsozialisten, darunter Hitler selbst. Genau darauf baute die Rechnung der Konservativen.
+- Erklärung: Nur drei Mitglieder waren Nationalsozialisten, darunter Hitler selbst. Deshalb glaubten die Konservativen, sie könnten ihn kontrollieren.
 - Link: [../?via=tutor#mehrheit-kabinett](../?via=tutor#mehrheit-kabinett)
 
 ### Aufgabe kabinett-personen
 
 - Aufgabe: Ordne die Personen ihrer Rolle im Januar 1933 zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Paul von Hindenburg – Reichspräsident, ernannte den Kanzler; Franz von Papen – Vizekanzler, wollte Hitler „einrahmen“; Alfred Hugenberg – Konservativer Parteiführer, Wirtschaftsminister; Wilhelm Frick – Nationalsozialist, Innenminister
-- Erklärung: Im Kabinett standen Konservative und Nationalsozialisten nebeneinander. Mit dem Innenministerium bekam die NSDAP die Polizeigewalt, wenn auch zunächst nur im Reich.
+- Lösung: Paul von Hindenburg – Reichspräsident, ernannte den Reichskanzler; Franz von Papen – Vizekanzler, wollte Hitler „einrahmen“; Alfred Hugenberg – Konservativer Parteiführer, Wirtschaftsminister; Wilhelm Frick – Nationalsozialist, Innenminister
+- Erklärung: Im Kabinett saßen Konservative und Nationalsozialisten nebeneinander. Mit dem Innenministerium bekam die NSDAP Einfluss auf die Polizei, zunächst aber nur für das Reich.
 - Link: [../?via=tutor#kabinett-personen](../?via=tutor#kabinett-personen)

@@ -42,7 +42,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Hitler wird Kanzler“
+- „Hitler wird Reichskanzler“
 - „Das Ermächtigungsgesetz“
 - „Gleichschaltung“
 

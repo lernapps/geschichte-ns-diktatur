@@ -39,35 +39,37 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Merkmale einer totalitären Diktatur“
 
-Woran man eine totalitäre Diktatur erkennt, gezeigt am NS-Staat und im Vergleich mit der Demokratie.
+Woran man eine totalitäre Diktatur erkennt. Als Beispiel dient der NS-Staat, im Vergleich mit der Demokratie.
 
 ### Wie unterscheiden sich Diktatur und Demokratie?
 
-Auf dieser Seite kannst du die Merkmale einer **totalitären Diktatur** nennen und am NS-Staat zeigen. Du kennst schon Terror, Propaganda und die Treppe in die Diktatur. Jetzt fasst du sie zusammen.
+Auf dieser Seite lernst du, die Merkmale einer **totalitären Diktatur** zu nennen und am NS-Staat zu zeigen. NS ist die Abkürzung für „nationalsozialistisch“. Du kennst schon den Terror, die Propaganda und die Treppe in die Diktatur. Jetzt setzt du sie zu einem Bild zusammen.
 
-Eine Diktatur ist **totalitär**, wenn der Staat nicht nur regiert, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit, Denken.
+In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
+
+Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt die Tabelle.
 
 Demokratie von Weimar und NS-Staat im Vergleich:
 - Merkmal | Weimar 1919 | NS-Staat
 - Wahlen | Freie Wahlen mit vielen Parteien. | Nur eine Partei, Wahlen ohne Auswahl.
-- Grundrechte | Meinungs- und Pressefreiheit galten. | Außer Kraft gesetzt, Haft ohne Gericht.
-- Macht | Geteilt zwischen Präsident, Regierung und Reichstag. | Beim „Führer“, ohne Kontrolle.
+- Grundrechte | Meinungs- und Pressefreiheit galten. | Außer Kraft gesetzt. Haft ohne Gericht war möglich.
+- Macht | Geteilt zwischen Reichspräsident, Regierung und Reichstag. | Beim „Führer“ Hitler, den niemand kontrollierte.
 - Medien | Viele Zeitungen mit verschiedenen Meinungen. | Gelenkt vom Propagandaministerium.
-- Jugend | Viele freie Verbände. | Staatsjugend, in die Kinder hineingezogen wurden.
+- Jugend | Viele freie Verbände. | Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.
 
-- **Totalitäre Diktatur**: Eine Herrschaft ohne Kontrolle und ohne freie Wahlen, die mit Ideologie, Propaganda und Terror das ganze Leben der Menschen lenken will.
+- **Totalitäre Diktatur**: Eine Herrschaft ohne Kontrolle und ohne freie Wahlen. Sie will das ganze Leben der Menschen lenken. Dafür nutzt sie eine Ideologie, Propaganda und Terror.
 
 ### Die Merkmale am NS-Staat
 
-Fünf Merkmale zeigen sich im NS-Staat:
+Warum wollte der NS-Staat alles lenken? Die Nationalsozialisten wollten die Menschen nach ihren Vorstellungen formen und ihre eigene Macht sichern. Deshalb zeigen sich im NS-Staat fünf Merkmale:
 
-1. **Eine Ideologie mit Anspruch auf alles:** Die „Volksgemeinschaft“ sollte jeden betreffen.
-2. **Eine Partei und ein „Führer“:** Ohne Wahl, ohne Opposition.
-3. **Kontrolle der Medien:** Presse, Rundfunk und Kino lenkte der Staat.
-4. **Terror gegen Gegner:** Gestapo, SS und Lager.
-5. **Erfassung aller:** Jugendliche kamen in die Hitler-Jugend (HJ) und in den Bund Deutscher Mädel (BDM). Erwachsene gehörten Berufsverbänden und der Arbeitsfront an.
+1. **Eine Ideologie mit Anspruch auf alles:** Jeder sollte sich in die „Volksgemeinschaft“ einfügen. So nannten die Nationalsozialisten ihre Wunschgesellschaft, aus der sie viele Menschen ausschlossen.
+2. **Eine Partei und ein „Führer“:** So ließ sich Hitler nennen. Es gab keine echte Wahl und keine Opposition.
+3. **Kontrolle der Medien:** Der Staat lenkte Presse, Rundfunk und Kino.
+4. **Terror gegen Gegner:** Gestapo, SS und Konzentrationslager verfolgten sie.
+5. **Erfassung aller:** Der Staat wollte niemanden sich selbst überlassen. Deshalb sollten Jugendliche in die Hitler-Jugend (HJ) und in den Bund Deutscher Mädel (BDM) eintreten. Erwachsene gehörten Berufsverbänden und der Arbeitsfront an, dem NS-Verband anstelle der Gewerkschaften.
 
-Nicht jedes Leben war lückenlos gelenkt. Im Alltag blieben Lücken, in denen Menschen sich entscheiden konnten. Davon handelt die nächste Seite.
+Trotzdem lenkte der Staat nicht jedes Leben lückenlos. Im Alltag blieben Lücken, in denen Menschen sich entscheiden konnten. Davon handelt die nächste Seite.
 
 ### Übung
 
@@ -83,8 +85,8 @@ Nicht jedes Leben war lückenlos gelenkt. Im Alltag blieben Lücken, in denen Me
 
 - Aufgabe: Ordne jedem Merkmal ein Beispiel aus dem NS-Staat zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kontrolle der Medien – Zeitungen dürfen nur noch erlaubte Meldungen bringen.; Terror gegen Gegner – Menschen kommen ohne Urteil in ein Lager.; Erfassung aller – Kinder werden Mitglied in einer Staatsjugend.; Eine Partei – Ein Gesetz verbietet jede andere Partei.
-- Erklärung: Jedes Beispiel zeigt, wie eine Kontrolle der Demokratie durch Lenkung ersetzt wurde.
+- Lösung: Kontrolle der Medien – Zeitungen dürfen nur noch erlaubte Meldungen bringen.; Terror gegen Gegner – Menschen kommen ohne Urteil in ein Lager.; Erfassung aller – Kinder werden Mitglied der Hitler-Jugend (HJ).; Eine Partei – Ein Gesetz verbietet jede andere Partei.
+- Erklärung: In jedem Beispiel lenkt der Staat, was in einer Demokratie frei ist.
 - Link: [../?via=tutor#merkmal-beispiel](../?via=tutor#merkmal-beispiel)
 
 ### Aufgabe unterschiede
@@ -92,31 +94,31 @@ Nicht jedes Leben war lückenlos gelenkt. Im Alltag blieben Lücken, in denen Me
 - Aufgabe: Welche Aussagen beschreiben einen Unterschied zwischen dem NS-Staat und der Weimarer Demokratie richtig?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon. – Die Wahlen nach 1933 hatten keine Auswahl.
-  - ✓ Im NS-Staat konnten Menschen ohne Gericht verhaftet werden, in Weimar sollte das nicht sein. – Die Grundrechte wurden außer Kraft gesetzt.
-  - ✗ Im NS-Staat gab es keine Medien mehr. – Es gab Zeitungen, Radio und Kino, aber der Staat lenkte sie.
-  - ✗ Im NS-Staat teilte sich die Macht auf mehr Stellen als in Weimar. – Sie lag beim „Führer“, ohne Kontrolle.
-- Lösung: Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon.; Im NS-Staat konnten Menschen ohne Gericht verhaftet werden, in Weimar sollte das nicht sein.
-- Erklärung: Der Unterschied liegt nicht darin, ob es Medien oder Regeln gab, sondern darin, ob Macht kontrolliert wurde.
+  - ✓ Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon. – Bei den Wahlen nach 1933 konnte man nicht zwischen Parteien wählen.
+  - ✓ Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein. – Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
+  - ✗ Im NS-Staat gab es keine Zeitungen, kein Radio und kein Kino mehr. – Es gab Zeitungen, Radio und Kino, aber der Staat lenkte sie.
+  - ✗ Im NS-Staat teilte sich die Macht auf mehr Stellen als in Weimar. – Die Macht lag beim „Führer“ Hitler, und niemand kontrollierte ihn.
+- Lösung: Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon.; Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein.
+- Erklärung: Medien und Regeln gab es in beiden Staaten. Der Unterschied liegt darin, ob jemand die Macht kontrollieren durfte.
 - Link: [../?via=tutor#unterschiede](../?via=tutor#unterschiede)
 
 ### Aufgabe totalitaer-pruefen
 
-- Aufgabe: Ein Land hat nur eine Partei, lenkt alle Medien, verhaftet Gegner ohne Gericht und zieht Kinder in eine Staatsjugend. Wie ordnest du es ein?
+- Aufgabe: Ein Land hat nur eine Partei, lenkt alle Medien, verhaftet Gegner ohne Gericht und drängt Kinder in eine Jugendorganisation des Staates. Wie ordnest du es ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es hat die Merkmale einer totalitären Diktatur. – Diese vier Merkmale gehören dazu.
-  - ✗ Es ist eine Demokratie, in der die Regierung in einer Krise hart durchgreift. – Demokratien haben freie Wahlen, Opposition und Gerichte, die Macht kontrollieren.
-  - ✗ Es ist eine Demokratie in einer Krise. – Eine Krise erklärt die Merkmale nicht. Ohne Wahlen und Gerichte endet die Demokratie.
-  - ✗ Es ist ein Rechtsstaat, in dem Gerichte die Haft später prüfen. – Im Rechtsstaat prüft ein Gericht eine Haft. Hier gibt es kein Gericht.
-- Lösung: Es hat die Merkmale einer totalitären Diktatur.
-- Erklärung: Entscheidend ist das Zusammenspiel: Erst alle Merkmale zusammen machen die Herrschaft totalitär.
+  - ✓ Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will. – Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
+  - ✗ Es ist eine Demokratie in Not, weil die Regierung Ordnung schaffen will. – Demokratien haben freie Wahlen, eine Opposition und Gerichte, die die Macht kontrollieren.
+  - ✗ Es ist eine Diktatur, aber keine totalitäre, weil es nur um Politik geht. – Der Staat lenkt auch die Medien und die Jugend, also mehr als nur die Politik.
+  - ✗ Es ist ein Rechtsstaat, weil die Regierung eigene Gesetze anwenden kann. – Im Rechtsstaat ist auch der Staat an das Recht gebunden, und Gerichte prüfen die Haft.
+- Lösung: Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will.
+- Erklärung: Entscheidend ist das Zusammenspiel: Die Merkmale zusammen zeigen, dass der Staat das ganze Leben lenken will.
 - Link: [../?via=tutor#totalitaer-pruefen](../?via=tutor#totalitaer-pruefen)
 
 ### Aufgabe luecken
 
-- Aufgabe: In einer totalitären Diktatur wie dem NS-Staat erreichte der Staat tatsächlich jeden Winkel des Lebens.
+- Aufgabe: Im NS-Staat bestimmte der Staat auch, ob jemand wegsah oder einem Verfolgten half.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Der Anspruch war total, die Wirklichkeit hatte Lücken. Menschen konnten mitmachen, wegsehen, helfen oder widerstehen. Darum geht es auf den nächsten Seiten.
+- Erklärung: Der Staat wollte alles lenken, trotzdem blieben Lücken. Deshalb konnten Menschen mitmachen, wegsehen, helfen oder widerstehen. Darum geht es auf den nächsten Seiten.
 - Link: [../?via=tutor#luecken](../?via=tutor#luecken)

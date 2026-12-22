@@ -39,43 +39,49 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The worldview of the Nazis”
 
-The basic ideas of Nazi ideology: “racial doctrine”, “people's community”, “leader principle”, “living space”.
+Four basic ideas of Nazi ideology: “racial doctrine”, “people's community”, “leader principle”, “living space”.
 
 ### What did they believe?
 
 **Key question of the chapter: How did the Nazis want to convince and steer people?**
 
-This chapter also deals with the exclusion and persecution of people. It describes this soberly and shows no pictures of victims.
+This chapter is also about how people were excluded and persecuted. The texts describe this soberly. You will not see pictures of victims.
 
-On this page you can explain the basic ideas of Nazi ideology. An **ideology** is a system of ideas that claims to explain how the world is and how it should be. The propaganda on the next page builds on it.
+Your goal on this page: you can explain the basic ideas of Nazi ideology. In German it is called “NS” ideology, short for “National Socialist”. An **ideology** is a system of ideas. It claims to explain how the world is and how it should be. On the next page you will see how the Nazis spread such ideas with propaganda.
+
+When did the Nazis govern, and what came before? The timeline shows it.
 
 Interactive: Timeline: the Nazi dictatorship from 1933 to 1945, after imperialism and the Weimar constitution.
 
 ### Four basic ideas
 
-Nazi ideology was not an orderly textbook. Four ideas carried it. The words come from the Nazis. That is why they are in quotation marks.
+Nazi ideology was not an orderly textbook. Four ideas carried it. The names for them come from the Nazis. That is why they are in quotation marks.
 
-**"Racial doctrine" (Rassenlehre):** It claimed that people belong to different "races" and that these are worth different amounts. This is scientifically false. All people belong to one species. The doctrine served to exclude groups, above all Jewish people. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+**"Racial doctrine" (Rassenlehre):** The Nazis claimed that people belong to different "races" and that these are worth different amounts. This is scientifically false, because all people belong to one species. The Nazis used this doctrine to justify excluding groups, above all Jewish people. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
 
-**"People's community" (Volksgemeinschaft):** It promised a community of all "fellow members of the people" without quarrels and classes. Those who were not meant to belong were excluded and persecuted, for example Jews, Sinti and Roma, political opponents and people with disabilities.
+**"People's community" (Volksgemeinschaft):** After the crises of the Weimar Republic many people longed for unity. The Nazis used this and promised a community of all "fellow members of the people" (their name for those allowed to belong) without quarrels and classes. Those who were not meant to belong were excluded and persecuted, for example Jews, Sinti and Roma, political opponents and people with disabilities.
 
-**"Leader principle" (Führerprinzip):** A "Führer" decides, everyone else obeys. There was no more election, no criticism and no separation of powers.
+**"Leader principle" (Führerprinzip):** The Nazis rejected democracy. A "Führer" (leader) was to decide alone, and everyone else was to obey. So there were no more free elections, no criticism was allowed and there was no separation of powers. This means that power was no longer shared between parliament, government and courts.
 
-**"Living space" (Lebensraum):** Germany was to conquer land in the east. That led to war. More in the app on the [Second World War](https://lernapps.net/geschichte-zweiter-weltkrieg/).
+**"Living space" (Lebensraum):** The Nazis claimed that the Germans did not have enough room to live. With this they justified that Germany was to conquer land in the east. This aim led to war. More in the app on the [Second World War](https://lernapps.net/geschichte-zweiter-weltkrieg/).
 
 - **Ideology**: A system of ideas that claims to explain how the world is and how it should be.
+
+The party of the Nazis was called the NSDAP. Whom did it want to exclude from the “people's community” as early as 1920? Read point 4 of its programme. A “citizen” belongs to a state and has rights there. A “denomination” is the religious community someone belongs to.
 
 > A citizen can only be someone who is a fellow member of the people. A fellow member of the people can only be someone of German blood, regardless of denomination. No Jew can therefore be a fellow member of the people.
 >
 > – NSDAP, Party programme, point 4, 1920
 
+Who wrote this point, for whom and why? The source card answers these questions. It also asks whether the source is “remains” or “tradition”. Remains were made for their own time, for example a law. A tradition was written down so that people would remember later.
+
 Source card: Nazi Party programme, point 4:
-- What? | A point from the programme of a party.
+- What? | A point from a party programme.
 - Who? | The leadership of the still small Nazi Party in Munich.
 - When? | 24 February 1920, long before the takeover of power.
-- For whom? | For supporters and people at meetings.
+- For whom? | For supporters and for guests at its meetings.
 - Why? | The party wanted to make its aims known and win supporters.
-- Remains or tradition? | Remains, a programme of the time. It shows what the party wanted, not how it later acted.
+- Remains or tradition? | Remains, that is, a text from the time itself. It shows what the party wanted, but not how it later acted.
 
 ### Practice
 
@@ -91,10 +97,10 @@ Source card: Nazi Party programme, point 4:
 
 ### Exercise begriffe
 
-- Task: Match each Nazi term to what it meant.
+- Task: What did the Nazi terms mean? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: “Racial doctrine” – People were supposedly worth different amounts.; “People's community” – A community that excluded others.; “Leader principle” – Orders come from above and criticism is not allowed.; “Living space” – A claim to land in the east.
-- Explanation: Each term belongs to an aim. Together they formed the worldview on which terror and war were built.
+- Solution: “Racial doctrine” – People are said to be worth different amounts.; “People's community” – A community that excluded others.; “Leader principle” – Orders come from above, criticism is banned.; “Living space” – Germany is to conquer land in the east.
+- Explanation: Each term stands for an aim. Together they formed the worldview the Nazis used to justify terror and war.
 - Link: [../?via=tutor#begriffe](../?via=tutor#begriffe)
 
 ### Exercise programm-punkt
@@ -102,12 +108,12 @@ Source card: Nazi Party programme, point 4:
 - Task: What does point 4 of the party programme show about the “people's community”?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Belonging was to depend on supposed ancestry, and Jews were explicitly excluded. – The exclusion was in the programme as early as 1920. Later it became state policy.
-  - ✗ Belonging was to depend on place of residence and passport, and religion did not matter. – The text names “blood” as the condition, not residence or passport. Religion is mentioned only to exclude Jews.
-  - ✗ Belonging was to be something one could earn through service to the state. – Service is not mentioned. It is about ancestry.
-  - ✗ Belonging was to be decided in free elections. – The text sets the condition and lets no one decide.
-- Solution: Belonging was to depend on supposed ancestry, and Jews were explicitly excluded.
-- Explanation: The programme shows what the party wanted in 1920. Whether it later did so, only other sources show.
+  - ✓ Belonging was for people of “German blood”. So Jews were not to belong. – The exclusion was in the programme as early as 1920. From 1933 the state made it its policy.
+  - ✗ Belonging was for people living in Germany. So denomination was not to matter. – The text names “blood” as the condition, not where someone lives. It explicitly excludes Jews.
+  - ✗ Belonging was for people who did much for the state. So idle people were not to belong. – Nothing is said about service. It is about ancestry.
+  - ✗ Belonging was for people who were already citizens. So newcomers were to wait. – The text says it the other way round: only a “fellow member of the people” can be a citizen.
+- Solution: Belonging was for people of “German blood”. So Jews were not to belong.
+- Explanation: The programme shows what the party wanted in 1920. Only other sources tell you whether it later did so.
 - Link: [../?via=tutor#programm-punkt](../?via=tutor#programm-punkt)
 
 ### Exercise rassenlehre
@@ -115,12 +121,12 @@ Source card: Nazi Party programme, point 4:
 - Task: Which statements about “racial doctrine” are true?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is scientifically untenable, because all people belong to one species. – Biologically there are no human “races” of different value.
-  - ✓ It served as a justification to exclude and persecute groups. – The laws against Jews and later the murders were built on it.
-  - ✗ It was invented by the Nazis only in 1933. – Similar ideas existed since the 19th century, also in imperialism. What was new is that a state made them policy.
-  - ✗ It rested on precise measurements by science. – It used scientific-sounding words but did not stand up to examination.
-- Solution: It is scientifically untenable, because all people belong to one species.; It served as a justification to exclude and persecute groups.
-- Explanation: The idea was old, the consequences were new: a state made it the basis of its laws.
+  - ✓ It is scientifically untenable, because all people belong to one species. – Biology knows no human “races” of different value.
+  - ✓ The Nazis used it to justify persecuting groups of people. – They used it to justify the laws against Jews and later the murders.
+  - ✗ It was newly invented by the Nazis in 1933. – Similar ideas had existed since the 19th century, also in imperialism. What was new was how the Nazi state made them its policy.
+  - ✗ It was based on exact scientific measurements. – It sounded scientific because it used such words. But it did not stand up to examination.
+- Solution: It is scientifically untenable, because all people belong to one species.; The Nazis used it to justify persecuting groups of people.
+- Explanation: The idea was old. The consequences were new because the Nazi state made it the basis of its laws.
 - Link: [../?via=tutor#rassenlehre](../?via=tutor#rassenlehre)
 
 ### Exercise fuehrer
@@ -128,18 +134,18 @@ Source card: Nazi Party programme, point 4:
 - Task: According to the “leader principle” officials were not allowed to question the decisions of the “Führer”.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: The principle meant orders from above and obedience from below. Control by parliament and courts was gone.
+- Explanation: The principle demanded orders from above and obedience from below. So neither parliament nor courts were to control the “Führer”.
 - Link: [../?via=tutor#fuehrer](../?via=tutor#fuehrer)
 
 ### Exercise treppe-verbindung
 
-- Task: Why did the “leader principle” fit what happened on the staircase into dictatorship?
+- Task: The staircase in the first chapter shows the path into dictatorship. Why does the “leader principle” fit it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Elections, Reichstag and parties fell away, so that only orders from above applied. – The crossed-out arrows are exactly the controls that the principle did not tolerate.
-  - ✗ The Reich President gained more rights and controlled Hitler. – The president's office was combined with the chancellor's in 1934.
-  - ✗ The Reichstag gained the right to remove Hitler. – The Reichstag lost rights and became a bystander.
-  - ✗ The states gained more independence. – The states were coordinated (gleichgeschaltet).
-- Solution: Elections, Reichstag and parties fell away, so that only orders from above applied.
-- Explanation: The ideology justified what the laws created: power without control.
+  - ✓ Elections, Reichstag and parties lost their power, so that orders came from above. – The crossed-out arrows show the controls that disappeared. The principle rejected exactly such controls.
+  - ✗ The Reich President gained more rights, so that he controlled Reich chancellor Hitler. – On the contrary: in 1934 the office of Reich President was combined with that of Reich chancellor.
+  - ✗ The Reichstag gained the right to remove Hitler, so that it checked the orders. – The Reichstag lost its rights and could only look on.
+  - ✗ The states gained more independence, so that they could give orders of their own. – The states were “coordinated” (gleichgeschaltet), that is, forced to follow the government.
+- Solution: Elections, Reichstag and parties lost their power, so that orders came from above.
+- Explanation: The new laws created power without control. The ideology was meant to justify this power.
 - Link: [../?via=tutor#treppe-verbindung](../?via=tutor#treppe-verbindung)

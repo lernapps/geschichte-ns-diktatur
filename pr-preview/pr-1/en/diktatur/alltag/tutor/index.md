@@ -39,27 +39,35 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Daily life in the Nazi state”
 
-How people lived day to day in the Nazi dictatorship, between enthusiasm, joining in, looking away, fear and persecution.
+How people lived day to day in the Nazi dictatorship. Some were enthusiastic, joined in or looked away, others lived in fear and were persecuted.
 
 ### A daily life with many faces
 
-On this page you can describe how people lived day to day in the Nazi dictatorship, between enthusiasm, joining in, fear and persecution. You already know that the state wanted to steer everything but did not steer every life completely.
+On this page you learn to describe how people lived day to day in the Nazi dictatorship. You already know that the state wanted to steer everything but did not steer every life completely.
 
-There was not one Nazi daily life. For some it was a time with work and community. Officially counted unemployment fell from about six million in January 1933 to under one million in 1938. The figures are flattering, because many were not counted. There were leisure offers such as the organisation "Strength through Joy". Children and young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). For others it was a time of fear, exclusion and persecution, for example for Jews (more in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/)) and for political opponents.
+There was no single daily life. For some it was a time with work and community. But this community shut other people out. Officially counted unemployment fell from about six million in January 1933 to under one million in 1938. But the figures are flattering, because many unemployed people were not counted. People who had work again were often content. Some therefore supported the state, although it was persecuting people at the same time.
+
+The state also attracted people with leisure. "Strength through Joy" offered leisure activities and trips. Behind it stood the Labour Front, the Nazi organisation that replaced the trade unions. Children and young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). Many liked going there, because there were trips, songs and community.
+
+For others it was a time of fear, exclusion and persecution. This was especially true for Jews (more in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/)) and for political opponents.
+
+How did people feel at work? The Sopade reported on this. That was the name of the leadership of the Social Democratic Party (SPD), which had fled abroad.
 
 > The mood in the factories is low. [...] Now people go to the factory with a heavy heart, because they always have to fear saying a word too many and getting into trouble. A pressure weighs on the whole of life.
 >
 > – Sopade, Germany report, central Germany, 1938
 
+Who wrote this report, and what for? The source card shows it.
+
 Source card: Sopade report of 1938:
-- What? | A report on the mood in a workplace.
-- Who? | Trusted contacts of the social democrats in exile, unnamed.
+- What? | A report on the mood in workplaces.
+- Who? | Trusted contacts of the social democrats in exile. Their names are missing.
 - When? | September 1938.
 - For whom? | For the party leadership abroad and the public there.
-- Why? | They were to inform about the situation in Germany and stressed dissatisfaction.
-- Remains or tradition? | Remains, a report of the time. It is not a survey of all Germans.
+- Why? | The Sopade wanted to inform people about the situation in Germany. As an opponent of the Nazi state it stressed dissatisfaction.
+- Remains or tradition? | Remains, because the report comes from the time itself. But it is not a survey of all Germans.
 
-A law of 1936 made the Hitler Youth the state youth organisation:
+The Nazi state wanted to bring up young people according to its ideas. So a law of 1936 made the Hitler Youth the state youth organisation:
 
 > All German youth within the territory of the Reich is brought together in the Hitler Youth.
 >
@@ -67,14 +75,14 @@ A law of 1936 made the Hitler Youth the state youth organisation:
 
 ### Four ways of behaving
 
-Historians distinguish how people behaved:
+How did people behave, and why? Historians distinguish four attitudes:
 
-- **Joining in:** entering an organisation, showing enthusiasm, carrying out orders.
-- **Looking away:** not looking and not asking when neighbours disappeared.
-- **Helping:** supporting, hiding or warning the persecuted. This can be resistance at the same time.
-- **Resisting:** acting against the state, for example with leaflets.
+- **Joining in:** entering an organisation, showing enthusiasm, carrying out orders. Some were convinced, others wanted to belong or to avoid disadvantages. In this way they supported the Nazi state.
+- **Looking away:** not looking and not asking when neighbours disappeared. Many were afraid of being persecuted themselves. But their silence helped the persecutors.
+- **Helping:** supporting, hiding or warning the persecuted. Those who helped did so, for example, out of compassion or conviction, in spite of the danger. Helping can be resistance at the same time.
+- **Resisting:** acting against the state, for example with leaflets, because one would not accept its injustice.
 
-The room for action differed greatly. For the persecuted it was small. Those who were not persecuted could choose more often but also bore responsibility for their choice. The attitudes merged into each other, and many changed them over time.
+Not everyone could choose equally freely. For the persecuted the room for action was small. Those who were not persecuted could choose more often and so also bore responsibility for their choice. The attitudes merged into each other, and many people changed them over time.
 
 ### Practice
 
@@ -95,11 +103,11 @@ The room for action differed greatly. For the persecuted it was small. Those who
 - Task: What can you most reasonably conclude from the Sopade report?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People feared open words, but the report comes from opponents of the regime. – The card names the sender and the aim. Both belong to the classification.
-  - ✗ Almost all people in Germany were dissatisfied with the regime in 1938. – The report stresses dissatisfaction. Many people were at the same time content or enthusiastic.
-  - ✗ The report says nothing reliable, because opponents wrote it. – Even a partisan source shows something, here the fear of free speech.
-  - ✗ People stood behind the regime, because no one complained openly. – The report says precisely that complaining was dangerous.
-- Solution: People feared open words, but the report comes from opponents of the regime.
+  - ✓ People feared open words, but the report comes from opponents of the Nazi state. – The source card names who reported and why. You need to consider both when you judge.
+  - ✗ Most workers rejected the Nazi state, because the report comes from factories. – The report is not a survey, and the opponents of the Nazi state stressed dissatisfaction.
+  - ✗ The fear was probably invented, because the report comes from opponents of the Nazi state. – One-sided does not mean invented. A one-sided source can still show something true.
+  - ✗ The workers were planning resistance, because they no longer liked going to the factory. – The report mentions fear and pressure, but no plan for resistance.
+- Solution: People feared open words, but the report comes from opponents of the Nazi state.
 - Explanation: Source criticism means taking the report seriously and knowing its limits.
 - Link: [../?via=tutor#sopade-schluss](../?via=tutor#sopade-schluss)
 
@@ -107,53 +115,53 @@ The room for action differed greatly. For the persecuted it was small. Those who
 
 - Task: Match each attitude to an example.
 - Answer format: match each item on the left with one on the right
-- Solution: Joining in – One joins the HJ and goes on its trips.; Looking away – One does not ask where the neighbours have disappeared to.; Helping – One hides a persecuted person.; Resisting – One secretly distributes leaflets against the regime.
+- Solution: Joining in – One joins the HJ and goes on its trips.; Looking away – One does not ask where the neighbours have disappeared to.; Helping – One hides a persecuted person.; Resisting – One secretly distributes leaflets against the Nazi state.
 - Explanation: The attitudes differ in what people did or did not do.
 - Link: [../?via=tutor#haltungen-beispiele](../?via=tutor#haltungen-beispiele)
 
 ### Exercise spielraeume
 
-- Task: Which statements about the room for action are well founded?
+- Task: How much room for action did people have? Which statements are well founded?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The room for action differed greatly, and it was smallest for the persecuted. – Those who were persecuted often had no choice in how they lived.
-  - ✓ Joining in and looking away were often decisions and not only compulsion. – Many could have acted differently, even if it took courage.
-  - ✗ Anyone who did not join in was always killed at once. – The consequences ranged from disadvantages to imprisonment. They were not always the same.
-  - ✗ All people had equally large room for action. – Age, background and persecution made a big difference.
-- Solution: The room for action differed greatly, and it was smallest for the persecuted.; Joining in and looking away were often decisions and not only compulsion.
+  - ✓ Joining in and looking away were often people's own decisions and not only compulsion. – Many could have acted differently, even if it took courage.
+  - ✗ Those who were not persecuted had to join in and could not avoid it. – Many could choose, even if a choice could bring disadvantages.
+  - ✗ Helping the persecuted carried little risk as long as you did not speak in public. – Secret help was dangerous too.
+- Solution: The room for action differed greatly, and it was smallest for the persecuted.; Joining in and looking away were often people's own decisions and not only compulsion.
 - Explanation: A judgement on behaviour needs both: how large was the room for action, and what did the person do with it?
 - Link: [../?via=tutor#spielraeume](../?via=tutor#spielraeume)
 
 ### Exercise wissen
 
-- Task: After the war many people said they could not have known anything. Which observation from the Sopade report speaks against the idea that people did not notice the state's violence?
+- Task: After the war many said: “We knew nothing.” Which observation shows that people noticed the pressure from the state?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People feared getting into trouble through a wrong word. They felt the pressure. – Those who fear consequences know that they exist. That is not yet knowledge of camps and murders.
-  - ✗ Unemployment fell from six million to under one million. – That says nothing about violence, only about work.
-  - ✗ The Volksempfänger was cheap and widespread. – It shows propaganda, not knowledge about violence.
-  - ✗ The HJ organised trips and songs. – That belongs to the appeal of the state, not to knowledge about terror.
-- Solution: People feared getting into trouble through a wrong word. They felt the pressure.
-- Explanation: How much individuals knew differed. Many knew enough to notice that contradiction was dangerous.
+  - ✓ People feared getting into trouble by saying a word too many. – People who fear consequences know that they exist. But that does not yet mean that they knew about camps and murders.
+  - ✗ Counted unemployment fell to under one million by 1938. – That says nothing about violence, only about work.
+  - ✗ Many had the Volksempfänger, a cheap radio, at home. – The radio served propaganda. It says nothing about knowledge of violence.
+  - ✗ The HJ attracted many young people with trips and songs. – This shows why the state attracted many. It says nothing about knowledge of the terror.
+- Solution: People feared getting into trouble by saying a word too many.
+- Explanation: Not everyone knew the same amount. But many knew enough to notice that speaking out was dangerous.
 - Link: [../?via=tutor#wissen](../?via=tutor#wissen)
 
 ### Exercise hj-gesetz
 
-- Task: What does § 1 of the Law on the Hitler Youth show about the state's claim?
+- Task: What does § 1 of the Law on the Hitler Youth reveal about what the state wanted?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The state claimed the whole youth, not only volunteers. – The word “whole” shows the total claim. How it was enforced, other sources show.
+  - ✓ The state claimed the whole youth, not only volunteers. – The word “all” shows that the state wanted to capture everyone. Whether it succeeded, other sources must show.
   - ✗ The state left the decision to the parents alone. – Parents are not mentioned in the paragraph.
-  - ✗ The state wanted to capture only boys. – It says “whole German youth”. For girls there was the BDM.
+  - ✗ The state wanted to capture only boys. – It says “all German youth”, so girls too. For them there was the BDM.
   - ✗ The state wanted young people to decide on their own group. – The text says that all are brought together in the HJ.
 - Solution: The state claimed the whole youth, not only volunteers.
-- Explanation: The claim was total. How many young people were enthused and how many evaded it is another question.
+- Explanation: The state wanted all young people. How many were enthusiastic and how many avoided it is another question.
 - Link: [../?via=tutor#hj-gesetz](../?via=tutor#hj-gesetz)
 
 ### Exercise einheit
 
-- Task: All people in the Nazi state experienced daily life in the same way.
+- Task: People who had work again in 1938 lived in the Nazi state without pressure.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: For some the period brought work and community, for others fear and persecution. That is why every source needs its card.
+- Explanation: In 1938 the Sopade reported a low mood in factories, that is, among people with work. Because the Sopade opposed the Nazi state, you must also ask who is reporting and why.
 - Link: [../?via=tutor#einheit](../?via=tutor#einheit)

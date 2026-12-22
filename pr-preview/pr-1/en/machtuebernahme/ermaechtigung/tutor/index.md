@@ -39,27 +39,37 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Enabling Act”
 
-How the Reichstag handed lawmaking to the government in March 1933, and who spoke against it.
+How in March 1933 the Reichstag allowed the government to make laws alone, and who spoke against it.
 
 ### Steps two and three
 
-On this page you can explain how in 1933 the Nazis abolished democracy and the rule of law with the **Enabling Act**. Before it came Hitler's appointment. Now you cross out the first arrows of the constitution.
+On this page you learn to explain how the Nazis abolished democracy and the rule of law in 1933. Under the rule of law the government must obey the laws too. The first step of the staircase was Hitler's appointment. Step two is an emergency decree against basic rights, step three is the Enabling Act.
 
-On 27 February 1933 the Reichstag building burned. The very next day Reich President Hindenburg, at the government's request, issued the Decree for the Protection of People and State. It suspended important basic rights "until further notice":
+**The fire:** On 27 February 1933 the Reichstag building burned. The government claimed that the communists wanted to start an uprising. The very next day Reich President Hindenburg, at the government's request, issued an emergency decree under Article 48: the "Decree for the Protection of People and State". It suspended important basic rights "until further notice". Basic rights are rights that people have even against the state, for example to say what they think freely. The emergency decree said:
 
 > Restrictions of personal liberty, of the right to free expression of opinion including freedom of the press, of the rights of association and assembly, interference with the privacy of letters, post, telegraph and telephone, orders for house searches and seizures, and restrictions on property are therefore also permitted beyond the legal limits otherwise set for them.
 >
 > – Reichspräsident Paul von Hindenburg, Decree for the Protection of People and State, § 1, 1933
 
-The police could now arrest people without a court order. Many thousands of communists and other opponents were imprisoned. In the Reichstag election of 5 March 1933 the Nazi Party became the strongest party with about 44 %, but it had no majority of its own.
+**Arrests:** The police could now arrest people without a court order. Many thousands of communists and other opponents were imprisoned. Despite this pressure the Nazi Party did not win a majority of its own in the Reichstag election of 5 March 1933, only about 44 %.
 
-On 23 March 1933 the Reichstag was to vote on the Enabling Act. It met in the Kroll Opera House in Berlin because its own building had burned down. SA and SS men, fighting units of the Nazi Party, stood outside the hall. The deputies of the KPD (Communist Party) were missing, many were arrested or had fled. The law needed a two-thirds majority. It passed by 444 votes to 94 and came into force on 24 March. Only the SPD voted No.
+**The aim:** Hitler's government wanted to pass laws alone, without having to ask the Reichstag. For this it needed the **Enabling Act**. Because this law changed the constitution, two thirds of the Reichstag had to agree.
+
+**The vote:** On 23 March 1933 the Reichstag met in the Kroll Opera House in Berlin because its own building had burned down. SA and SS men, fighting units of the Nazi Party, stood outside and inside the hall to intimidate the deputies. The deputies of the KPD (Communist Party) were missing, many were arrested or had fled.
+
+**Yes and No:** The law passed by 444 votes to 94 and came into force on 24 March. Only the SPD voted No. The other parties present, including the Centre (the Catholic party), voted Yes. Hitler's promises and fear of violence played a part. With their Yes these parties helped to destroy democracy.
+
+What was the government now allowed to do? The law itself says:
 
 > Reich laws can also be passed by the Reich government, besides the procedure laid down in the Reich constitution. [...] Reich laws passed by the Reich government may deviate from the Reich constitution, as long as they do not concern the institution of the Reichstag and the Reichsrat as such.
 >
 > – Reichstag und Reichsrat, Law to Remedy the Distress of People and Reich (Enabling Act), Articles 1 and 2, 1933
 
+How did the Nazi Party use the fire in the election campaign? Its poster shows this.
+
 Picture: Orange poster in Fraktur lettering. The large headline reads “Der Reichstag in Flammen!” (“The Reichstag in flames!”), below it “Von Kommunisten in Brand gesteckt!” (“Set on fire by communists!”) and at the bottom “Wählt Hitler Liste 1” (“Vote Hitler list 1”). Caption: Propaganda as a source: Nazi Party election poster for the Reichstag election of 5 March 1933. It claims that communists set the Reichstag on fire and demands: “Stamp out communism! Smash social democracy!” Who started the fire is still disputed among experts. What is certain: the government used it to blame opponents and to abolish basic rights.
+
+Who published the poster, and what was it meant to achieve? The source card answers these questions. The last row says: "Remains" means the source was made for its own time, for example a law. "Tradition" means someone wrote something down so that people would remember it later.
 
 Source card: Nazi Party election poster:
 - What? | An election poster.
@@ -71,13 +81,13 @@ Source card: Nazi Party election poster:
 
 ### The staircase: two arrows fall away
 
-On paper the constitution still applied. In reality the government could now make laws alone. The diagram crosses out what the Reichstag no longer controlled afterwards.
+On paper the constitution still applied. Still, the government could now make laws alone. Which rights did the Reichstag lose in practice? The diagram crosses out the arrows that no longer had any effect.
 
-Interactive: Diagram of the Weimar constitution. Crossed out since 24 March 1933: the Reichstag topples the chancellor and cancels emergency decrees. All other arrows still exist.
+Interactive: Diagram of the Weimar constitution. Without effect in practice and therefore crossed out since 24 March 1933: the Reichstag topples the Reich chancellor and cancels emergency decrees. All other arrows still exist.
 
 ### A voice against
 
-SPD parliamentary leader **Otto Wels** was the only one who spoke against the law on 23 March 1933. His party had already been persecuted. He spoke to the deputies and to the public. He knew the vote was lost.
+**Otto Wels**, the leader of the SPD deputies, was the only one who spoke against the law on 23 March 1933. His party was already being persecuted, and SA men stood in the hall. Wels knew the vote was lost. Still he spoke, because everyone should hear what the SPD stood for:
 
 > In this historic hour we German Social Democrats solemnly pledge ourselves to the principles of humanity and justice, of freedom and socialism. No Enabling Act gives you the power to destroy ideas that are eternal and indestructible.
 >
@@ -85,17 +95,21 @@ SPD parliamentary leader **Otto Wels** was the only one who spoke against the la
 
 Picture: Black-and-white portrait of a man with dark hair and a moustache in a suit and tie, looking seriously at the camera. Caption: Otto Wels (1873–1939), chairman of the SPD. Press photo from between about 1915 and 1920, taken long before his speech in 1933.
 
+Persecution did not change where the SPD stood. Wels made this clear with another sentence.
+
 > Freedom and life can be taken from us, but not honour.
 >
 > – Otto Wels, Speech in the Reichstag, 1933
 
+Who spoke, to whom and why? The source card answers these questions.
+
 Source card: speech by Otto Wels:
-- What? | A speech in parliament, printed in the minutes.
+- What? | A speech in parliament.
 - Who? | Otto Wels, chairman of the SPD.
 - When? | 23 March 1933, before the vote.
 - For whom? | For the deputies and the public.
 - Why? | He wanted to say No and put on record the principles of the SPD.
-- Remains or tradition? | Remains: wording after an edition of 1935, not after the minutes.
+- Remains or tradition? | Remains, a speech of the time. The wording here comes from an edition of 1935, not from the minutes.
 
 ### Practice
 
@@ -115,36 +129,36 @@ Source card: speech by Otto Wels:
 
 ### Exercise wels-absicht
 
-- Task: With what aim did Otto Wels speak although the vote was lost?
+- Task: Why did Otto Wels speak although the vote was lost?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wanted to put his party's No and its principles on record for all to see. – The speech was a statement of principle. It could no longer change the vote.
-  - ✗ He wanted to win round the deputies of the other parties before they voted. – He knew the majority was settled. The speech says that the SPD cannot agree.
-  - ✗ He wanted to declare that his party would abstain in order to prevent something worse. – The SPD rejected the law completely. It was the only group to vote No.
-  - ✗ He wanted to warn the government that the people would vote it out if it failed. – There is nothing of that in the sentence. It speaks of ideas that cannot be destroyed.
-- Solution: He wanted to put his party's No and its principles on record for all to see.
-- Explanation: A source shows what its author wanted to say. Here it is a stand, not a hope of success.
+  - ✓ He wanted to put his party's No and its principles on record in public. – The speech could no longer change the vote. But it showed what the SPD stood for.
+  - ✗ He wanted to win round the deputies of the other parties before they voted. – He knew the majority was settled. So he could not hope to change other people's minds.
+  - ✗ He wanted to declare that his party would abstain in order to prevent something worse. – The SPD did not abstain. It was the only party to vote No.
+  - ✗ He wanted to warn the government that the people would vote it out if it failed. – The sentence says nothing of that. It is about ideas that cannot be destroyed.
+- Solution: He wanted to put his party's No and its principles on record in public.
+- Explanation: A source shows what its author wanted to say. Wels wanted to stand by his principles although he could not expect success.
 - Link: [../?via=tutor#wels-absicht](../?via=tutor#wels-absicht)
 
 ### Exercise plakat-absicht
 
-- Task: How do you correctly classify the claim of the election poster about the Reichstag fire?
+- Task: The election poster claims that communists set the Reichstag on fire. What should you make of this?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is Nazi Party election advertising. The claim is meant to stir fear and is not established fact. – A source shows what its publisher wants. The card names the aim.
-  - ✗ It is a wanted notice from the police looking for an arsonist. – A wanted notice does not call on people to vote for a party.
-  - ✗ It is a government account that names the culprit on the basis of evidence. – The poster names no evidence and is the party's election advertising.
-  - ✗ It is information from the electoral authority explaining the election. – It openly calls on people to vote for list 1. An electoral authority would not do that.
-- Solution: It is Nazi Party election advertising. The claim is meant to stir fear and is not established fact.
-- Explanation: Propaganda is valuable as a source because it shows how the Nazis stirred up feeling. It does not prove its claim.
+  - ✓ It is Nazi Party election advertising meant to stir fear. It does not prove that communists started the fire. – With the poster the Nazi Party wanted to stir fear and win votes.
+  - ✗ It is Nazi Party election advertising based on investigations. So the guilt of the communists is proven. – The poster names no investigations and no evidence.
+  - ✗ It is evidence from the time itself, made soon after the fire. So what it says is reliable. – Close to the events does not mean true. Advertising mainly wants to persuade.
+  - ✗ It is Nazi Party election advertising and therefore useless as a source. It says little about the time. – Propaganda is a source too. It shows which fear the Nazi Party wanted to stir up.
+- Solution: It is Nazi Party election advertising meant to stir fear. It does not prove that communists started the fire.
+- Explanation: Propaganda is valuable as a source because it shows how the Nazis stirred up feeling. But it does not prove that its claim is true.
 - Link: [../?via=tutor#plakat-absicht](../?via=tutor#plakat-absicht)
 
 ### Exercise stufen
 
-- Task: Put these four steps of the staircase into dictatorship in order.
+- Task: Put these four events in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The Reichstag burns, 2. A decree suspends basic rights, 3. The Reichstag election makes the Nazi Party the strongest party, 4. The Reichstag passes the Enabling Act
-- Explanation: From the fire on 27 February through the decree on 28 February and the election on 5 March to the law on 23 March, less than four weeks passed.
+- Solution: 1. The Reichstag burns, 2. An emergency decree suspends basic rights, 3. The Reichstag election brings the Nazi Party many votes but no majority of its own, 4. The Reichstag passes the Enabling Act
+- Explanation: The fire (27 February) was used to justify the decree (28 February). Then came the election (5 March) and the vote on the law (23 March). All this took less than four weeks.
 - Link: [../?via=tutor#stufen](../?via=tutor#stufen)
 
 ### Exercise gesetz-aussagen
@@ -152,12 +166,12 @@ Source card: speech by Otto Wels:
 - Task: Which statements about the Enabling Act are true?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It was passed with the necessary two-thirds majority in the Reichstag. – The form was observed. The circumstances (arrests, SA men outside the hall) were not.
-  - ✓ Afterwards the government could pass laws without the Reichstag, even against the constitution. – That is the core of Articles 1 and 2.
-  - ✗ It officially repealed the Weimar constitution. – The constitution stayed in force by name. But it no longer applied.
-  - ✗ All parties in the Reichstag voted Yes. – The SPD voted No. The KPD was missing.
+  - ✓ It was passed with the necessary two-thirds majority in the Reichstag. – The necessary majority was reached. But the vote was not free, because deputies had been arrested and SA men stood in the hall.
+  - ✓ Afterwards the government could pass laws without the Reichstag, even against the constitution. – That is exactly what Articles 1 and 2 say.
+  - ✗ It officially repealed the Weimar constitution. – The constitution was never officially abolished. But the government could now bypass it.
+  - ✗ The SPD and the KPD voted No together in the hall. – The SPD voted No. The KPD was missing.
 - Solution: It was passed with the necessary two-thirds majority in the Reichstag.; Afterwards the government could pass laws without the Reichstag, even against the constitution.
-- Explanation: The law was formally a law. It allowed the government to bypass the constitution.
+- Explanation: The law looked legal. Still, it allowed the government to bypass the constitution.
 - Link: [../?via=tutor#gesetz-aussagen](../?via=tutor#gesetz-aussagen)
 
 ### Exercise pfeile-weg
@@ -165,12 +179,12 @@ Source card: speech by Otto Wels:
 - Task: The government could now make laws alone. Which arrows of the diagram lose their effect?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Reichstag topples the chancellor. – A chancellor with laws of his own hardly depends on the Reichstag any more.
-  - ✓ The Reichstag cancels emergency decrees. – The government no longer needed an emergency decree, it made laws.
+  - ✓ The Reichstag topples the Reich chancellor. – A government that makes its own laws no longer needs the Reichstag. The Reichstag could practically no longer topple it.
+  - ✓ The Reichstag cancels emergency decrees. – The government no longer needed emergency decrees because it now made laws itself.
   - ✗ The voters elect the Reichstag. – This arrow fell away only in July 1933, when only one party remained.
-  - ✗ The Reich President appoints the chancellor. – This office lasted until Hindenburg's death in August 1934.
-- Solution: The Reichstag topples the chancellor.; The Reichstag cancels emergency decrees.
-- Explanation: First the control of the government went, then the election, then the president's office.
+  - ✗ The Reich President appoints the Reich chancellor. – This office lasted until Hindenburg's death in August 1934.
+- Solution: The Reichstag topples the Reich chancellor.; The Reichstag cancels emergency decrees.
+- Explanation: First the Reichstag in practice lost control over the government. Later free elections and the Reich President's office went.
 - Link: [../?via=tutor#pfeile-weg](../?via=tutor#pfeile-weg)
 
 ### Exercise kroll
@@ -178,7 +192,7 @@ Source card: speech by Otto Wels:
 - Task: In March 1933 the Reichstag voted on the law in its own building.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The building had burned out. The session took place in the Kroll Opera House.
+- Explanation: The building had burned out. So the session took place in the Kroll Opera House.
 - Link: [../?via=tutor#kroll](../?via=tutor#kroll)
 
 ### Exercise texte-zuordnen
@@ -186,5 +200,5 @@ Source card: speech by Otto Wels:
 - Task: Match each text to its effect.
 - Answer format: match each item on the left with one on the right
 - Solution: Decree of 28 February 1933 – Basic rights are suspended and arrests without a court are possible.; Enabling Act of 24 March 1933 – The government passes laws, even against the constitution.; Speech by Otto Wels of 23 March 1933 – A public No from the opposition.
-- Explanation: Decree and law are legal texts of power, the speech is the voice against it.
+- Explanation: With the decree and the law the government secured power. Wels's speech objected.
 - Link: [../?via=tutor#texte-zuordnen](../?via=tutor#texte-zuordnen)

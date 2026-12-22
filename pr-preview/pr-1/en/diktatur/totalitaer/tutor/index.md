@@ -39,35 +39,37 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Features of a totalitarian dictatorship”
 
-How to recognise a totalitarian dictatorship, shown with the Nazi state and compared with democracy.
+How to recognise a totalitarian dictatorship. The Nazi state serves as the example, compared with democracy.
 
 ### How do dictatorship and democracy differ?
 
-On this page you can name the features of a **totalitarian dictatorship** and show them in the Nazi state. You already know terror, propaganda and the staircase into dictatorship. Now you put them together.
+On this page you learn to name the features of a **totalitarian dictatorship** and to show them in the Nazi state. You already know the terror, the propaganda and the staircase into dictatorship. Now you put them together into one picture.
 
-A dictatorship is **totalitarian** when the state does not only govern but wants to shape and control people's whole lives: politics, work, school, leisure, thinking.
+In a dictatorship a person or group rules whom nobody can vote out. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
+
+What was different in the Weimar democracy from the Nazi state? The table shows it.
 
 The Weimar democracy and the Nazi state compared:
 - Feature | Weimar 1919 | Nazi state
 - Elections | Free elections with many parties. | Only one party, elections without choice.
-- Basic rights | Freedom of opinion and of the press applied. | Suspended, imprisonment without a court.
-- Power | Shared between president, government and Reichstag. | With the “Führer”, without control.
+- Basic rights | Freedom of opinion and of the press applied. | Suspended. Imprisonment without a court was possible.
+- Power | Shared between Reich President, government and Reichstag. | With the “Führer” Hitler, whom nobody controlled.
 - Media | Many newspapers with different opinions. | Steered by the propaganda ministry.
-- Youth | Many free associations. | State youth organisation that children were drawn into.
+- Youth | Many free associations. | The Hitler Youth (HJ), into which the state pushed children.
 
-- **Totalitarian dictatorship**: Rule without control and without free elections that wants to steer people's whole lives with ideology, propaganda and terror.
+- **Totalitarian dictatorship**: Rule without control and without free elections. It wants to steer people's whole lives. To do this it uses an ideology, propaganda and terror.
 
 ### The features in the Nazi state
 
-Five features show in the Nazi state:
+Why did the Nazi state want to steer everything? The Nazis wanted to shape people according to their ideas and to secure their own power. So the Nazi state shows five features:
 
-1. **An ideology that claims everything:** The "people's community" was to affect everyone.
-2. **One party and one "Führer":** Without election, without opposition.
+1. **An ideology that claims everything:** Everyone was to fit into the "people's community". This was what the Nazis called the society they wished for, from which they excluded many people.
+2. **One party and one "Führer":** This was what Hitler had people call him. There was no real election and no opposition.
 3. **Control of the media:** The state steered press, radio and cinema.
-4. **Terror against opponents:** Gestapo, SS and camps.
-5. **Capturing everyone:** Young people joined the Hitler Youth (HJ) and the League of German Girls (BDM). Adults belonged to professional associations and the Labour Front.
+4. **Terror against opponents:** The Gestapo, the SS and concentration camps persecuted them.
+5. **Capturing everyone:** The state did not want to leave anyone to themselves. So young people were to join the Hitler Youth (HJ) and the League of German Girls (BDM). Adults belonged to professional associations and to the Labour Front, the Nazi organisation that replaced the trade unions.
 
-Not every life was steered without gaps. In daily life gaps remained in which people could decide. The next page is about that.
+Nevertheless the state did not steer every life without gaps. In daily life gaps remained in which people could make decisions. The next page is about that.
 
 ### Practice
 
@@ -83,8 +85,8 @@ Not every life was steered without gaps. In daily life gaps remained in which pe
 
 - Task: Match each feature to an example from the Nazi state.
 - Answer format: match each item on the left with one on the right
-- Solution: Control of the media – Newspapers may only print permitted reports.; Terror against opponents – People are sent to a camp without a verdict.; Capturing everyone – Children become members of a state youth organisation.; One party – A law bans every other party.
-- Explanation: Each example shows how a check of democracy was replaced by steering.
+- Solution: Control of the media – Newspapers may only print permitted reports.; Terror against opponents – People are sent to a camp without a verdict.; Capturing everyone – Children become members of the Hitler Youth (HJ).; One party – A law bans every other party.
+- Explanation: In each example the state steers something that is free in a democracy.
 - Link: [../?via=tutor#merkmal-beispiel](../?via=tutor#merkmal-beispiel)
 
 ### Exercise unterschiede
@@ -92,31 +94,31 @@ Not every life was steered without gaps. In daily life gaps remained in which pe
 - Task: Which statements correctly describe a difference between the Nazi state and the Weimar democracy?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In the Nazi state there were no free elections any more, in Weimar there were. – Elections after 1933 had no choice.
-  - ✓ In the Nazi state people could be arrested without a court, in Weimar that was not meant to be. – The basic rights were suspended.
-  - ✗ In the Nazi state there were no media any more. – There were newspapers, radio and cinema, but the state steered them.
-  - ✗ In the Nazi state power was divided among more bodies than in Weimar. – It lay with the “Führer”, without control.
-- Solution: In the Nazi state there were no free elections any more, in Weimar there were.; In the Nazi state people could be arrested without a court, in Weimar that was not meant to be.
-- Explanation: The difference is not whether there were media or rules, but whether power was controlled.
+  - ✓ In the Nazi state there were no free elections any more, in Weimar there were. – In elections after 1933 you could not choose between parties.
+  - ✓ In the Nazi state people could be locked up without a court, in Weimar that was not meant to be. – The Nazi state had suspended the basic rights meant to protect people from this.
+  - ✗ In the Nazi state there were no newspapers, radio or cinema any more. – There were newspapers, radio and cinema, but the state steered them.
+  - ✗ In the Nazi state power was divided among more bodies than in Weimar. – Power lay with the “Führer” Hitler, and nobody controlled him.
+- Solution: In the Nazi state there were no free elections any more, in Weimar there were.; In the Nazi state people could be locked up without a court, in Weimar that was not meant to be.
+- Explanation: Both states had media and rules. The difference is whether anyone was allowed to check power.
 - Link: [../?via=tutor#unterschiede](../?via=tutor#unterschiede)
 
 ### Exercise totalitaer-pruefen
 
-- Task: A country has only one party, steers all media, arrests opponents without a court and draws children into a state youth organisation. How do you classify it?
+- Task: A country has only one party, steers all media, arrests opponents without a court and pushes children into a youth organisation run by the state. How do you classify it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It has the features of a totalitarian dictatorship. – These four features belong to it.
-  - ✗ It is a democracy in which the government acts hard in a crisis. – Democracies have free elections, opposition and courts that check power.
-  - ✗ It is a democracy in a crisis. – A crisis does not explain the features. Without elections and courts democracy ends.
-  - ✗ It is a state under the rule of law in which courts later review the detention. – In a state under the rule of law a court reviews detention. Here there is no court.
-- Solution: It has the features of a totalitarian dictatorship.
-- Explanation: What matters is the interplay: only all the features together make the rule totalitarian.
+  - ✓ It is a totalitarian dictatorship, because the state wants to steer people's lives. – One party, steered media, terror and capturing the young are among the features.
+  - ✗ It is a democracy in trouble, because the government wants to restore order. – Democracies have free elections, an opposition and courts that check power.
+  - ✗ It is a dictatorship, but not a totalitarian one, because it is only about politics. – The state also steers the media and young people, so more than just politics.
+  - ✗ It is a state under the rule of law, because the government can apply its own laws. – Under the rule of law the state is bound by law too, and courts review detention.
+- Solution: It is a totalitarian dictatorship, because the state wants to steer people's lives.
+- Explanation: What matters is the interplay: the features together show that the state wants to steer people's whole lives.
 - Link: [../?via=tutor#totalitaer-pruefen](../?via=tutor#totalitaer-pruefen)
 
 ### Exercise luecken
 
-- Task: In a totalitarian dictatorship such as the Nazi state the state actually reached every corner of life.
+- Task: In the Nazi state the state also decided whether someone looked away or helped a persecuted person.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The claim was total, reality had gaps. People could join in, look away, help or resist. That is what the next pages are about.
+- Explanation: The state wanted to steer everything, but gaps remained. So people could join in, look away, help or resist. The next pages are about that.
 - Link: [../?via=tutor#luecken](../?via=tutor#luecken)

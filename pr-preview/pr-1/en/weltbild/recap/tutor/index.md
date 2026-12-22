@@ -39,15 +39,15 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 This page is a recap: it goes over something the child should already know, and has at most two exercises to check it. Explain with the content of the page and ask whether the child has understood it. They can practise it in other apps; which ones, it says here: https://lernapps.net/apps/map/geschichte/c/imperialismus/
 
-Where the ideas came from on which Nazi ideology builds.
+The Nazis took over older ideas. Here you see where these came from.
 
-Can you do this already? **I can explain motives of imperialism, for example economic interests, nationalism and the idea of being superior.** If not, look at the pages on imperialism.
+Can you do this already? **I can explain motives of imperialism, for example economic interests, nationalism and the idea of being superior.** If not, read the pages on imperialism first.
 
-For these pages you need two ideas:
+"NS" is the German short form for "National Socialist", or Nazi. For these pages you need two ideas:
 
-- In the 19th century many Europeans believed their people were superior to others. They used this to justify ruling other countries.
-- **Nationalism** often turned into the attitude: my people first, others are worth less. The Nazis pushed this attitude to an extreme.
+- In the 19th century many Europeans believed their people were superior to others. So they thought it was right to rule other countries.
+- **Nationalism** means treating your own people as especially important. It often turned into the attitude: my people first, others are worth less. The Nazis pushed this attitude to an extreme.
 
 Short test: Which idea from imperialism returns in Nazi ideology?
-- The idea that some peoples are superior to others. ✓: This idea is the basis of what the Nazis called “racial doctrine”.
-- The idea that all people have equal rights.: The Nazis rejected that.
+- The idea that some peoples are worth more. ✓: What the Nazis called “racial doctrine” builds on this idea.
+- The idea that all people are worth the same.: The Nazis rejected this idea.

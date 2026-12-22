@@ -39,58 +39,72 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Propaganda entschlüsseln“
 
-Wie die NS-Propaganda Menschen beeinflussen wollte, und wie du eine Propagandaquelle prüfst.
+Wie die Nationalsozialisten Menschen mit Propaganda beeinflussen wollten, und wie du eine Propagandaquelle prüfst.
 
 ### Wer will mich wozu bringen?
 
-Auf dieser Seite kannst du an Beispielen zeigen, wie die NS-Propaganda die Menschen beeinflussen wollte. **Propaganda** ist gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und lässt Gegenstimmen weg. Du hast schon ein Wahlplakat als Propaganda gelesen. Hier kommt ein Gegenstand dazu.
+Dein Ziel auf dieser Seite: Du kannst an Beispielen zeigen, wie die Nationalsozialisten die Menschen mit Propaganda beeinflussen wollten. **Propaganda** ist gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und verschweigt, was dagegen spricht. Ein Wahlplakat hast du schon als Propaganda gelesen. Jetzt untersuchst du auch einen Gegenstand.
 
-Im März 1933 entstand das „Reichsministerium für Volksaufklärung und Propaganda“ unter Joseph Goebbels. Es kontrollierte Presse, Rundfunk, Film und Kultur.
+Die Nationalsozialisten wollten, dass möglichst viele Menschen ihnen zustimmten. Deshalb gründeten sie im März 1933 das „Reichsministerium für Volksaufklärung und Propaganda“. Sein Chef war Joseph Goebbels. Das Ministerium kontrollierte Presse, Rundfunk (Radio), Film und Kultur.
 
-Bild: Dunkelbraunes Radiogerät aus Bakelit mit rundem Lautsprecher in der Mitte und drei Drehknöpfen vor rosa Hintergrund. Bildunterschrift: Quelle als Gegenstand: Der Volksempfänger VE 301 W, 1933. Er war billig, damit möglichst viele Haushalte Radio hören konnten.
+Wie brachte die Regierung ihre Reden in die Wohnungen? Ein Gegenstand gibt Auskunft: ein billiges Radio. Viele Menschen kauften es, weil sie Musik, Unterhaltung und Nachrichten hören wollten.
+
+Bild: Dunkelbraunes Radiogerät aus Bakelit mit rundem Lautsprecher in der Mitte und drei Drehknöpfen vor rosa Hintergrund. Bildunterschrift: Quelle als Gegenstand: Der Volksempfänger VE 301 W, 1933. Er war billig, damit möglichst viele Haushalte Radio hören konnten. Der Name bedeutet: ein Empfänger für das Volk.
+
+Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Es fragt auch, ob die Quelle Überrest oder Tradition ist. Ein Überrest ist für die eigene Zeit entstanden, zum Beispiel ein Gesetz. Eine Tradition wurde aufgeschrieben, damit man sich später erinnert.
 
 Quellenkärtchen: Volksempfänger VE 301 W:
 - Was? | Ein Radiogerät aus Bakelit.
-- Wer? | Hergestellt von der Firma IDEAL-Werke, auf Veranlassung des Propagandaministeriums.
+- Wer? | Dieses Gerät baute die Firma IDEAL-Werke. Das Propagandaministerium wollte, dass es ein solches billiges Radio gibt.
 - Wann? | 1933.
-- Für wen? | Für alle Haushalte, auch für ärmere.
-- Warum? | Reden und Programme der Regierung sollten jeden Haushalt erreichen.
-- Überrest oder Tradition? | Überrest, ein Gegenstand der Zeit.
+- Für wen? | Für alle Haushalte, auch für die ärmeren.
+- Warum? | Die Regierung wollte mit ihren Reden und Sendungen jeden Haushalt erreichen.
+- Überrest oder Tradition? | Überrest, ein Gegenstand aus der Zeit selbst.
 
 ### Mittel und Wirkung
 
-**Wie arbeitete die Propaganda?** Sie nutzte alle Wege, die Menschen erreichten:
+**Wege der Propaganda.** Wie erreichte die Propaganda die Menschen? Sie nutzte alle Wege, die es gab:
 
-- **Rundfunk:** Reden kamen in die Wohnung. Ausländische Sender abzuhören war später verboten.
+- **Rundfunk:** Reden kamen bis in die Wohnung. Später war es verboten, ausländische Sender zu hören, weil die Regierung keine Gegenstimmen wollte.
 - **Presse:** Zeitungen durften nur noch melden, was erlaubt war.
-- **Kino:** Die Wochenschau zeigte ausgewählte Bilder vor dem Film.
-- **Plakate und Aufmärsche:** Einfache Sätze, immer wieder. Massenveranstaltungen gaben das Gefühl, dazuzugehören.
+- **Kino:** Vor dem Film lief die Wochenschau, ein kurzer Nachrichtenfilm. Sie zeigte nur ausgewählte Bilder.
+- **Plakate und Aufmärsche:** Plakate wiederholten einfache Sätze immer wieder. Bei großen Veranstaltungen fühlten sich viele Menschen als Teil einer Gemeinschaft.
 
-Die Mittel waren: ein **Feindbild** („die anderen sind schuld“), einfache Schlagworte, Gefühle wie Angst und Stolz, Wiederholung. Propaganda besteht nicht nur aus Lügen. Sie wählt aus, lässt weg und mischt Wahres und Falsches.
+**Mittel der Propaganda.** Ein wichtiges Mittel war das **Feindbild**: „Die anderen sind schuld.“ Dazu kamen einfache Schlagworte, Gefühle wie Angst und Stolz und ständige Wiederholung. Propaganda besteht nicht nur aus Lügen. Sie wählt aus, lässt weg und mischt Wahres mit Falschem. Frage deshalb bei einer solchen Quelle zuerst: Wer ist der Absender? Wer ist der Empfänger? Was ist die Absicht?
+
+**Goebbels und das Radio.** Wie wichtig war der Regierung der Rundfunk? Das sagte Joseph Goebbels selbst.
 
 > Ich halte den Rundfunk für das allermodernste und für das allerwichtigste Massenbeeinflussungsinstrument, das es überhaupt gibt.
 >
 > – Joseph Goebbels, Ansprache an die Rundfunkleiter, Berlin, 1933
 
+Zu wem sprach Goebbels, und was wollte er erreichen? Darauf antwortet das Quellenkärtchen.
+
 Quellenkärtchen: Ansprache von Joseph Goebbels:
-- Was? | Eine Rede, überliefert als Tonaufnahme in Abschrift.
+- Was? | Eine Rede. Wir kennen sie aus der Abschrift einer Tonaufnahme.
 - Wer? | Joseph Goebbels, Propagandaminister.
 - Wann? | 25. März 1933.
 - Für wen? | Für die Leiter der Rundfunkgesellschaften, nicht für die Öffentlichkeit.
-- Warum? | Er wollte den Rundfunk auf die Ziele der Regierung ausrichten.
-- Überrest oder Tradition? | Überrest, eine Quelle von der Seite der Täter.
+- Warum? | Er wollte, dass der Rundfunk den Zielen der Regierung dient.
+- Überrest oder Tradition? | Überrest, eine Quelle von den Tätern.
 
-Bild: Braun gedruckte Zeichnung einer lächelnden Frau mit Kopftuch und Getreidegarben, unten ein Reichsadler. Bildunterschrift: Propaganda als Quelle: Sonderpostkarte „Winterhilfswerk des deutschen Volkes 1938/39“ der Reichspost. Das Winterhilfswerk sammelte Spenden und zeigte zugleich, wer bei der „Volksgemeinschaft“ mitmachte. Das Bild zeigt Gemeinschaft und Fülle. Zwang und Ausgrenzung lässt es weg.
+**Spenden für das Winterhilfswerk.** Die Lage war so: Die Nationalsozialisten regierten und kontrollierten Zeitungen und Radio. Das Winterhilfswerk sammelte im Winter Spenden für Menschen in Not. Die Nationalsozialisten stellten das Spenden als Dienst an der „Volksgemeinschaft“ dar, also an ihrer Gemeinschaft, die viele ausschloss. Die Regierung wollte zeigen, dass die „Volksgemeinschaft“ zusammenhält. Dass viele ausgeschlossen waren, verschwieg sie.
 
-- **Propaganda**: Gezielte Werbung für eine Meinung, die mit Gefühlen arbeitet und andere Sichten weglässt.
+**Warum Menschen mitspendeten.** Manche wollten helfen. Andere wollten dazugehören. Wieder andere fürchteten, unangenehm aufzufallen, denn wer nichts gab, konnte Ärger bekommen. Wer spendete, machte damit bei der Aktion der Nationalsozialisten mit.
+
+Wie warb die Regierung für das Winterhilfswerk, und was verschwieg sie dabei? Das untersuchst du an einer Postkarte.
+
+Bild: Braun gedruckte Zeichnung einer lächelnden Frau mit Kopftuch und Getreidegarben, unten ein Reichsadler. Bildunterschrift: Propaganda als Quelle: Sonderpostkarte „Winterhilfswerk des deutschen Volkes 1938/39“ der Reichspost. Die Karte zeigt eine lächelnde Frau und volle Garben. So wirken Gemeinschaft und Fülle. Den Druck zu spenden und die Ausgrenzung lässt das Bild weg.
+
+- **Propaganda**: Gezielte Werbung für eine Meinung. Sie arbeitet mit Gefühlen und lässt andere Sichten weg.
 
 **Merke: Merke**
 
-Eine Propagandaquelle sagt wenig darüber, wie die Welt war. Sie sagt viel darüber, was ihr Absender wollte. Frage immer zuerst nach Absender, Empfänger und Absicht.
+Propaganda wählt aus, lässt weg und mischt Wahres mit Falschem. Deshalb zeigt eine Propagandaquelle vor allem, was ihr Absender wollte. Frage zuerst nach Absender, Empfänger und Absicht.
 
 ### Heute
 
-Die Fragen von dieser Seite helfen dir auch heute: bei Werbung, in sozialen Netzwerken, bei Gerüchten. Frage: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht?
+Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht?
 
 ### Übung
 
@@ -106,70 +120,86 @@ Die Fragen von dieser Seite helfen dir auch heute: bei Werbung, in sozialen Netz
 
 - Aufgabe `leitfrage-kapitel` (unten)
 
+- Aufgabe `spenden-erklaeren` (unten)
+
 ### Aufgabe volksempfaenger
 
-- Aufgabe: Was lässt sich aus dem Volksempfänger als Quelle am sichersten schließen?
+- Aufgabe: Du untersuchst den Volksempfänger als Quelle. Was kannst du am sichersten daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Regierung wollte ihre Botschaften in möglichst viele Haushalte tragen. – Der niedrige Preis zielt auf möglichst viele Hörer, das zeigt die Absicht.
-  - ✗ Alle, die ein Gerät besaßen, glaubten, was im Radio gesagt wurde. – Ein Gerät zeigt Besitz, nicht Glauben. Viele hörten skeptisch zu.
-  - ✗ Das Gerät zeigt, dass es kaum Propaganda gab, weil es nur Musik spielte. – Über das Radio liefen auch Reden und Nachrichten der Regierung.
-  - ✗ Der Volksempfänger wurde von den Gegnern der Regierung gebaut. – Er entstand auf Veranlassung des Propagandaministeriums.
-- Lösung: Die Regierung wollte ihre Botschaften in möglichst viele Haushalte tragen.
-- Erklärung: Ein Gegenstand zeigt Absicht und Möglichkeit. Ob Menschen überzeugt waren, zeigen andere Quellen.
+  - ✓ Die Regierung wollte mit ihren Botschaften möglichst viele Haushalte erreichen. – Das Gerät war billig, damit viele es kaufen konnten. Daran erkennst du die Absicht.
+  - ✗ Die Menschen, die ein solches Gerät kauften, glaubten den Reden der Regierung. – Ein Gerät zeigt, was jemand besaß, aber nicht, was jemand glaubte.
+  - ✗ Die Regierung wollte die Menschen mit dem Gerät vor allem gut unterhalten. – Über das Radio liefen auch Reden und Nachrichten der Regierung. Genau diese sollten viele hören.
+  - ✗ Die Firma wollte mit dem billigen Gerät vor allem möglichst viel Geld verdienen. – Das Propagandaministerium wollte das billige Radio. Die Quelle zeigt deshalb die Absicht der Regierung.
+- Lösung: Die Regierung wollte mit ihren Botschaften möglichst viele Haushalte erreichen.
+- Erklärung: Ein Gegenstand zeigt, was jemand vorhatte und was möglich war. Ob die Menschen überzeugt waren, erfährst du nur aus anderen Quellen.
 - Link: [../?via=tutor#volksempfaenger](../?via=tutor#volksempfaenger)
 
 ### Aufgabe goebbels-absicht
 
-- Aufgabe: Was zeigt dieser Satz von Joseph Goebbels über die Absicht der Regierung mit dem Rundfunk?
+- Aufgabe: Was wollte die Regierung mit dem Rundfunk? Lies den Satz von Joseph Goebbels.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Rundfunk sollte die öffentliche Meinung formen und das Volk für die Regierung gewinnen. – Goebbels nennt den Rundfunk selbst ein Instrument, Menschen zu beeinflussen.
-  - ✗ Der Rundfunk sollte unabhängig informieren, damit sich jeder eine eigene Meinung bilden kann. – Davon spricht er nicht, er spricht von „Massenbeeinflussung“.
-  - ✗ Der Rundfunk sollte vor allem unterhalten, Politik spielte keine Rolle. – Er nennt die „öffentliche Meinung“ als Ziel.
-  - ✗ Der Rundfunk sollte die Zeitungen ergänzen, ohne sie zu beeinflussen. – Er sagt, der Rundfunk werde die Zeitung verdrängen.
-- Lösung: Der Rundfunk sollte die öffentliche Meinung formen und das Volk für die Regierung gewinnen.
-- Erklärung: Die Quelle ist wertvoll, weil Goebbels offen sagt, was er vorhat. Sie sagt aber nur, was er wollte, nicht, wie es wirkte.
+  - ✓ Der Rundfunk sollte die Meinung der Menschen formen und sie für die Regierung gewinnen. – Goebbels nennt den Rundfunk selbst ein Instrument zur „Massenbeeinflussung“, also um viele Menschen zu lenken.
+  - ✗ Der Rundfunk sollte unabhängig berichten, damit sich die Menschen eine eigene Meinung bilden. – Davon spricht Goebbels nicht. Er will die Massen beeinflussen.
+  - ✗ Der Rundfunk sollte vor allem gute Unterhaltung bieten und die Politik den Zeitungen überlassen. – Dem Satz nach ist der Rundfunk zum Beeinflussen da, nicht vor allem zum Unterhalten.
+  - ✗ Der Rundfunk sollte die Zeitungen nur ergänzen und weniger wichtig sein als sie. – Goebbels nennt den Rundfunk das „allerwichtigste“ Instrument. Er ist ihm also nicht weniger wichtig.
+- Lösung: Der Rundfunk sollte die Meinung der Menschen formen und sie für die Regierung gewinnen.
+- Erklärung: Die Quelle ist wertvoll, weil Goebbels darin offen sagt, was er vorhat. Sie zeigt aber nur, was er wollte, nicht, wie es wirkte.
 - Link: [../?via=tutor#goebbels-absicht](../?via=tutor#goebbels-absicht)
 
 ### Aufgabe mittel-wirkung
 
-- Aufgabe: Ordne jedem Mittel der Propaganda zu, wie es wirken sollte.
+- Aufgabe: Wie sollten die Mittel der Propaganda wirken? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Rundfunk – Reden erreichen jeden Haushalt.; Zeitung – Nur erlaubte Meldungen erscheinen.; Wochenschau – Ausgewählte Bilder beeinflussen die Stimmung im Kino.; Massenveranstaltung – Das Gefühl, dazuzugehören, wird gestärkt.
-- Erklärung: Jedes Mittel hatte denselben Zweck, nämlich Zustimmung zu erzeugen und Widerspruch zu verhindern.
+- Lösung: Rundfunk – Reden kommen bis in die Wohnung.; Zeitung – Nur erlaubte Meldungen werden gedruckt.; Wochenschau – Ausgewählte Filmbilder lenken die Stimmung.; Massenveranstaltung – Viele fühlen sich als Teil einer Gemeinschaft.
+- Erklärung: Alle Mittel hatten denselben Zweck: Die Menschen sollten zustimmen und nicht widersprechen.
 - Link: [../?via=tutor#mittel-wirkung](../?via=tutor#mittel-wirkung)
 
 ### Aufgabe erkennen
 
-- Aufgabe: Woran erkennst du in einer Quelle Propaganda? Wähle alle passenden Merkmale.
+- Aufgabe: Woran erkennst du Propaganda in einer Quelle? Wähle alle passenden Merkmale.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Feindbild, an dem alles Schlechte festgemacht wird. – Das lenkt Wut auf eine Gruppe.
-  - ✓ Einfache Schlagworte, die sich oft wiederholen. – Wiederholung macht Sätze vertraut und lässt sie wahr wirken.
-  - ✓ Gefühle wie Angst oder Stolz statt Belegen. – Gefühle wirken schneller als Argumente.
-  - ✗ Alle Behauptungen sind vollständig erfunden. – Propaganda mischt Wahres und Falsches und lässt weg.
-- Lösung: Ein Feindbild, an dem alles Schlechte festgemacht wird.; Einfache Schlagworte, die sich oft wiederholen.; Gefühle wie Angst oder Stolz statt Belegen.
-- Erklärung: Ob etwas wahr ist, prüfst du mit anderen Quellen. Die Merkmale zeigen nur, dass jemand dich lenken will.
+  - ✓ Ein Feindbild, dem die Schuld an allem gegeben wird. – So wird die Wut auf eine Gruppe gelenkt.
+  - ✓ Einfache Schlagworte, die ständig wiederholt werden. – Was man oft hört, wird vertraut und wirkt deshalb wahr.
+  - ✓ Gefühle wie Angst oder Stolz anstelle von Belegen. – Gefühle wirken schneller als Argumente. Deshalb prüft man weniger.
+  - ✗ Die Behauptungen darin sind frei erfunden. – Propaganda mischt Wahres mit Falschem und lässt Wichtiges weg.
+- Lösung: Ein Feindbild, dem die Schuld an allem gegeben wird.; Einfache Schlagworte, die ständig wiederholt werden.; Gefühle wie Angst oder Stolz anstelle von Belegen.
+- Erklärung: Die Merkmale zeigen dir nur, dass jemand dich lenken will. Ob etwas wahr ist, prüfst du mit anderen Quellen.
 - Link: [../?via=tutor#erkennen](../?via=tutor#erkennen)
 
 ### Aufgabe heute-frage
 
-- Aufgabe: Ein Video in einem Netzwerk zeigt nur Streit und ruft: „Die anderen sind schuld!“ Was fragst du zuerst?
+- Aufgabe: In einem sozialen Netzwerk siehst du ein Video. Es zeigt nur Streit und ruft: „Die anderen sind schuld!“ Was fragst du zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wer hat das veröffentlicht, wozu, und was zeigt es nicht? – Das sind die Fragen der Quellenkritik: Absender, Absicht, Auslassung.
-  - ✗ Wie viele Menschen haben das Video schon gesehen? – Viele Aufrufe sagen nichts darüber, ob es stimmt.
-  - ✗ Gefällt mir die Meinung, die darin gezeigt wird? – Ob dir etwas gefällt, prüft nicht, ob es stimmt.
-  - ✗ Ist das Video lustig gemacht und leicht zu verstehen? – Einfachheit gehört zu den Mitteln der Propaganda.
+  - ✓ Wer hat das veröffentlicht, wozu, und was zeigt es nicht? – So prüfst du eine Quelle: Du fragst nach dem Absender, nach der Absicht und nach dem, was fehlt.
+  - ✗ Wie viele haben das Video gesehen, und wie viele stimmen ihm zu? – Auch ein oft angesehenes Video mit viel Zustimmung kann falsch sein.
+  - ✗ Wirken die Bilder echt, und sind sie scharf und gut gefilmt? – Auch echte und gut gefilmte Bilder können ausgewählt sein und Wichtiges weglassen.
+  - ✗ Klingt die Meinung vernünftig, und passt sie zu dem, was ich denke? – Dass etwas zu deiner Meinung passt, sagt nicht, ob es stimmt.
 - Lösung: Wer hat das veröffentlicht, wozu, und was zeigt es nicht?
-- Erklärung: Die Fragen nach Absender und Absicht gelten für ein Plakat von 1933 und für ein Video von heute.
+- Erklärung: Nach Absender und Absicht fragst du bei einem Plakat von 1933 genauso wie bei einem Video von heute.
 - Link: [../?via=tutor#heute-frage](../?via=tutor#heute-frage)
 
 ### Aufgabe leitfrage-kapitel
 
-- Aufgabe: Die NS-Propaganda bestand nur aus erfundenen Behauptungen und nutzte nie wahre Angaben.
+- Aufgabe: Die Propaganda der Nationalsozialisten bestand aus erfundenen Behauptungen und verzichtete auf wahre Angaben.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Propaganda mischt Wahres und Falsches, wählt aus und lässt weg. Darum reicht es nicht, einzelne Angaben zu prüfen. Du fragst auch nach Absender und Absicht.
+- Erklärung: Propaganda wählt aus, lässt weg und mischt Wahres mit Falschem. Deshalb reicht es nicht, einzelne Angaben zu prüfen. Du fragst auch nach Absender und Absicht.
 - Link: [../?via=tutor#leitfrage-kapitel](../?via=tutor#leitfrage-kapitel)
+
+### Aufgabe spenden-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage war, als das Winterhilfswerk Spenden sammelte, und was die Menschen dazu brachte, mitzuspenden. Was hätte sich von außen ändern müssen, damit die Menschen anders gehandelt hätten? Denke an Zuschauer und Einrichtungen wie Zeitungen und Gerichte.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe die Lage beschrieben. Die Regierung lenkte Zeitungen und Radio und warb für das Spenden als Dienst an der „Volksgemeinschaft“, die viele ausschloss. Quelle: [/weltbild/propaganda/#mittel](../../../weltbild/propaganda/#mittel)
+  - P2 (Inhalt) Ich habe mehrere Gründe zum Spenden genannt, nämlich helfen wollen, dazugehören wollen und Angst aufzufallen. Quelle: [/weltbild/propaganda/#mittel](../../../weltbild/propaganda/#mittel)
+  - P3 (Inhalt) Ich habe eine Änderung von außen genannt, die Zuschauer, Zeitungen oder Radio betrifft. Quelle: [/weltbild/propaganda/#mittel](../../../weltbild/propaganda/#mittel)
+  - P4 (Form) Ich habe in ganzen Sätzen begründet (weil, deshalb, trotzdem).
+- Musterantwort: Die Lage war so: Die Nationalsozialisten regierten und kontrollierten Zeitungen und Radio. Sie warben dafür, für das Winterhilfswerk zu spenden, und nannten das einen Dienst an der „Volksgemeinschaft“. Sie wollten zeigen, dass diese Gemeinschaft zusammenhält. Dass viele ausgeschlossen waren, verschwiegen sie. Die Menschen spendeten aus verschiedenen Gründen. Manche wollten Menschen in Not helfen. Andere wollten dazugehören. Wieder andere hatten Angst aufzufallen, weil sie sonst Ärger bekommen konnten. Wer spendete, machte damit bei der Aktion der Nationalsozialisten mit. Anders hätten viele vielleicht gehandelt, wenn freie Zeitungen und Sender gezeigt hätten, was die Propaganda verschwieg, nämlich Druck und Ausgrenzung. Außerdem hätten Zuschauer, etwa Nachbarn, niemanden unter Druck setzen dürfen, der nichts gab.
+- Tipp der App: Denke an Zuschauer, Zeitungen und Radio.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#spenden-erklaeren](../?via=tutor#spenden-erklaeren)

@@ -39,15 +39,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/geschichte/c/imperialismus/
 
-Woher die Gedanken kamen, auf denen die NS-Ideologie aufbaut.
+Die Nationalsozialisten übernahmen ältere Gedanken. Hier siehst du, woher sie kamen.
 
-Kannst du das schon? **Ich kann Motive des Imperialismus erklären, zum Beispiel wirtschaftliche Interessen, Nationalismus und die Vorstellung, überlegen zu sein.** Wenn nicht, schau in die Seiten zum Imperialismus.
+Kannst du das schon? **Ich kann Motive des Imperialismus erklären, zum Beispiel wirtschaftliche Interessen, Nationalismus und die Vorstellung, überlegen zu sein.** Wenn nicht, lies zuerst die Seiten zum Imperialismus.
 
-Für diese Seiten brauchst du zwei Gedanken:
+„NS“ ist die Abkürzung für „nationalsozialistisch“. Für diese Seiten brauchst du zwei Gedanken:
 
-- Im 19. Jahrhundert glaubten viele Europäer, ihr Volk sei anderen überlegen. Sie begründeten damit, dass sie andere Länder beherrschten.
-- Aus **Nationalismus** wurde vielfach die Haltung: Mein Volk zuerst, andere sind weniger wert. Die Nationalsozialisten spitzten diese Haltung extrem zu.
+- Im 19. Jahrhundert glaubten viele Europäer, ihr Volk sei anderen überlegen. Deshalb hielten sie es für richtig, andere Länder zu beherrschen.
+- **Nationalismus** heißt, das eigene Volk besonders wichtig zu nehmen. Daraus wurde oft die Haltung: Mein Volk zuerst, andere sind weniger wert. Die Nationalsozialisten trieben diese Haltung ins Extreme.
 
 Kurztest: Welcher Gedanke aus dem Imperialismus taucht in der NS-Ideologie wieder auf?
-- Die Vorstellung, manche Völker seien anderen überlegen. ✓: Dieser Gedanke ist die Grundlage dessen, was die Nationalsozialisten „Rassenlehre“ nannten.
-- Der Gedanke, alle Menschen hätten gleiche Rechte.: Das lehnten die Nationalsozialisten ab.
+- Die Vorstellung, manche Völker seien mehr wert. ✓: Auf diesem Gedanken baut auf, was die Nationalsozialisten „Rassenlehre“ nannten.
+- Die Vorstellung, alle Menschen seien gleich viel wert.: Diesen Gedanken lehnten die Nationalsozialisten ab.
