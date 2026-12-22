@@ -47,17 +47,36 @@ How to recognise a totalitarian dictatorship. The Nazi state serves as the examp
 
 On this page you learn to name the features of a **totalitarian dictatorship** and to show them in the Nazi state. You already know the terror, the propaganda and the staircase into dictatorship. Now you put them together into one picture.
 
-In a dictatorship a person or group rules whom nobody can vote out. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
+In a dictatorship a person or group rules whom nobody can vote out. Under the rule of law it is different: the state must obey the laws too, and courts check whether someone may be held in prison. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
 
-What was different in the Weimar democracy from the Nazi state? The table shows it.
+What was different in the Weimar democracy from the Nazi state? The comparison shows it.
 
-The Weimar democracy and the Nazi state compared:
-- Feature | Weimar 1919 | Nazi state
-- Elections | Free elections with many parties. | Only one party, elections without choice.
-- Basic rights | Freedom of opinion and of the press applied. | Suspended. Imprisonment without a court was possible.
-- Power | Shared between Reich President, government and Reichstag. | With the “Führer” Hitler, whom nobody controlled.
-- Media | Many newspapers with different opinions. | Steered by the propaganda ministry.
-- Youth | Many free associations. | The Hitler Youth (HJ), into which the state pushed children.
+**The Weimar democracy and the Nazi state compared**
+
+**Elections**
+
+- Weimar: Free elections with many parties.
+- Nazi state: Only one party, elections without choice.
+
+**Basic rights**
+
+- Weimar: Freedom of opinion and of the press applied.
+- Nazi state: Suspended. Imprisonment without a court was possible.
+
+**Power**
+
+- Weimar: Shared between Reich President, government and Reichstag.
+- Nazi state: With the “Führer” Hitler, whom nobody controlled.
+
+**Media**
+
+- Weimar: Many newspapers with different opinions.
+- Nazi state: Steered by the propaganda ministry.
+
+**Youth**
+
+- Weimar: Many free associations.
+- Nazi state: The Hitler Youth (HJ), into which the state pushed children.
 
 - **Totalitarian dictatorship**: Rule without control and without free elections. It wants to steer people's whole lives. To do this it uses an ideology, propaganda and terror.
 

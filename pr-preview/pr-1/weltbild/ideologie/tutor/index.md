@@ -59,7 +59,7 @@ Interaktiv: Zeitstrahl: die NS-Diktatur von 1933 bis 1945, nach dem Imperialismu
 
 Die NS-Ideologie war kein geordnetes Lehrbuch. Vier Gedanken trugen sie. Die Namen dafür stammen von den Nationalsozialisten. Deshalb stehen sie in Anführungszeichen.
 
-**„Rassenlehre“:** Die Nationalsozialisten behaupteten, Menschen gehörten zu verschiedenen „Rassen“, und diese seien unterschiedlich viel wert. Das ist wissenschaftlich falsch, denn alle Menschen gehören zu einer Art. Mit dieser Lehre rechtfertigten sie, dass sie Gruppen ausgrenzten, vor allem Jüdinnen und Juden. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
+**„Rassenlehre“:** Die Nationalsozialisten behaupteten, Menschen gehörten zu verschiedenen „Rassen“, und diese seien unterschiedlich viel wert. Das ist wissenschaftlich falsch, denn alle Menschen gehören zu einer Art. Ähnliche Gedanken gab es schon im 19. Jahrhundert. Neu war, dass der Staat sie zu seiner Politik machte. Mit dieser Lehre rechtfertigten sie, dass sie Gruppen ausgrenzten, vor allem Jüdinnen und Juden. Mehr dazu in der App zum [Holocaust](https://lernapps.net/geschichte-holocaust/).
 
 **„Volksgemeinschaft“:** Nach den Krisen der Weimarer Republik sehnten sich viele Menschen nach Zusammenhalt. Die Nationalsozialisten nutzten das und versprachen eine Gemeinschaft aller „Volksgenossen“ (so nannten sie, wer dazugehören durfte) ohne Streit und Klassen. Wer nicht dazugehören sollte, wurde ausgegrenzt und verfolgt, zum Beispiel Jüdinnen und Juden, Sinti und Roma, politische Gegner und Menschen mit Behinderung.
 
@@ -75,7 +75,7 @@ Die Partei der Nationalsozialisten hieß NSDAP. Wen wollte sie schon 1920 aus de
 >
 > – NSDAP, Parteiprogramm, Punkt 4, 1920
 
-Wer schrieb diesen Punkt, für wen und warum? Darauf antwortet das Quellenkärtchen. Es fragt auch, ob die Quelle Überrest oder Tradition ist. Ein Überrest ist für die eigene Zeit entstanden, zum Beispiel ein Gesetz. Eine Tradition wurde aufgeschrieben, damit man sich später erinnert.
+Wer schrieb diesen Punkt, für wen und warum? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert.
 
 Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Was? | Ein Punkt aus dem Programm einer Partei.

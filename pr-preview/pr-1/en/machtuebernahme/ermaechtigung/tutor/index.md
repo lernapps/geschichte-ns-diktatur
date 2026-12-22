@@ -61,7 +61,7 @@ On this page you learn to explain how the Nazis abolished democracy and the rule
 
 **Yes and No:** The law passed by 444 votes to 94 and came into force on 24 March. Only the SPD voted No. The other parties present, including the Centre (the Catholic party), voted Yes. Hitler's promises and fear of violence played a part. With their Yes these parties helped to destroy democracy.
 
-What was the government now allowed to do? The law itself says:
+What was the government now allowed to do? The law itself says. The Reichsrat it mentions represented the states.
 
 > Reich laws can also be passed by the Reich government, besides the procedure laid down in the Reich constitution. [...] Reich laws passed by the Reich government may deviate from the Reich constitution, as long as they do not concern the institution of the Reichstag and the Reichsrat as such.
 >
@@ -79,11 +79,11 @@ Source card: Nazi Party election poster:
 - When? | February and early March 1933, before the election of 5 March.
 - For whom? | For voters across the Reich.
 - Why? | It is meant to stir fear of communists and win votes for the Nazi Party.
-- Remains or tradition? | Remains, an object of the time. What it claims is propaganda, not evidence.
+- Remains or tradition? | Remains, an object of the time. What it claims is propaganda, not evidence. It is still useful: it shows what the Nazi Party wanted to achieve.
 
 ### The staircase: two arrows fall away
 
-On paper the constitution still applied. Still, the government could now make laws alone. Which rights did the Reichstag lose in practice? The diagram crosses out the arrows that no longer had any effect.
+On paper the constitution still applied. Still, the government could now make laws alone. Which rights did the Reichstag lose in practice? In the diagram, what no longer had any effect is crossed out. The date says until when it applied.
 
 Interactive: Diagram of the Weimar constitution. Without effect in practice and therefore crossed out since 24 March 1933: the Reichstag topples the Reich chancellor and cancels emergency decrees. All other arrows still exist.
 

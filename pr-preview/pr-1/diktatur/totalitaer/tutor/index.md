@@ -47,17 +47,36 @@ Woran man eine totalitäre Diktatur erkennt. Als Beispiel dient der NS-Staat, im
 
 Auf dieser Seite lernst du, die Merkmale einer **totalitären Diktatur** zu nennen und am NS-Staat zu zeigen. NS ist die Abkürzung für „nationalsozialistisch“. Du kennst schon den Terror, die Propaganda und die Treppe in die Diktatur. Jetzt setzt du sie zu einem Bild zusammen.
 
-In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
+In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. Anders ist es im Rechtsstaat: Dort muss sich auch der Staat an die Gesetze halten, und Gerichte prüfen, ob jemand in Haft bleiben darf. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
 
-Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt die Tabelle.
+Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt der Vergleich.
 
-Demokratie von Weimar und NS-Staat im Vergleich:
-- Merkmal | Weimar 1919 | NS-Staat
-- Wahlen | Freie Wahlen mit vielen Parteien. | Nur eine Partei, Wahlen ohne Auswahl.
-- Grundrechte | Meinungs- und Pressefreiheit galten. | Außer Kraft gesetzt. Haft ohne Gericht war möglich.
-- Macht | Geteilt zwischen Reichspräsident, Regierung und Reichstag. | Beim „Führer“ Hitler, den niemand kontrollierte.
-- Medien | Viele Zeitungen mit verschiedenen Meinungen. | Gelenkt vom Propagandaministerium.
-- Jugend | Viele freie Verbände. | Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.
+**Demokratie von Weimar und NS-Staat im Vergleich**
+
+**Wahlen**
+
+- Weimar: Freie Wahlen mit vielen Parteien.
+- NS-Staat: Nur eine Partei, Wahlen ohne Auswahl.
+
+**Grundrechte**
+
+- Weimar: Meinungs- und Pressefreiheit galten.
+- NS-Staat: Außer Kraft gesetzt. Haft ohne Gericht war möglich.
+
+**Macht**
+
+- Weimar: Geteilt zwischen Reichspräsident, Regierung und Reichstag.
+- NS-Staat: Beim „Führer“ Hitler, den niemand kontrollierte.
+
+**Medien**
+
+- Weimar: Viele Zeitungen mit verschiedenen Meinungen.
+- NS-Staat: Gelenkt vom Propagandaministerium.
+
+**Jugend**
+
+- Weimar: Viele freie Verbände.
+- NS-Staat: Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.
 
 - **Totalitäre Diktatur**: Eine Herrschaft ohne Kontrolle und ohne freie Wahlen. Sie will das ganze Leben der Menschen lenken. Dafür nutzt sie eine Ideologie, Propaganda und Terror.
 

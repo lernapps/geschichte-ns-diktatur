@@ -61,7 +61,7 @@ Auf dieser Seite lernst du zu erklären, wie die Nationalsozialisten 1933 die De
 
 **Ja und Nein:** Das Gesetz wurde mit 444 zu 94 Stimmen angenommen und trat am 24. März in Kraft. Nur die SPD stimmte mit Nein. Die anderen anwesenden Parteien, auch das Zentrum (die katholische Partei), stimmten mit Ja. Dabei spielten Versprechen Hitlers und die Angst vor Gewalt eine Rolle. Mit ihrem Ja halfen diese Parteien, die Demokratie zu beseitigen.
 
-Was durfte die Regierung nun? Das steht im Gesetz selbst:
+Was durfte die Regierung nun? Das steht im Gesetz selbst. Der Reichsrat, den es nennt, war die Vertretung der Länder.
 
 > Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden. [...] Die von der Reichsregierung beschlossenen Reichsgesetze können von der Reichsverfassung abweichen, soweit sie nicht die Einrichtung des Reichstags und des Reichsrats als solche zum Gegenstand haben.
 >
@@ -79,11 +79,11 @@ Quellenkärtchen: Wahlplakat der NSDAP:
 - Wann? | Februar und Anfang März 1933, vor der Wahl am 5. März.
 - Für wen? | Für Wählerinnen und Wähler im ganzen Reich.
 - Warum? | Es soll Angst vor Kommunisten machen und Stimmen für die NSDAP bringen.
-- Überrest oder Tradition? | Überrest, ein Gegenstand der Zeit. Was er behauptet, ist Propaganda und kein Beleg.
+- Überrest oder Tradition? | Überrest, ein Gegenstand der Zeit. Was er behauptet, ist Propaganda und kein Beleg. Nützlich ist er trotzdem: Er zeigt, was die NSDAP erreichen wollte.
 
 ### Die Treppe: zwei Pfeile fallen weg
 
-Auf dem Papier galt die Verfassung weiter. Trotzdem konnte die Regierung nun allein Gesetze machen. Welche Rechte verlor der Reichstag damit praktisch? Das Schaubild streicht die Pfeile durch, die nichts mehr bewirkten.
+Auf dem Papier galt die Verfassung weiter. Trotzdem konnte die Regierung nun allein Gesetze machen. Welche Rechte verlor der Reichstag damit praktisch? Im Schaubild ist durchgestrichen, was nicht mehr wirkte. Dahinter steht, bis wann es galt.
 
 Interaktiv: Schaubild der Weimarer Verfassung. Praktisch wirkungslos und deshalb durchgestrichen seit dem 24. März 1933: Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf. Alle anderen Pfeile bestehen noch.
 

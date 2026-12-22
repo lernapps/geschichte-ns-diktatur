@@ -53,7 +53,7 @@ How did the government get its speeches into people's homes? An object tells us:
 
 Picture: Dark brown radio made of Bakelite with a round loudspeaker in the middle and three knobs against a pink background. Caption: A source as an object: the “Volksempfänger” (people's receiver) VE 301 W, 1933. It was cheap so that as many households as possible could listen to the radio.
 
-Who had the radio built, for whom and why? The source card answers these questions. It also asks whether the source is “remains” or “tradition”. Remains were made for their own time, for example a law. A tradition was written down so that people would remember later.
+Who had the radio built, for whom and why? The source card answers these questions. The last row says: “Remains” means the source was made for its own time, for example a law. “Tradition” means someone wrote something down so that people would remember it later.
 
 Source card: Volksempfänger VE 301 W:
 - What? | A radio set made of Bakelite.
@@ -62,6 +62,8 @@ Source card: Volksempfänger VE 301 W:
 - For whom? | For all households, including poorer ones.
 - Why? | The government wanted its speeches and programmes to reach every household.
 - Remains or tradition? | Remains, an object from the time itself.
+
+An object shows what someone planned and what was possible. But it does not show what the people who owned it believed.
 
 ### Means and effect
 
@@ -106,7 +108,7 @@ Propaganda selects, leaves out and mixes true and false. So a propaganda source 
 
 ### Today
 
-People still try to steer you today, for example with advertising, on social networks or with rumours. The questions from this page help you: who published this? Why? What does it not show?
+People still try to steer you today, for example with advertising, on social networks or with rumours. The questions from this page help you: who published this? Why? What does it not show? How often a video was watched, how real it looks or whether it fits your opinion does not tell you whether it is true.
 
 ### Practice
 

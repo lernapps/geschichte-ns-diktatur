@@ -53,15 +53,15 @@ On this page you learn to explain how the Nazi state persecuted its opponents. I
 
 You already know the decree of 28 February 1933. It suspended basic rights. So hardly anyone could defend themselves in court against an arrest.
 
-When did the events of this chapter happen? The timeline shows it.
+New on the timeline is the close-up: it shows the years of the bar in larger size. The list below explains the numbers in it. When did the events of this chapter happen?
 
-Interactive: Timeline: terror, daily life, resistance from 1933 to 1945, with Dachau in 1933, the White Rose in 1943 and 20 July 1944.
+Interactive: Timeline: terror, daily life, resistance from 1933 to 1945, with Dachau in 1933 and the plot of 20 July 1944.
 
 ### Ruling through fear
 
 **Who used violence?** In 1933 the **SA** ("Sturmabteilung", storm detachment, the fighting force of the Nazi Party) beat up and abducted opponents on the street. Many SA men had already fought political opponents on the street before 1933. Now their party was in power, and the state allowed their violence. Later, mainly the **SS** ("Schutzstaffel", protection squad) and the **Gestapo** ("Geheime Staatspolizei", secret state police, from April 1933) took over lasting persecution.
 
-**How were opponents locked up?** The police took people into "protective custody". This was what the Nazis called imprisonment without a court and without a time limit. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. The first to be sent there were communists, social democrats and trade unionists. Historians estimate that up to about 100,000 people had been locked up by the end of 1933. The exact number is not known.
+**How were opponents locked up?** The police took people into "protective custody". This was what the Nazis called imprisonment without a court and without a time limit. The name is misleading, because the imprisonment protected no one. From 22 March 1933 there was a **concentration camp** at Dachau near Munich. The first to be sent there were communists, social democrats and trade unionists. Historians estimate that up to about 100,000 people had been locked up by the end of 1933. The exact number is not known.
 
 **What was the violence for?** The Nazis wanted to secure their power. So the violence was meant to eliminate opponents and to intimidate everyone else. People who saw what happened to opponents were more likely to keep quiet, because they feared for themselves and their families.
 

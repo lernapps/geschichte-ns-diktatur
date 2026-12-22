@@ -51,7 +51,7 @@ In diesem Kapitel geht es auch um Gewalt gegen politische Gegner. Der Text besch
 
 Auf dieser Seite lernst du zu erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Dafür brauchst du die Weimarer Verfassung.
 
-Wann geschah das, und was war davor? Darauf antwortet der Zeitstrahl.
+Der Zeitstrahl zeigt oben vier große Zeitalter. Der dunkle Balken darunter markiert die Zeit, um die es geht. Ganz unten steht, was davor war. Du musst nichts anklicken. Wo liegt die Machtübernahme auf dem Zeitstrahl?
 
 Interaktiv: Zeitstrahl: die Jahre 1933 und 1934, nach der Weimarer Verfassung 1919 und der Weltwirtschaftskrise 1929.
 
@@ -75,9 +75,9 @@ Quellenkärtchen: Artikel 53 der Reichsverfassung:
 
 **Ein Wort der Täter:** Die Nationalsozialisten nannten den 30. Januar später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht, denn er bekam sie übertragen. Heute sagt man deshalb **Machtübernahme** oder Machtübertragung.
 
-**Die Lage 1932:** Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
+**Die Lage 1932:** Seit 1929 gab es die Weltwirtschaftskrise, und Millionen Menschen waren arbeitslos. Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
 
-**Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD und KPD. Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
+**Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD (Sozialdemokratische Partei) und KPD (Kommunistische Partei). Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
 
 **Der Irrtum:** Im Kabinett, also in der Regierung, saßen nur drei Nationalsozialisten. Die übrigen Minister waren Konservative. Papen wurde Vizekanzler, also Hitlers Stellvertreter. Alfred Hugenberg, Chef einer konservativen Partei, wurde Wirtschaftsminister. Der Nationalsozialist Wilhelm Frick wurde Innenminister. Deshalb glaubten die Berater, sie könnten Hitler „einrahmen“, also kontrollieren. Das war ein folgenschwerer Irrtum.
 
@@ -117,7 +117,7 @@ Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten siehs
   - ✗ Der Reichspräsident durfte nur einen Reichskanzler ernennen, den der Reichstag zuvor mit Mehrheit gewählt hatte. – Davon steht nichts im Artikel. Der Reichstag wählte den Reichskanzler nicht.
   - ✓ Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen. – Der Artikel nennt nur den Reichspräsidenten. Der Reichstag konnte einen Reichskanzler erst danach stürzen.
   - ✗ Der Reichspräsident durfte nur einen Reichskanzler ernennen, der Mitglied der stärksten Partei war. – Auch das steht nicht im Artikel. Papen war 1932 sogar Reichskanzler ohne eine Mehrheit im Reichstag.
-  - ✗ Der Reichspräsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war. – Hitler war seit 1932 deutscher Staatsbürger. Außerdem stellt der Artikel keine Bedingung an die Person.
+  - ✗ Der Reichspräsident durfte den Reichskanzler ernennen, die Minister aber wählte allein der Reichstag aus. – Auch die Minister ernennt laut Artikel der Reichspräsident, auf Vorschlag des Reichskanzlers.
 - Lösung: Der Reichspräsident durfte den Reichskanzler ernennen, ein Reichstagsbeschluss war dafür nicht vorgesehen.
 - Erklärung: Die Ernennung war rechtlich in Ordnung. Das Problem war, dass Hitler das Amt später nutzte, um die Demokratie zu beseitigen.
 - Link: [../?via=tutor#rechtmaessig](../?via=tutor#rechtmaessig)
@@ -138,7 +138,7 @@ Am 30. Januar 1933 galt die Verfassung noch ganz. Auf den nächsten Seiten siehs
   - ✓ Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren. – Dieser Plan („Einrahmung“) erklärt, warum im Kabinett so viele Konservative saßen.
   - ✗ Die NSDAP hatte im November 1932 die absolute Mehrheit der Sitze im Reichstag gewonnen. – Sie blieb mit etwa 33 % klar darunter.
   - ✗ Hindenburg hatte Hitler schon lange geschätzt und ihn seit 1930 als Reichskanzler gewollt. – Hindenburg lehnte Hitler lange ab. Erst der Druck seiner Berater Ende Januar 1933 änderte das.
-  - ✓ Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung. – Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
+  - ✓ Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung. – Die Regierungen von Franz von Papen und seinem Nachfolger Kurt von Schleicher hatten keine Mehrheit und waren gescheitert.
 - Lösung: Berater Hindenburgs hielten Hitler für kontrollierbar, solange Konservative im Kabinett in der Mehrheit waren.; Keine andere Regierung fand eine Mehrheit im Reichstag, und Notverordnungen allein waren keine Lösung.
 - Erklärung: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer Hitler für kontrollierbar hielten.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)

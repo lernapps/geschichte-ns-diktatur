@@ -53,7 +53,7 @@ Wie brachte die Regierung ihre Reden in die Wohnungen? Ein Gegenstand gibt Ausku
 
 Bild: Dunkelbraunes Radiogerät aus Bakelit mit rundem Lautsprecher in der Mitte und drei Drehknöpfen vor rosa Hintergrund. Bildunterschrift: Quelle als Gegenstand: Der Volksempfänger VE 301 W, 1933. Er war billig, damit möglichst viele Haushalte Radio hören konnten. Der Name bedeutet: ein Empfänger für das Volk.
 
-Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Es fragt auch, ob die Quelle Überrest oder Tradition ist. Ein Überrest ist für die eigene Zeit entstanden, zum Beispiel ein Gesetz. Eine Tradition wurde aufgeschrieben, damit man sich später erinnert.
+Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert.
 
 Quellenkärtchen: Volksempfänger VE 301 W:
 - Was? | Ein Radiogerät aus Bakelit.
@@ -62,6 +62,8 @@ Quellenkärtchen: Volksempfänger VE 301 W:
 - Für wen? | Für alle Haushalte, auch für die ärmeren.
 - Warum? | Die Regierung wollte mit ihren Reden und Sendungen jeden Haushalt erreichen.
 - Überrest oder Tradition? | Überrest, ein Gegenstand aus der Zeit selbst.
+
+Ein Gegenstand zeigt, was jemand vorhatte und was möglich war. Er zeigt aber nicht, was die Menschen glaubten, die ihn besaßen.
 
 ### Mittel und Wirkung
 
@@ -106,7 +108,7 @@ Propaganda wählt aus, lässt weg und mischt Wahres mit Falschem. Deshalb zeigt 
 
 ### Heute
 
-Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht?
+Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht? Wie oft ein Video angesehen wurde, wie echt es aussieht oder ob es zu deiner Meinung passt, sagt nicht, ob es stimmt.
 
 ### Übung
 

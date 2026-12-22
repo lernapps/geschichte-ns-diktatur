@@ -59,7 +59,7 @@ Interactive: Timeline: the Nazi dictatorship from 1933 to 1945, after imperialis
 
 Nazi ideology was not an orderly textbook. Four ideas carried it. The names for them come from the Nazis. That is why they are in quotation marks.
 
-**"Racial doctrine" (Rassenlehre):** The Nazis claimed that people belong to different "races" and that these are worth different amounts. This is scientifically false, because all people belong to one species. The Nazis used this doctrine to justify excluding groups, above all Jewish people. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
+**"Racial doctrine" (Rassenlehre):** The Nazis claimed that people belong to different "races" and that these are worth different amounts. This is scientifically false, because all people belong to one species. Similar ideas had existed in the 19th century. What was new was that the state made them its policy. The Nazis used this doctrine to justify excluding groups, above all Jewish people. More in the app on the [Holocaust](https://lernapps.net/geschichte-holocaust/).
 
 **"People's community" (Volksgemeinschaft):** After the crises of the Weimar Republic many people longed for unity. The Nazis used this and promised a community of all "fellow members of the people" (their name for those allowed to belong) without quarrels and classes. Those who were not meant to belong were excluded and persecuted, for example Jews, Sinti and Roma, political opponents and people with disabilities.
 
@@ -75,7 +75,7 @@ The party of the Nazis was called the NSDAP. Whom did it want to exclude from th
 >
 > – NSDAP, Party programme, point 4, 1920
 
-Who wrote this point, for whom and why? The source card answers these questions. It also asks whether the source is “remains” or “tradition”. Remains were made for their own time, for example a law. A tradition was written down so that people would remember later.
+Who wrote this point, for whom and why? The source card answers these questions. The last row says: “Remains” means the source was made for its own time, for example a law. “Tradition” means someone wrote something down so that people would remember it later.
 
 Source card: Nazi Party programme, point 4:
 - What? | A point from a party programme.

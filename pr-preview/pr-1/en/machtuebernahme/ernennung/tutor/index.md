@@ -51,7 +51,7 @@ This chapter also deals with violence against political opponents. The text desc
 
 On this page you learn to explain how Adolf Hitler became Reich chancellor on 30 January 1933. For this you need the Weimar constitution.
 
-When did this happen, and what came before? The timeline answers this question.
+The timeline shows four large ages at the top. The dark bar below marks the time we are looking at. At the bottom you read what came before. There is nothing to click. Where is the takeover on the timeline?
 
 Interactive: Timeline: the years 1933 and 1934, after the Weimar constitution of 1919 and the Great Depression of 1929.
 
@@ -75,9 +75,9 @@ Source card: Article 53 of the Reich constitution:
 
 **A word of the perpetrators:** The Nazis later called 30 January the "Machtergreifung" ("seizure of power"). The word is meant to show that Hitler conquered power. That is wrong, because power was handed to him. So today we say **takeover of power** or transfer of power.
 
-**The situation in 1932:** In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. Still, no government found a majority in the Reichstag. Without a majority, Reich chancellor Franz von Papen and his successor Kurt von Schleicher could not keep governing with emergency decrees either.
+**The situation in 1932:** From 1929 there was the Great Depression, and millions of people were unemployed. In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. Still, no government found a majority in the Reichstag. Without a majority, Reich chancellor Franz von Papen and his successor Kurt von Schleicher could not keep governing with emergency decrees either.
 
-**Hindenburg and his advisers:** Hindenburg rejected Hitler for a long time. But he wanted a stable government without "the left", that is without the SPD and KPD. It was to be made of right-wing parties, which rejected the left and wanted strong leadership. His advisers, among them Franz von Papen, finally pushed him to appoint Hitler. Papen had been Reich chancellor himself in 1932 and wanted to govern again. The right included the conservatives, who wanted to preserve the old order. They wanted to use Hitler's many voters to govern without the left.
+**Hindenburg and his advisers:** Hindenburg rejected Hitler for a long time. But he wanted a stable government without "the left", that is without the SPD (Social Democratic Party) and KPD (Communist Party). It was to be made of right-wing parties, which rejected the left and wanted strong leadership. His advisers, among them Franz von Papen, finally pushed him to appoint Hitler. Papen had been Reich chancellor himself in 1932 and wanted to govern again. The right included the conservatives, who wanted to preserve the old order. They wanted to use Hitler's many voters to govern without the left.
 
 **The mistake:** The cabinet, that is the government, had only three Nazis. The other ministers were conservatives. Papen became Vice-chancellor, that is Hitler's deputy. Alfred Hugenberg, the leader of a conservative party, became economics minister. The Nazi Wilhelm Frick became minister of the interior. So the advisers believed they could "box Hitler in", that is control him. That mistake had grave results.
 
@@ -117,7 +117,7 @@ On 30 January 1933 the constitution still applied in full. On the next pages you
   - ✗ The Reich President could only appoint a Reich chancellor whom the Reichstag had first elected by a majority. – The article says nothing of the kind. The Reich chancellor was not elected by the Reichstag.
   - ✓ The Reich President could appoint the Reich chancellor, and a vote of the Reichstag was not required for it. – The article names only the Reich President. The Reichstag could topple a Reich chancellor only afterwards.
   - ✗ The Reich President could only appoint a Reich chancellor who belonged to the strongest party. – That is not in the article either. Papen was Reich chancellor in 1932 without a majority in the Reichstag.
-  - ✗ The Reich President was not allowed to appoint Hitler because he had been Austrian. – Hitler had been a German citizen since 1932. Also, the article sets no condition on the person.
+  - ✗ The Reich President could appoint the Reich chancellor, but the Reichstag alone chose the ministers. – According to the article the Reich President also appoints the ministers, on the chancellor's proposal.
 - Solution: The Reich President could appoint the Reich chancellor, and a vote of the Reichstag was not required for it.
 - Explanation: The appointment was legal. The problem was that Hitler later used the office to abolish democracy.
 - Link: [../?via=tutor#rechtmaessig](../?via=tutor#rechtmaessig)
@@ -138,7 +138,7 @@ On 30 January 1933 the constitution still applied in full. On the next pages you
   - ✓ Hindenburg's advisers thought Hitler could be controlled as long as conservatives were the majority in the cabinet. – This plan ("boxing in") explains why there were so many conservatives in the cabinet.
   - ✗ The Nazi Party had won an absolute majority of the seats in the Reichstag in November 1932. – With about 33 % it stayed well below it.
   - ✗ Hindenburg had long respected Hitler and had wanted him as Reich chancellor since 1930. – Hindenburg rejected Hitler for a long time. Only the pressure of his advisers in late January 1933 changed that.
-  - ✓ No other government found a majority in the Reichstag, and emergency decrees alone were no solution. – The presidential cabinets of Franz von Papen and his successor Kurt von Schleicher had failed.
+  - ✓ No other government found a majority in the Reichstag, and emergency decrees alone were no solution. – The governments of Franz von Papen and his successor Kurt von Schleicher had no majority and had failed.
 - Solution: Hindenburg's advisers thought Hitler could be controlled as long as conservatives were the majority in the cabinet.; No other government found a majority in the Reichstag, and emergency decrees alone were no solution.
 - Explanation: The appointment had several causes. What mattered was that influential men thought Hitler could be controlled.
 - Link: [../?via=tutor#gruende](../?via=tutor#gruende)

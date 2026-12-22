@@ -50,7 +50,7 @@ Kannst du das schon? **Ich kann mehrere Ursachen für das Scheitern der Weimarer
 - **Präsidialkabinette:** Ab 1930 fanden die Regierungen keine Mehrheit mehr im Reichstag. Deshalb regierten die Reichskanzler mit Notverordnungen des Reichspräsidenten.
 - **Krise:** In der Weltwirtschaftskrise waren etwa sechs Millionen Menschen arbeitslos. Viele Menschen lehnten die Demokratie ab.
 
-Wer konnte nach der Verfassung wen wählen, ernennen oder stürzen? Darauf antwortet das Schaubild.
+Das Schaubild zeigt die Verfassung: Jeder Kasten ist eine Person oder Gruppe, jeder Pfeil sagt, was die eine mit der anderen tun konnte. Darunter stehen alle Pfeile als Sätze. Auf dem Handy siehst du nur die Kästen und die Sätze. Du musst nichts anklicken. Wer konnte wen wählen, ernennen oder stürzen?
 
 Interaktiv: Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Reichskanzler stürzen und Notverordnungen aufheben.
 

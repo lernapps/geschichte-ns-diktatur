@@ -53,15 +53,15 @@ Auf dieser Seite lernst du zu erklären, wie der NS-Staat seine Gegner verfolgte
 
 Du kennst schon die Verordnung vom 28. Februar 1933. Sie setzte Grundrechte außer Kraft. Deshalb konnte sich kaum jemand vor Gericht gegen eine Verhaftung wehren.
 
-Wann geschah das, worum es in diesem Kapitel geht? Das zeigt der Zeitstrahl.
+Neu auf dem Zeitstrahl ist der Ausschnitt: Er zeigt die Jahre des Balkens größer. Die Zahlen darin erklärt die Liste darunter. Wann geschah das, worum es in diesem Kapitel geht?
 
-Interaktiv: Zeitstrahl: Terror, Alltag, Widerstand von 1933 bis 1945, mit Dachau 1933, der Weißen Rose 1943 und dem 20. Juli 1944.
+Interaktiv: Zeitstrahl: Terror, Alltag, Widerstand von 1933 bis 1945, mit Dachau 1933 und dem Attentat am 20. Juli 1944.
 
 ### Herrschen durch Angst
 
 **Wer übte Gewalt aus?** 1933 verprügelte und verschleppte die **SA** („Sturmabteilung“, die Kampftruppe der NSDAP) Gegner auf der Straße. Viele SA-Männer hatten schon vor 1933 auf der Straße gegen politische Gegner gekämpft. Jetzt war ihre Partei an der Macht, und der Staat ließ ihre Gewalt zu. Später übernahmen vor allem die **SS** („Schutzstaffel“) und die **Gestapo** („Geheime Staatspolizei“, seit April 1933) die dauerhafte Verfolgung.
 
-**Wie wurden Gegner eingesperrt?** Die Polizei nahm Menschen in „Schutzhaft“. So nannten die Nationalsozialisten eine Haft ohne Gericht und ohne zeitliche Grenze. Seit dem 22. März 1933 gab es in Dachau bei München ein **Konzentrationslager**. Dorthin kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter. Die Forschung schätzt: Bis Ende 1933 wurden bis zu etwa 100 000 Menschen eingesperrt. Genau weiß man die Zahl nicht.
+**Wie wurden Gegner eingesperrt?** Die Polizei nahm Menschen in „Schutzhaft“. So nannten die Nationalsozialisten eine Haft ohne Gericht und ohne zeitliche Grenze. Der Name täuscht, denn die Haft schützte niemanden. Seit dem 22. März 1933 gab es in Dachau bei München ein **Konzentrationslager**. Dorthin kamen zuerst Kommunisten, Sozialdemokraten und Gewerkschafter. Die Forschung schätzt: Bis Ende 1933 wurden bis zu etwa 100 000 Menschen eingesperrt. Genau weiß man die Zahl nicht.
 
 **Wozu diente die Gewalt?** Die Nationalsozialisten wollten ihre Macht sichern. Deshalb sollte die Gewalt Gegner ausschalten und alle anderen einschüchtern. Wer sah, was Gegnern geschah, schwieg eher, weil er Angst um sich und seine Familie hatte.
 

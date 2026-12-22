@@ -50,7 +50,7 @@ Can you do this already? **I can name several causes of the collapse of the Weim
 - **Presidential cabinets:** From 1930 governments no longer found a majority in the Reichstag. So the Reich chancellors governed with emergency decrees of the Reich President.
 - **Crisis:** In the Great Depression about six million people were unemployed. Many people rejected democracy.
 
-Under the constitution, who could elect, appoint or topple whom? The diagram answers this question.
+The diagram shows the constitution: each box is a person or group, each arrow says what one could do with the other. All arrows are written as sentences below. On a phone you see only the boxes and the sentences. There is nothing to click. Who could elect, appoint or topple whom?
 
 Interactive: Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Reich chancellor and cancel emergency decrees.
 
