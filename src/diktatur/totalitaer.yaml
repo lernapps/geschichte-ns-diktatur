@@ -31,52 +31,71 @@ blocks:
           de: |
             Auf dieser Seite lernst du, die Merkmale einer **totalitären Diktatur** zu nennen und am NS-Staat zu zeigen. NS ist die Abkürzung für „nationalsozialistisch“. Du kennst schon den Terror, die Propaganda und die Treppe in die Diktatur. Jetzt setzt du sie zu einem Bild zusammen.
 
-            In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
+            In einer Diktatur herrscht eine Person oder Gruppe, die niemand abwählen kann. Anders ist es im Rechtsstaat: Dort muss sich auch der Staat an die Gesetze halten, und Gerichte prüfen, ob jemand in Haft bleiben darf. **Totalitär** ist eine Diktatur, wenn der Staat nicht nur regieren, sondern das ganze Leben der Menschen formen und kontrollieren will: Politik, Arbeit, Schule, Freizeit und Denken.
 
-            Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt die Tabelle.
+            Was war in der Demokratie von Weimar anders als im NS-Staat? Das zeigt der Vergleich.
           en: |
             On this page you learn to name the features of a **totalitarian dictatorship** and to show them in the Nazi state. You already know the terror, the propaganda and the staircase into dictatorship. Now you put them together into one picture.
 
-            In a dictatorship a person or group rules whom nobody can vote out. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
+            In a dictatorship a person or group rules whom nobody can vote out. Under the rule of law it is different: the state must obey the laws too, and courts check whether someone may be held in prison. A dictatorship is **totalitarian** when the state does not only want to govern but to shape and control people's whole lives: politics, work, school, leisure and thinking.
 
-            What was different in the Weimar democracy from the Nazi state? The table shows it.
-      - type: table
-        caption:
-          de: Demokratie von Weimar und NS-Staat im Vergleich
-          en: The Weimar democracy and the Nazi state compared
-        header:
-          - { de: "Merkmal", en: "Feature" }
-          - { de: "Weimar 1919", en: "Weimar 1919" }
-          - { de: "NS-Staat", en: "Nazi state" }
-        rowHeaders: true
-        rows:
-          - - { de: "Wahlen", en: "Elections" }
-            - { de: "Freie Wahlen mit vielen Parteien.", en: "Free elections with many parties." }
-            - { de: "Nur eine Partei, Wahlen ohne Auswahl.", en: "Only one party, elections without choice." }
-          - - { de: "Grundrechte", en: "Basic rights" }
-            - { de: "Meinungs- und Pressefreiheit galten.", en: "Freedom of opinion and of the press applied." }
-            - {
-                de: "Außer Kraft gesetzt. Haft ohne Gericht war möglich.",
-                en: "Suspended. Imprisonment without a court was possible.",
-              }
-          - - { de: "Macht", en: "Power" }
-            - {
-                de: "Geteilt zwischen Reichspräsident, Regierung und Reichstag.",
-                en: "Shared between Reich President, government and Reichstag.",
-              }
-            - {
-                de: "Beim „Führer“ Hitler, den niemand kontrollierte.",
-                en: "With the “Führer” Hitler, whom nobody controlled.",
-              }
-          - - { de: "Medien", en: "Media" }
-            - { de: "Viele Zeitungen mit verschiedenen Meinungen.", en: "Many newspapers with different opinions." }
-            - { de: "Gelenkt vom Propagandaministerium.", en: "Steered by the propaganda ministry." }
-          - - { de: "Jugend", en: "Youth" }
-            - { de: "Viele freie Verbände.", en: "Many free associations." }
-            - {
-                de: "Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.",
-                en: "The Hitler Youth (HJ), into which the state pushed children.",
-              }
+            What was different in the Weimar democracy from the Nazi state? The comparison shows it.
+      - type: text
+        text:
+          de: |
+            **Demokratie von Weimar und NS-Staat im Vergleich**
+
+            **Wahlen**
+
+            - Weimar: Freie Wahlen mit vielen Parteien.
+            - NS-Staat: Nur eine Partei, Wahlen ohne Auswahl.
+
+            **Grundrechte**
+
+            - Weimar: Meinungs- und Pressefreiheit galten.
+            - NS-Staat: Außer Kraft gesetzt. Haft ohne Gericht war möglich.
+
+            **Macht**
+
+            - Weimar: Geteilt zwischen Reichspräsident, Regierung und Reichstag.
+            - NS-Staat: Beim „Führer“ Hitler, den niemand kontrollierte.
+
+            **Medien**
+
+            - Weimar: Viele Zeitungen mit verschiedenen Meinungen.
+            - NS-Staat: Gelenkt vom Propagandaministerium.
+
+            **Jugend**
+
+            - Weimar: Viele freie Verbände.
+            - NS-Staat: Die Hitler-Jugend (HJ), in die der Staat die Kinder drängte.
+          en: |
+            **The Weimar democracy and the Nazi state compared**
+
+            **Elections**
+
+            - Weimar: Free elections with many parties.
+            - Nazi state: Only one party, elections without choice.
+
+            **Basic rights**
+
+            - Weimar: Freedom of opinion and of the press applied.
+            - Nazi state: Suspended. Imprisonment without a court was possible.
+
+            **Power**
+
+            - Weimar: Shared between Reich President, government and Reichstag.
+            - Nazi state: With the “Führer” Hitler, whom nobody controlled.
+
+            **Media**
+
+            - Weimar: Many newspapers with different opinions.
+            - Nazi state: Steered by the propaganda ministry.
+
+            **Youth**
+
+            - Weimar: Many free associations.
+            - Nazi state: The Hitler Youth (HJ), into which the state pushed children.
       - type: definition
         term: { de: "Totalitäre Diktatur", en: "Totalitarian dictatorship" }
         explanation:

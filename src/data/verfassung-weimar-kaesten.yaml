@@ -7,8 +7,8 @@
     de: Wahlberechtigte
     en: Voters
   zeile:
-    de: Männer und Frauen ab 20 Jahren
-    en: men and women from age 20
+    de: ab 20 Jahren
+    en: from age 20
   satzVon:
     de: Die Wahlberechtigten
     en: The voters
@@ -23,8 +23,8 @@
     de: Reichstag
     en: Reichstag
   zeile:
-    de: Parlament, Wahl alle 4 Jahre
-    en: parliament, elected every 4 years
+    de: Parlament
+    en: parliament
   satzVon:
     de: Der Reichstag
     en: The Reichstag
@@ -38,8 +38,8 @@
     de: Reichspräsident
     en: Reich President
   zeile:
-    de: Wahl alle 7 Jahre
-    en: elected every 7 years
+    de: Staatsoberhaupt
+    en: head of state
   satzVon:
     de: Der Reichspräsident
     en: The Reich President

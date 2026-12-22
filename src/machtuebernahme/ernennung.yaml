@@ -27,7 +27,7 @@ blocks:
 
             Auf dieser Seite lernst du zu erklären, wie Adolf Hitler am 30. Januar 1933 Reichskanzler wurde. Dafür brauchst du die Weimarer Verfassung.
 
-            Wann geschah das, und was war davor? Darauf antwortet der Zeitstrahl.
+            Der Zeitstrahl zeigt oben vier große Zeitalter. Der dunkle Balken darunter markiert die Zeit, um die es geht. Ganz unten steht, was davor war. Du musst nichts anklicken. Wo liegt die Machtübernahme auf dem Zeitstrahl?
           en: |
             **Key question of the chapter: How could democracy end in a few months in 1933 without anyone abolishing the constitution?**
 
@@ -35,7 +35,7 @@ blocks:
 
             On this page you learn to explain how Adolf Hitler became Reich chancellor on 30 January 1933. For this you need the Weimar constitution.
 
-            When did this happen, and what came before? The timeline answers this question.
+            The timeline shows four large ages at the top. The dark bar below marks the time we are looking at. At the bottom you read what came before. There is nothing to click. Where is the takeover on the timeline?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -90,8 +90,8 @@ blocks:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
             massstab:
-              de: "Maßstab: große Zeitleiste"
-              en: "Scale: big timeline"
+              de: "Maßstab: großer Zeitstrahl"
+              en: "Scale: large timeline"
             kaestchen:
               de: Ein Kästchen ist ein Jahrzehnt.
               en: One box is a decade.
@@ -160,9 +160,9 @@ blocks:
           de: |
             **Ein Wort der Täter:** Die Nationalsozialisten nannten den 30. Januar später „Machtergreifung“. Das Wort soll zeigen, dass Hitler die Macht erobert habe. Das stimmt nicht, denn er bekam sie übertragen. Heute sagt man deshalb **Machtübernahme** oder Machtübertragung.
 
-            **Die Lage 1932:** Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
+            **Die Lage 1932:** Seit 1929 gab es die Weltwirtschaftskrise, und Millionen Menschen waren arbeitslos. Die NSDAP war im Juli 1932 mit etwa 37 % stärkste Partei geworden. Im November 1932 verlor sie Stimmen. Trotzdem fand keine Regierung eine Mehrheit im Reichstag. Auch Reichskanzler Franz von Papen und sein Nachfolger Kurt von Schleicher konnten ohne Mehrheit nicht dauerhaft mit Notverordnungen regieren.
 
-            **Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD und KPD. Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
+            **Hindenburg und seine Berater:** Hindenburg lehnte Hitler lange ab. Er wollte aber eine stabile Regierung ohne „die Linke“, also ohne SPD (Sozialdemokratische Partei) und KPD (Kommunistische Partei). Sie sollte aus rechten Parteien bestehen, die die Linke ablehnten und eine starke Führung wollten. Seine Berater, darunter Franz von Papen, drängten ihn schließlich zur Ernennung. Papen war 1932 selbst Reichskanzler gewesen und wollte wieder mitregieren. Zu den Rechten gehörten die Konservativen, die die alte Ordnung bewahren wollten. Sie wollten Hitlers viele Wähler nutzen, um ohne die Linke zu regieren.
 
             **Der Irrtum:** Im Kabinett, also in der Regierung, saßen nur drei Nationalsozialisten. Die übrigen Minister waren Konservative. Papen wurde Vizekanzler, also Hitlers Stellvertreter. Alfred Hugenberg, Chef einer konservativen Partei, wurde Wirtschaftsminister. Der Nationalsozialist Wilhelm Frick wurde Innenminister. Deshalb glaubten die Berater, sie könnten Hitler „einrahmen“, also kontrollieren. Das war ein folgenschwerer Irrtum.
 
@@ -170,9 +170,9 @@ blocks:
           en: |
             **A word of the perpetrators:** The Nazis later called 30 January the "Machtergreifung" ("seizure of power"). The word is meant to show that Hitler conquered power. That is wrong, because power was handed to him. So today we say **takeover of power** or transfer of power.
 
-            **The situation in 1932:** In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. Still, no government found a majority in the Reichstag. Without a majority, Reich chancellor Franz von Papen and his successor Kurt von Schleicher could not keep governing with emergency decrees either.
+            **The situation in 1932:** From 1929 there was the Great Depression, and millions of people were unemployed. In July 1932 the Nazi Party had become the strongest party with about 37 %. In November 1932 it lost votes. Still, no government found a majority in the Reichstag. Without a majority, Reich chancellor Franz von Papen and his successor Kurt von Schleicher could not keep governing with emergency decrees either.
 
-            **Hindenburg and his advisers:** Hindenburg rejected Hitler for a long time. But he wanted a stable government without "the left", that is without the SPD and KPD. It was to be made of right-wing parties, which rejected the left and wanted strong leadership. His advisers, among them Franz von Papen, finally pushed him to appoint Hitler. Papen had been Reich chancellor himself in 1932 and wanted to govern again. The right included the conservatives, who wanted to preserve the old order. They wanted to use Hitler's many voters to govern without the left.
+            **Hindenburg and his advisers:** Hindenburg rejected Hitler for a long time. But he wanted a stable government without "the left", that is without the SPD (Social Democratic Party) and KPD (Communist Party). It was to be made of right-wing parties, which rejected the left and wanted strong leadership. His advisers, among them Franz von Papen, finally pushed him to appoint Hitler. Papen had been Reich chancellor himself in 1932 and wanted to govern again. The right included the conservatives, who wanted to preserve the old order. They wanted to use Hitler's many voters to govern without the left.
 
             **The mistake:** The cabinet, that is the government, had only three Nazis. The other ministers were conservatives. Papen became Vice-chancellor, that is Hitler's deputy. Alfred Hugenberg, the leader of a conservative party, became economics minister. The Nazi Wilhelm Frick became minister of the interior. So the advisers believed they could "box Hitler in", that is control him. That mistake had grave results.
 
@@ -256,12 +256,12 @@ blocks:
               de: Auch das steht nicht im Artikel. Papen war 1932 sogar Reichskanzler ohne eine Mehrheit im Reichstag.
               en: That is not in the article either. Papen was Reich chancellor in 1932 without a majority in the Reichstag.
           - text:
-              de: Der Reichspräsident durfte Hitler nicht ernennen, weil er Österreicher gewesen war.
-              en: The Reich President was not allowed to appoint Hitler because he had been Austrian.
+              de: Der Reichspräsident durfte den Reichskanzler ernennen, die Minister aber wählte allein der Reichstag aus.
+              en: The Reich President could appoint the Reich chancellor, but the Reichstag alone chose the ministers.
             correct: false
             info:
-              de: Hitler war seit 1932 deutscher Staatsbürger. Außerdem stellt der Artikel keine Bedingung an die Person.
-              en: Hitler had been a German citizen since 1932. Also, the article sets no condition on the person.
+              de: Auch die Minister ernennt laut Artikel der Reichspräsident, auf Vorschlag des Reichskanzlers.
+              en: According to the article the Reich President also appoints the ministers, on the chancellor's proposal.
         explanation:
           de: Die Ernennung war rechtlich in Ordnung. Das Problem war, dass Hitler das Amt später nutzte, um die Demokratie zu beseitigen.
           en: The appointment was legal. The problem was that Hitler later used the office to abolish democracy.
@@ -320,8 +320,8 @@ blocks:
               en: No other government found a majority in the Reichstag, and emergency decrees alone were no solution.
             correct: true
             info:
-              de: Die Präsidialkabinette von Franz von Papen und seinem Nachfolger Kurt von Schleicher waren gescheitert.
-              en: The presidential cabinets of Franz von Papen and his successor Kurt von Schleicher had failed.
+              de: Die Regierungen von Franz von Papen und seinem Nachfolger Kurt von Schleicher hatten keine Mehrheit und waren gescheitert.
+              en: The governments of Franz von Papen and his successor Kurt von Schleicher had no majority and had failed.
         explanation:
           de: Die Ernennung hatte mehrere Ursachen. Entscheidend war, dass einflussreiche Männer Hitler für kontrollierbar hielten.
           en: The appointment had several causes. What mattered was that influential men thought Hitler could be controlled.
@@ -357,7 +357,10 @@ blocks:
           - left: { de: "Wilhelm Frick", en: "Wilhelm Frick" }
             right: { de: "Nationalsozialist, Innenminister", en: "Nazi and minister of the interior" }
         distractors:
-          - { de: "Vorsitzender des Zentrums, Kabinettsmitglied", en: "Leader of the Centre Party and cabinet member" }
+          - {
+              de: "Sozialdemokrat, Mitglied der neuen Regierung",
+              en: "Social democrat and member of the new government",
+            }
         explanation:
           de: Im Kabinett saßen Konservative und Nationalsozialisten nebeneinander. Mit dem Innenministerium bekam die NSDAP Einfluss auf die Polizei, zunächst aber nur für das Reich.
           en: Conservatives and Nazis sat side by side in the cabinet. With the interior ministry the Nazi Party gained influence over the police, but at first only at national level.

@@ -45,8 +45,8 @@ blocks:
         licence: CC0-1.0
       - type: text
         text:
-          de: Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Es fragt auch, ob die Quelle Überrest oder Tradition ist. Ein Überrest ist für die eigene Zeit entstanden, zum Beispiel ein Gesetz. Eine Tradition wurde aufgeschrieben, damit man sich später erinnert.
-          en: Who had the radio built, for whom and why? The source card answers these questions. It also asks whether the source is “remains” or “tradition”. Remains were made for their own time, for example a law. A tradition was written down so that people would remember later.
+          de: "Wer ließ das Radio bauen, für wen und warum? Darauf antwortet das Quellenkärtchen. Ganz unten steht: „Überrest“ heißt, die Quelle ist für ihre eigene Zeit entstanden, zum Beispiel ein Gesetz. „Tradition“ heißt, jemand hat etwas aufgeschrieben, damit man sich später daran erinnert."
+          en: "Who had the radio built, for whom and why? The source card answers these questions. The last row says: “Remains” means the source was made for its own time, for example a law. “Tradition” means someone wrote something down so that people would remember it later."
       - type: table
         caption:
           de: "Quellenkärtchen: Volksempfänger VE 301 W"
@@ -71,6 +71,10 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - { de: "Überrest, ein Gegenstand aus der Zeit selbst.", en: "Remains, an object from the time itself." }
+      - type: text
+        text:
+          de: Ein Gegenstand zeigt, was jemand vorhatte und was möglich war. Er zeigt aber nicht, was die Menschen glaubten, die ihn besaßen.
+          en: An object shows what someone planned and what was possible. But it does not show what the people who owned it believed.
   - type: section
     id: mittel
     title:
@@ -191,8 +195,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht?"
-          en: "People still try to steer you today, for example with advertising, on social networks or with rumours. The questions from this page help you: who published this? Why? What does it not show?"
+          de: "Auch heute will dich jemand lenken, zum Beispiel mit Werbung, in sozialen Netzwerken oder mit Gerüchten. Dabei helfen dir die Fragen von dieser Seite: Wer hat das veröffentlicht? Wozu? Was zeigt es nicht? Wie oft ein Video angesehen wurde, wie echt es aussieht oder ob es zu deiner Meinung passt, sagt nicht, ob es stimmt."
+          en: "People still try to steer you today, for example with advertising, on social networks or with rumours. The questions from this page help you: who published this? Why? What does it not show? How often a video was watched, how real it looks or whether it fits your opinion does not tell you whether it is true."
   - type: section
     id: uebung
     title:

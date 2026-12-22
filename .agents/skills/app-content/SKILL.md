@@ -28,7 +28,7 @@ Kapitel `diktatur` (Terror, Alltag und Widerstand):
 
 ## Content structure
 
-Jede Seite: Abschnitte `einstieg` (Leitfrage, Ziel, Zeitstrahl nur am Kapitelanfang), dann Erklärung mit Quelle (`quote` oder `figure` mit Quellenkärtchen als `table`), `uebung`. Kapitelende `gleichschaltung`, `propaganda`, `widerstand`: Urteil zur Leitfrage. Höchstens 350 Wörter Lesetext je Seite, mindestens 4 Übungen verschiedener Art. Jede Seite endet mit „Wie es weitergeht“ oder dem Gegenwartsbezug (letzte Seite). Kapitel 1 zeigt auf jeder Seite die Treppe (G-03, Datendateien `treppe-*.yaml` mit `weg`-Pfeilen).
+Jede Seite: Abschnitte `einstieg` (Leitfrage, Ziel, Zeitstrahl nur am Kapitelanfang), dann Erklärung mit Quelle (`quote` oder `figure` mit Quellenkärtchen als `table`), `uebung`. Kapitelende `gleichschaltung`, `propaganda`, `widerstand`: Urteil zur Leitfrage. Höchstens 350 Wörter Lesetext je Seite, mindestens 4 Übungen verschiedener Art. Jede Seite endet mit „Wie es weitergeht“ oder dem Gegenwartsbezug (letzte Seite). Kapitel 1 zeigt die Treppe als Schaubild (G-03) auf `ermaechtigung` und `gleichschaltung` (Datendateien `treppe-*.yaml` mit `weg`-Pfeilen); `ernennung` nennt sie nur im Hinweiskasten.
 
 ## Terminology
 
@@ -45,8 +45,14 @@ Rückmeldungen sachlich, ohne Witz, ohne Lösung im `reason`. Falsche Optionen s
 
 ## Figures
 
-- Zeitstrahl `ZeitstrahlAnzeige` (G-01) am Kapitelanfang, Props siehe `src/components`.
-- Treppe in die Diktatur `SchaubildAnzeige` (G-03) mit Daten `src/data/verfassung-weimar-*.yaml` und `treppe-*.yaml` (Pfeile mit `weg` = Datum des Verlusts).
+Je Komponente eine Zeile. Bei der ersten Nutzung steht eine kleine Szene (was man sieht, was man bedient), später nur die Aufgabe. Neue Teile (Ausschnitt, Durchstreichung) werden dort erklärt, wo sie zuerst vorkommen.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl `ZeitstrahlAnzeige` (G-01), am Kapitelanfang | `machtuebernahme/ernennung`; Ausschnitt: `diktatur/terror` | keine, nur ansehen | Zeitstrahl (nie „Zeitleiste“), Zeitalter, Balken, Ausschnitt | „Maßstab: großer Zeitstrahl“, „Davor schon eingetragen:“, „Eingetragen:“, „Ausschnitt“; nur Ereignisse, die die Seite erklärt |
+| Schaubild `SchaubildAnzeige` (G-03), Daten `src/data/verfassung-weimar-*.yaml`, `treppe-*.yaml` (`weg` = Datum des Verlusts) | `machtuebernahme/recap`; Durchstreichung: `ermaechtigung` | keine, nur ansehen; am Handy nur Kästen und Sätze | Kasten, Pfeil, „Pfeile als Sätze“, durchgestrichen | Titel „Schaubild: …“; Legende „Wahlberechtigte“, „Amt“, „Parlament“, „Staatsoberhaupt“; „bis {Datum}“, „(Nur bis {Datum}.)“; Artikelnummern (54, 25, 48) nur in den Sätzen (aus `verfassung-weimar-verben.yaml`) |
+| Quellenkärtchen (`table` mit `rowHeaders`) | `machtuebernahme/ernennung` | keine | Quellenkärtchen, „Überrest“, „Tradition“ (Erklärsatz überall gleich) | Was? Wer? Wann? Für wen? Warum? Überrest oder Tradition?; Überschrift „Quellenkärtchen: …“ |
+
 - Originalbilder (Fotos, Plakate, Dokumente) in `src/images/` mit `source`, `author`, `licence` aus dem Nachweis der Bilder-Session (Branch `vorgaben`, Ordner `bilder/`); Bildregeln Nachtrag 5: keine Fotos von Toten, Gewalt, Erniedrigten, keine Täterfotos, Propaganda nur als eingeordnete Quelle; im PR je Bild ein Satz, warum es nötig ist.
 
 ## Sources

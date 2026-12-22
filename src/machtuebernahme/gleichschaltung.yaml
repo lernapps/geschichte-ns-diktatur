@@ -51,20 +51,20 @@ blocks:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
             titel:
-              de: "Treppe in die Diktatur: nach dem 2. August 1934"
-              en: "Staircase into dictatorship: after 2 August 1934"
+              de: "Schaubild: Treppe in die Diktatur, Stand 2. August 1934"
+              en: "Diagram: staircase into dictatorship, as of 2 August 1934"
             versammlung:
-              de: Versammlung
-              en: Assembly
+              de: Parlament
+              en: Parliament
             volk:
-              de: Volk
-              en: People
+              de: Wahlberechtigte
+              en: Voters
             weg:
               de: bis
               en: until
             wegSatz:
-              de: "{satz} (Nicht mehr seit {datum}.)"
-              en: "{satz} (No longer since {datum}.)"
+              de: "{satz} (Nur bis {datum}.)"
+              en: "{satz} (Only until {datum}.)"
         nojs:
           de: "Schaubild der Weimarer Verfassung, jetzt vollständig durchgestrichen. Seit dem 24. März 1933 stürzt der Reichstag den Reichskanzler nicht mehr und hebt keine Notverordnungen mehr auf. Seit dem 14. Juli 1933 wählen die Wahlberechtigten keinen freien Reichstag mehr. Seit dem 2. August 1934 gibt es die Pfeile des Reichspräsidenten nicht mehr."
           en: "Diagram of the Weimar constitution, now crossed out completely. Since 24 March 1933 the Reichstag no longer topples the Reich chancellor or cancels emergency decrees. Since 14 July 1933 the voters no longer elect a free Reichstag. Since 2 August 1934 the arrows of the Reich President no longer exist."

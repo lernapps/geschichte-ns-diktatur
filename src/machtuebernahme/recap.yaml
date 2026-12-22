@@ -30,8 +30,8 @@ blocks:
         - **Crisis:** In the Great Depression about six million people were unemployed. Many people rejected democracy.
   - type: text
     text:
-      de: Wer konnte nach der Verfassung wen wählen, ernennen oder stürzen? Darauf antwortet das Schaubild.
-      en: Under the constitution, who could elect, appoint or topple whom? The diagram answers this question.
+      de: "Das Schaubild zeigt die Verfassung: Jeder Kasten ist eine Person oder Gruppe, jeder Pfeil sagt, was die eine mit der anderen tun konnte. Darunter stehen alle Pfeile als Sätze. Auf dem Handy siehst du nur die Kästen und die Sätze. Du musst nichts anklicken. Wer konnte wen wählen, ernennen oder stürzen?"
+      en: "The diagram shows the constitution: each box is a person or group, each arrow says what one could do with the other. All arrows are written as sentences below. On a phone you see only the boxes and the sentences. There is nothing to click. Who could elect, appoint or topple whom?"
   - type: vue-component
     component: SchaubildAnzeige
     props:
@@ -46,11 +46,11 @@ blocks:
         herrscher: { de: "Staatsoberhaupt", en: "Head of state" }
         liste: { de: "Die Pfeile als Sätze:", en: "The arrows as sentences:" }
         satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
-        titel: { de: "Schaubild: Verfassung von Weimar 1919", en: "Diagram: the Weimar constitution of 1919" }
-        versammlung: { de: "Versammlung", en: "Assembly" }
-        volk: { de: "Volk", en: "People" }
+        titel: { de: "Schaubild: Weimarer Verfassung 1919", en: "Diagram: Weimar constitution 1919" }
+        versammlung: { de: "Parlament", en: "Parliament" }
+        volk: { de: "Wahlberechtigte", en: "Voters" }
         weg: { de: "bis", en: "until" }
-        wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
+        wegSatz: { de: "{satz} (Nur bis {datum}.)", en: "{satz} (Only until {datum}.)" }
     nojs:
       de: "Schaubild der Weimarer Verfassung: Das Volk wählt Reichstag und Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen. Der Reichstag kann den Reichskanzler stürzen und Notverordnungen aufheben."
       en: "Diagram of the Weimar constitution: the people elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich chancellor, dissolves the Reichstag and issues emergency decrees. The Reichstag can topple the Reich chancellor and cancel emergency decrees."

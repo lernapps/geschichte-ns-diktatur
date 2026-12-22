@@ -53,7 +53,7 @@ blocks:
 
             **Ja und Nein:** Das Gesetz wurde mit 444 zu 94 Stimmen angenommen und trat am 24. März in Kraft. Nur die SPD stimmte mit Nein. Die anderen anwesenden Parteien, auch das Zentrum (die katholische Partei), stimmten mit Ja. Dabei spielten Versprechen Hitlers und die Angst vor Gewalt eine Rolle. Mit ihrem Ja halfen diese Parteien, die Demokratie zu beseitigen.
 
-            Was durfte die Regierung nun? Das steht im Gesetz selbst:
+            Was durfte die Regierung nun? Das steht im Gesetz selbst. Der Reichsrat, den es nennt, war die Vertretung der Länder.
           en: |
             **Arrests:** The police could now arrest people without a court order. Many thousands of communists and other opponents were imprisoned. Despite this pressure the Nazi Party did not win a majority of its own in the Reichstag election of 5 March 1933, only about 44 %.
 
@@ -63,7 +63,7 @@ blocks:
 
             **Yes and No:** The law passed by 444 votes to 94 and came into force on 24 March. Only the SPD voted No. The other parties present, including the Centre (the Catholic party), voted Yes. Hitler's promises and fear of violence played a part. With their Yes these parties helped to destroy democracy.
 
-            What was the government now allowed to do? The law itself says:
+            What was the government now allowed to do? The law itself says. The Reichsrat it mentions represented the states.
       - type: quote
         text:
           de: Reichsgesetze können außer in dem in der Reichsverfassung vorgesehenen Verfahren auch durch die Reichsregierung beschlossen werden. [...] Die von der Reichsregierung beschlossenen Reichsgesetze können von der Reichsverfassung abweichen, soweit sie nicht die Einrichtung des Reichstags und des Reichsrats als solche zum Gegenstand haben.
@@ -121,8 +121,8 @@ blocks:
               }
           - - { de: "Überrest oder Tradition?", en: "Remains or tradition?" }
             - {
-                de: "Überrest, ein Gegenstand der Zeit. Was er behauptet, ist Propaganda und kein Beleg.",
-                en: "Remains, an object of the time. What it claims is propaganda, not evidence.",
+                de: "Überrest, ein Gegenstand der Zeit. Was er behauptet, ist Propaganda und kein Beleg. Nützlich ist er trotzdem: Er zeigt, was die NSDAP erreichen wollte.",
+                en: "Remains, an object of the time. What it claims is propaganda, not evidence. It is still useful: it shows what the Nazi Party wanted to achieve.",
               }
   - type: section
     id: treppe
@@ -132,8 +132,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Auf dem Papier galt die Verfassung weiter. Trotzdem konnte die Regierung nun allein Gesetze machen. Welche Rechte verlor der Reichstag damit praktisch? Das Schaubild streicht die Pfeile durch, die nichts mehr bewirkten.
-          en: On paper the constitution still applied. Still, the government could now make laws alone. Which rights did the Reichstag lose in practice? The diagram crosses out the arrows that no longer had any effect.
+          de: Auf dem Papier galt die Verfassung weiter. Trotzdem konnte die Regierung nun allein Gesetze machen. Welche Rechte verlor der Reichstag damit praktisch? Im Schaubild ist durchgestrichen, was nicht mehr wirkte. Dahinter steht, bis wann es galt.
+          en: On paper the constitution still applied. Still, the government could now make laws alone. Which rights did the Reichstag lose in practice? In the diagram, what no longer had any effect is crossed out. The date says until when it applied.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -157,20 +157,20 @@ blocks:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
             titel:
-              de: "Treppe in die Diktatur: nach dem 24. März 1933"
-              en: "Staircase into dictatorship: after 24 March 1933"
+              de: "Schaubild: Treppe in die Diktatur, Stand 24. März 1933"
+              en: "Diagram: staircase into dictatorship, as of 24 March 1933"
             versammlung:
-              de: Versammlung
-              en: Assembly
+              de: Parlament
+              en: Parliament
             volk:
-              de: Volk
-              en: People
+              de: Wahlberechtigte
+              en: Voters
             weg:
               de: bis
               en: until
             wegSatz:
-              de: "{satz} (Nicht mehr seit {datum}.)"
-              en: "{satz} (No longer since {datum}.)"
+              de: "{satz} (Nur bis {datum}.)"
+              en: "{satz} (Only until {datum}.)"
         nojs:
           de: "Schaubild der Weimarer Verfassung. Praktisch wirkungslos und deshalb durchgestrichen seit dem 24. März 1933: Der Reichstag stürzt den Reichskanzler und hebt Notverordnungen auf. Alle anderen Pfeile bestehen noch."
           en: "Diagram of the Weimar constitution. Without effect in practice and therefore crossed out since 24 March 1933: the Reichstag topples the Reich chancellor and cancels emergency decrees. All other arrows still exist."
