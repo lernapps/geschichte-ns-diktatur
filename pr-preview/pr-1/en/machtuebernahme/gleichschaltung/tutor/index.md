@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Nazi dictatorship
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -152,9 +154,9 @@ In which steps was Aronstein shut out and persecuted? Put the stations in order.
 - Task: What does the circular show about the occupation of the union buildings on 2 May 1933?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials. – The circular dates from 21 April, eleven days before the action.
   - ✗ The Nazi Party replied with the occupation to unrest that had broken out in the trade unions. – It says nothing about unrest. The Nazi Party fixed the date days before.
   - ✗ The Nazi Party wanted to keep the trade unions and only protect them from opponents inside them. – The circular plans the takeover and the imprisonment of officials.
+  - ✓ The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials. – The circular dates from 21 April, eleven days before the action.
   - ✗ The SA occupied the buildings on its own, and the party leaders approved this only afterwards. – The party's circular orders the use of SA and SS beforehand.
 - Solution: The Nazi Party planned the occupation beforehand, with SA and SS and with imprisonment of officials.
 - Explanation: The source shows that the Nazi Party planned the action and wanted to reassure the members. Other sources show how the action went.
@@ -173,9 +175,9 @@ In which steps was Aronstein shut out and persecuted? Put the stations in order.
 - Task: Which arrows of the diagram fell away through the events of July 1933 and August 1934?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ The Reichstag topples the Reich chancellor. – This arrow had already gone on 24 March 1933.
   - ✓ The voters elect the Reichstag. – Once there was only one party, there was only one list to vote for.
   - ✓ The Reich President appoints the Reich chancellor. – Hitler combined both offices. So there was no Reich President left who could appoint the Reich chancellor.
-  - ✗ The Reichstag topples the Reich chancellor. – This arrow had already gone on 24 March 1933.
   - ✗ The Reichstag cancels emergency decrees. – This arrow, too, had been without effect since 24 March 1933.
 - Solution: The voters elect the Reichstag.; The Reich President appoints the Reich chancellor.
 - Explanation: In the end no arrow of the diagram was left.
@@ -196,8 +198,8 @@ In which steps was Aronstein shut out and persecuted? Put the stations in order.
 - Task: Which answer to the key question is best supported by what you have seen?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Step by step, with laws, pressure and violence, so that much of it looked legal. – That is what the staircase shows. Appointment, emergency decree and law looked legal.
   - ✗ By an armed coup, after which the new government repealed the constitution. – Hitler was appointed. And the constitution was never officially repealed.
+  - ✓ Step by step, with laws, pressure and violence, so that much of it looked legal. – That is what the staircase shows. Appointment, emergency decree and law looked legal.
   - ✗ By elections in which a clear majority of the voters chose a dictatorship. – The Nazi Party never had a majority of the voters, not even in March 1933.
   - ✗ By the appointment itself, because as Reich chancellor Hitler was already allowed to rule alone. – On 30 January the constitution still applied in full. The Reichstag could topple the Reich chancellor.
 - Solution: Step by step, with laws, pressure and violence, so that much of it looked legal.

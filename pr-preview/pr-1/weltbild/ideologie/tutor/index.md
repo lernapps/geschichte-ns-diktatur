@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatu
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -121,10 +123,10 @@ Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Aufgabe: Welche Aussagen über die „Rassenlehre“ stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art. – Die Biologie kennt keine „Menschenrassen“ mit unterschiedlichem Wert.
-  - ✓ Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen. – Mit ihr rechtfertigten sie die Gesetze gegen Jüdinnen und Juden und später die Morde.
   - ✗ Sie wurde 1933 von den Nationalsozialisten neu erfunden. – Ähnliche Gedanken gab es schon seit dem 19. Jahrhundert, auch im Imperialismus. Neu war, wie der NS-Staat sie zu seiner Politik machte.
   - ✗ Sie beruhte auf genauen Messungen der Wissenschaft. – Sie klang wissenschaftlich, weil sie solche Wörter benutzte. Einer Prüfung hielt sie aber nicht stand.
+  - ✓ Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art. – Die Biologie kennt keine „Menschenrassen“ mit unterschiedlichem Wert.
+  - ✓ Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen. – Mit ihr rechtfertigten sie die Gesetze gegen Jüdinnen und Juden und später die Morde.
 - Lösung: Sie ist wissenschaftlich nicht haltbar, denn alle Menschen gehören zu einer Art.; Mit ihr rechtfertigten die Nationalsozialisten, Gruppen zu verfolgen.
 - Erklärung: Der Gedanke war alt. Neu waren die Folgen, weil der NS-Staat ihn zur Grundlage seiner Gesetze machte.
 - Link: [../?via=tutor#rassenlehre](../?via=tutor#rassenlehre)
@@ -142,8 +144,8 @@ Quellenkärtchen: Parteiprogramm der NSDAP, Punkt 4:
 - Aufgabe: Die Treppe im ersten Kapitel zeigt den Weg in die Diktatur. Warum passt das „Führerprinzip“ dazu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde. – Die durchgestrichenen Pfeile zeigen die Kontrollen, die wegfielen. Genau solche Kontrollen lehnte das Prinzip ab.
   - ✗ Der Reichspräsident bekam mehr Rechte, sodass er den Reichskanzler Hitler kontrollierte. – Im Gegenteil: 1934 wurde das Amt des Reichspräsidenten mit dem des Reichskanzlers vereinigt.
+  - ✓ Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde. – Die durchgestrichenen Pfeile zeigen die Kontrollen, die wegfielen. Genau solche Kontrollen lehnte das Prinzip ab.
   - ✗ Der Reichstag bekam das Recht, Hitler abzusetzen, sodass er die Befehle prüfte. – Der Reichstag verlor seine Rechte und konnte nur noch zuschauen.
   - ✗ Die Länder bekamen mehr Selbstständigkeit, sodass sie eigene Befehle erteilen konnten. – Die Länder wurden „gleichgeschaltet“, also gezwungen, der Regierung zu folgen.
 - Lösung: Wahlen, Reichstag und Parteien verloren ihre Macht, sodass von oben befohlen wurde.

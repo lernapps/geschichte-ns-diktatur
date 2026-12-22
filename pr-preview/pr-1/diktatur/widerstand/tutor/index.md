@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatu
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -112,8 +114,8 @@ Quellenkärtchen: Flugblatt I der Weißen Rose:
 - Aufgabe: Was für eine Schrift ist das erste Flugblatt der Weißen Rose, und was wollte sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte. – Der Text wendet sich an seine Leser und will, dass sie nicht länger ohne Widerstand bleiben.
   - ✗ Eine öffentlich verkaufte Zeitung, die Gebildete über Politik informieren wollte. – Das Flugblatt wurde heimlich verschickt, und es will mehr als informieren.
+  - ✓ Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte. – Der Text wendet sich an seine Leser und will, dass sie nicht länger ohne Widerstand bleiben.
   - ✗ Eine heimlich verbreitete Schrift, die Gebildeten zum Abwarten raten wollte. – Der Anfang nennt es unwürdig, ohne Widerstand zu bleiben.
   - ✗ Ein vertraulicher Brief, der die Regierung um mildere Gesetze bitten wollte. – Der Text greift die Herrschenden scharf an und bittet sie um nichts.
 - Lösung: Eine heimlich verbreitete Schrift, die Gebildete zum Widerstand bewegen wollte.
@@ -142,9 +144,9 @@ Quellenkärtchen: Flugblatt I der Weißen Rose:
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Flugblätter schreiben und heimlich verteilen. – Die Weiße Rose tat genau das.
+  - ✗ In einem Verein weiter mitmachen und zu allem schweigen. – Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
   - ✓ Verfolgte verstecken oder warnen. – Wer Verfolgten half, handelte gegen den Staat, denn dieser wollte sie verfolgen.
   - ✓ Ein Attentat auf Hitler planen. – Elser und die Offiziere um Stauffenberg wollten Hitler töten.
-  - ✗ In einem Verein weiter mitmachen und zu allem schweigen. – Das ist Wegsehen. Es wendet sich nicht gegen den Staat.
 - Lösung: Flugblätter schreiben und heimlich verteilen.; Verfolgte verstecken oder warnen.; Ein Attentat auf Hitler planen.
 - Erklärung: Widerstand hatte viele Formen. Gemeinsam war ihnen, dass Menschen gegen den Staat handelten.
 - Link: [../?via=tutor#widerstand-formen](../?via=tutor#widerstand-formen)
@@ -154,9 +156,9 @@ Quellenkärtchen: Flugblatt I der Weißen Rose:
 - Aufgabe: Was wussten die Menschen im NS-Staat, und was konnten sie tun? Welches Urteil ist durch das Kapitel am besten gestützt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn. – Darauf weisen der Bericht der Sopade, der offene Terror und die Beispiele für Widerstand zusammen hin.
   - ✗ Niemand merkte etwas von der Verfolgung. Deshalb konnte auch keiner etwas tun. – Das widerspricht dem Bericht über die Angst und den Beispielen des Widerstands.
   - ✗ Alle wussten über alles Bescheid. Trotzdem stimmten sie dem Staat in allem zu. – Die Menschen verhielten sich sehr verschieden. Es gab Begeisterung, Angst, Hilfe und Widerstand.
+  - ✓ Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn. – Darauf weisen der Bericht der Sopade, der offene Terror und die Beispiele für Widerstand zusammen hin.
   - ✗ Der Staat kontrollierte alles lückenlos. Deshalb war jeder Widerstand unmöglich. – Widerstand war gefährlich, trotzdem gab es ihn.
 - Lösung: Viele merkten, dass Gegner verfolgt wurden. Der Spielraum war klein, aber es gab ihn.
 - Erklärung: Ein gutes Urteil fragt zugleich, was Menschen wussten, welchen Spielraum sie hatten und was sie taten.

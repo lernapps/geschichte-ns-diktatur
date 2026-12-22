@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatu
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -103,9 +105,9 @@ Nicht alle konnten gleich frei wählen. Für Verfolgte war der Spielraum klein. 
 - Aufgabe: Was kannst du aus dem Bericht der Sopade am ehesten schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des NS-Staats. – Das Quellenkärtchen nennt, wer berichtete und wozu. Beides musst du beim Urteil bedenken.
   - ✗ Die Mehrheit der Arbeiter lehnte den NS-Staat ab, denn der Bericht kommt aus Betrieben. – Der Bericht ist keine Umfrage, und die Gegner des NS-Staats betonten die Unzufriedenheit.
   - ✗ Die Angst war wohl erfunden, denn der Bericht kommt von Gegnern des NS-Staats. – Parteiisch heißt nicht erfunden. Auch eine parteiische Quelle kann etwas Wahres zeigen.
+  - ✓ Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des NS-Staats. – Das Quellenkärtchen nennt, wer berichtete und wozu. Beides musst du beim Urteil bedenken.
   - ✗ Die Arbeiter planten Widerstand, denn sie gingen nur noch ungern in die Fabrik. – Der Bericht nennt Angst und Druck, aber keinen Plan für Widerstand.
 - Lösung: Menschen fürchteten offene Worte, aber der Bericht kommt von Gegnern des NS-Staats.
 - Erklärung: Eine Quelle zu prüfen heißt, den Bericht ernst zu nehmen und zugleich seine Grenzen zu kennen.
@@ -124,9 +126,9 @@ Nicht alle konnten gleich frei wählen. Für Verfolgte war der Spielraum klein. 
 - Aufgabe: Wie viel Spielraum hatten die Menschen? Welche Aussagen sind gut begründet?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wer nicht verfolgt wurde, musste mitmachen und konnte sich nicht entziehen. – Viele konnten wählen, auch wenn eine Wahl Nachteile bringen konnte.
   - ✓ Die Spielräume waren sehr verschieden, und Verfolgte hatten den kleinsten. – Wer verfolgt wurde, hatte oft keine Wahl, wie er lebte.
   - ✓ Mitmachen und Wegsehen waren oft eigene Entscheidungen und nicht nur Zwang. – Viele hätten anders handeln können, auch wenn es Mut kostete.
-  - ✗ Wer nicht verfolgt wurde, musste mitmachen und konnte sich nicht entziehen. – Viele konnten wählen, auch wenn eine Wahl Nachteile bringen konnte.
   - ✗ Wer Verfolgten half, ging kaum ein Risiko ein, solange er nicht öffentlich sprach. – Auch heimliche Hilfe war gefährlich.
 - Lösung: Die Spielräume waren sehr verschieden, und Verfolgte hatten den kleinsten.; Mitmachen und Wegsehen waren oft eigene Entscheidungen und nicht nur Zwang.
 - Erklärung: Ein Urteil über Verhalten braucht beides: Wie groß war der Spielraum, und was tat der Mensch damit?
@@ -150,8 +152,8 @@ Nicht alle konnten gleich frei wählen. Für Verfolgte war der Spielraum klein. 
 - Aufgabe: Was verrät § 1 des Gesetzes über die Hitler-Jugend darüber, was der Staat wollte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige. – Das Wort „gesamte“ zeigt, dass der Staat alle erfassen wollte. Ob ihm das gelang, müssen andere Quellen zeigen.
   - ✗ Der Staat überließ die Entscheidung allein den Eltern. – Von den Eltern steht in diesem Paragrafen nichts.
+  - ✓ Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige. – Das Wort „gesamte“ zeigt, dass der Staat alle erfassen wollte. Ob ihm das gelang, müssen andere Quellen zeigen.
   - ✗ Der Staat wollte nur Jungen erfassen. – Im Paragrafen steht „gesamte deutsche Jugend“, also auch die Mädchen. Für sie gab es den BDM.
   - ✗ Der Staat wollte, dass Jugendliche selbst über ihre Gruppe bestimmen. – Der Text sagt, dass alle in der HJ zusammengefasst werden.
 - Lösung: Der Staat beanspruchte die gesamte Jugend, nicht nur Freiwillige.

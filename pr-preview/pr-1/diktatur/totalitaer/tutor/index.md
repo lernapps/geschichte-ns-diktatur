@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatu
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -95,8 +97,8 @@ Trotzdem lenkte der Staat nicht jedes Leben lückenlos. Im Alltag blieben Lücke
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon. – Bei den Wahlen nach 1933 konnte man nicht zwischen Parteien wählen.
-  - ✓ Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein. – Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
   - ✗ Im NS-Staat gab es keine Zeitungen, kein Radio und kein Kino mehr. – Es gab Zeitungen, Radio und Kino, aber der Staat lenkte sie.
+  - ✓ Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein. – Der NS-Staat hatte die Grundrechte außer Kraft gesetzt, die davor schützen sollten.
   - ✗ Im NS-Staat teilte sich die Macht auf mehr Stellen als in Weimar. – Die Macht lag beim „Führer“ Hitler, und niemand kontrollierte ihn.
 - Lösung: Im NS-Staat gab es keine freien Wahlen mehr, in Weimar schon.; Im NS-Staat konnte man Menschen ohne Gericht einsperren, in Weimar sollte das nicht sein.
 - Erklärung: Medien und Regeln gab es in beiden Staaten. Der Unterschied liegt darin, ob jemand die Macht kontrollieren durfte.
@@ -107,8 +109,8 @@ Trotzdem lenkte der Staat nicht jedes Leben lückenlos. Im Alltag blieben Lücke
 - Aufgabe: Ein Land hat nur eine Partei, lenkt alle Medien, verhaftet Gegner ohne Gericht und drängt Kinder in eine Jugendorganisation des Staates. Wie ordnest du es ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will. – Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
   - ✗ Es ist eine Demokratie in Not, weil die Regierung Ordnung schaffen will. – Demokratien haben freie Wahlen, eine Opposition und Gerichte, die die Macht kontrollieren.
+  - ✓ Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will. – Eine Partei, gelenkte Medien, Terror und Erfassung der Jugend gehören zu den Merkmalen.
   - ✗ Es ist eine Diktatur, aber keine totalitäre, weil es nur um Politik geht. – Der Staat lenkt auch die Medien und die Jugend, also mehr als nur die Politik.
   - ✗ Es ist ein Rechtsstaat, weil die Regierung eigene Gesetze anwenden kann. – Im Rechtsstaat ist auch der Staat an das Recht gebunden, und Gerichte prüfen die Haft.
 - Lösung: Es ist eine totalitäre Diktatur, weil der Staat das Leben lenken will.

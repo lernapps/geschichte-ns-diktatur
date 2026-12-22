@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Nazi dictatorship
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -132,9 +134,9 @@ Source card: speech by Otto Wels:
 - Task: Why did Otto Wels speak although the vote was lost?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He wanted to put his party's No and its principles on record in public. – The speech could no longer change the vote. But it showed what the SPD stood for.
   - ✗ He wanted to win round the deputies of the other parties before they voted. – He knew the majority was settled. So he could not hope to change other people's minds.
   - ✗ He wanted to declare that his party would abstain in order to prevent something worse. – The SPD did not abstain. It was the only party to vote No.
+  - ✓ He wanted to put his party's No and its principles on record in public. – The speech could no longer change the vote. But it showed what the SPD stood for.
   - ✗ He wanted to warn the government that the people would vote it out if it failed. – The sentence says nothing of that. It is about ideas that cannot be destroyed.
 - Solution: He wanted to put his party's No and its principles on record in public.
 - Explanation: A source shows what its author wanted to say. Wels wanted to stand by his principles although he could not expect success.
@@ -166,10 +168,10 @@ Source card: speech by Otto Wels:
 - Task: Which statements about the Enabling Act are true?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It was passed with the necessary two-thirds majority in the Reichstag. – The necessary majority was reached. But the vote was not free, because deputies had been arrested and SA men stood in the hall.
-  - ✓ Afterwards the government could pass laws without the Reichstag, even against the constitution. – That is exactly what Articles 1 and 2 say.
   - ✗ It officially repealed the Weimar constitution. – The constitution was never officially abolished. But the government could now bypass it.
+  - ✓ It was passed with the necessary two-thirds majority in the Reichstag. – The necessary majority was reached. But the vote was not free, because deputies had been arrested and SA men stood in the hall.
   - ✗ The SPD and the KPD voted No together in the hall. – The SPD voted No. The KPD was missing.
+  - ✓ Afterwards the government could pass laws without the Reichstag, even against the constitution. – That is exactly what Articles 1 and 2 say.
 - Solution: It was passed with the necessary two-thirds majority in the Reichstag.; Afterwards the government could pass laws without the Reichstag, even against the constitution.
 - Explanation: The law looked legal. Still, it allowed the government to bypass the constitution.
 - Link: [../?via=tutor#gesetz-aussagen](../?via=tutor#gesetz-aussagen)
@@ -180,8 +182,8 @@ Source card: speech by Otto Wels:
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The Reichstag topples the Reich chancellor. – A government that makes its own laws no longer needs the Reichstag. The Reichstag could practically no longer topple it.
-  - ✓ The Reichstag cancels emergency decrees. – The government no longer needed emergency decrees because it now made laws itself.
   - ✗ The voters elect the Reichstag. – This arrow fell away only in July 1933, when only one party remained.
+  - ✓ The Reichstag cancels emergency decrees. – The government no longer needed emergency decrees because it now made laws itself.
   - ✗ The Reich President appoints the Reich chancellor. – This office lasted until Hindenburg's death in August 1934.
 - Solution: The Reichstag topples the Reich chancellor.; The Reichstag cancels emergency decrees.
 - Explanation: First the Reichstag in practice lost control over the government. Later free elections and the Reich President's office went.

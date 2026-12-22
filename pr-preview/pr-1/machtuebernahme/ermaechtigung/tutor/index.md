@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die NS-Diktatu
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -132,9 +134,9 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Warum sprach Otto Wels, obwohl die Abstimmung verloren war?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten. – Die Rede konnte die Abstimmung nicht mehr ändern. Sie zeigte aber, wofür die SPD stand.
   - ✗ Er wollte die Abgeordneten der anderen Parteien noch umstimmen, bevor sie abstimmten. – Er wusste, dass die Mehrheit feststand. Deshalb konnte er nicht hoffen, andere umzustimmen.
   - ✗ Er wollte erklären, dass seine Partei sich enthält, um Schlimmeres zu verhindern. – Die SPD enthielt sich nicht. Sie stimmte als einzige Partei mit Nein.
+  - ✓ Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten. – Die Rede konnte die Abstimmung nicht mehr ändern. Sie zeigte aber, wofür die SPD stand.
   - ✗ Er wollte die Regierung warnen, dass das Volk sie bei Misserfolg abwählt. – Davon steht nichts in dem Satz. Er handelt von Ideen, die man nicht vernichten kann.
 - Lösung: Er wollte das Nein seiner Partei und ihre Grundsätze öffentlich festhalten.
 - Erklärung: Eine Quelle zeigt, was ihr Verfasser sagen wollte. Wels wollte zu seinen Grundsätzen stehen, obwohl er keinen Erfolg erwarten konnte.
@@ -166,10 +168,10 @@ Quellenkärtchen: Rede von Otto Wels:
 - Aufgabe: Welche Aussagen über das Ermächtigungsgesetz stimmen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen. – Die nötige Mehrheit kam zustande. Frei war die Abstimmung aber nicht, denn Abgeordnete waren verhaftet und SA-Männer standen im Saal.
-  - ✓ Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung. – Genau das steht in Artikel 1 und 2.
   - ✗ Es hob die Weimarer Verfassung offiziell auf. – Die Verfassung wurde nie offiziell abgeschafft. Die Regierung konnte sie aber nun umgehen.
+  - ✓ Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen. – Die nötige Mehrheit kam zustande. Frei war die Abstimmung aber nicht, denn Abgeordnete waren verhaftet und SA-Männer standen im Saal.
   - ✗ Die SPD und die KPD stimmten im Saal gemeinsam mit Nein. – Die SPD stimmte mit Nein. Die KPD fehlte.
+  - ✓ Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung. – Genau das steht in Artikel 1 und 2.
 - Lösung: Es wurde mit der nötigen Zweidrittelmehrheit im Reichstag beschlossen.; Danach konnte die Regierung Gesetze auch ohne den Reichstag beschließen, selbst gegen die Verfassung.
 - Erklärung: Das Gesetz sah rechtmäßig aus. Trotzdem erlaubte es der Regierung, die Verfassung zu umgehen.
 - Link: [../?via=tutor#gesetz-aussagen](../?via=tutor#gesetz-aussagen)
@@ -180,8 +182,8 @@ Quellenkärtchen: Rede von Otto Wels:
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Reichstag stürzt den Reichskanzler. – Wer selbst Gesetze macht, braucht den Reichstag nicht mehr. Der Reichstag konnte die Regierung praktisch nicht mehr stürzen.
-  - ✓ Der Reichstag hebt Notverordnungen auf. – Die Regierung brauchte keine Notverordnungen mehr, weil sie nun selbst Gesetze machte.
   - ✗ Die Wahlberechtigten wählen den Reichstag. – Dieser Pfeil fiel erst im Juli 1933 weg, als nur noch eine Partei bestand.
+  - ✓ Der Reichstag hebt Notverordnungen auf. – Die Regierung brauchte keine Notverordnungen mehr, weil sie nun selbst Gesetze machte.
   - ✗ Der Reichspräsident ernennt den Reichskanzler. – Dieses Amt bestand bis zu Hindenburgs Tod im August 1934.
 - Lösung: Der Reichstag stürzt den Reichskanzler.; Der Reichstag hebt Notverordnungen auf.
 - Erklärung: Zuerst verlor der Reichstag praktisch die Kontrolle über die Regierung. Später fielen die freie Wahl und das Amt des Reichspräsidenten weg.
